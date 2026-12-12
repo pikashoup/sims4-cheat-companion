@@ -1,0 +1,59 @@
+name: User story (Formulaire)
+description: Création d'une user story
+title: '[US] '
+labels: 
+  - user-story
+body:
+  - type: dropdown
+    id: role
+    attributes:
+      label: En tant que
+      description: Rôle de l'user
+      options:
+        - Joueur
+        - Joueur débutant
+        - Joueur expérimenté
+        - Administrateur
+      multiple: false
+    validations:
+      required: true
+  - type: input
+    id: feature
+    attributes: 
+      label: Je souhaite
+      description: Explication de la fonctionnalité souhaitée
+      placeholder: Consulter la fiche d'un code
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Afin de
+      description: Explique le bénéfice attendu par l'utilisateur
+      placeholder: Comprendre les effets et les conditions d'utilisation d'un code avant de l'utiliser dans ma partie.
+    validations: 
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes: 
+      label: Critères d'acceptation
+      description: Liste les conditions nécessaires à la validation de la user story
+      placeholder: |
+        - [ ] Critère 1
+        - [ ] Critère 2
+        - [ ] Critère 3
+    validations:
+      required: true
+  - type: textarea
+    id: informations
+    attributes:
+      label: Informations complémentaires
+      description: Ajoute toute information utile à la compréhension de la user story
+      placeholder: Contraintes, références, liens vers d'autres Issues
+  - type: upload
+    id: files
+    attributes:
+      label: Fichiers
+      description: Ajoute tout fichier utile à la compréhension de la user story
+    validations:
+      accept: "png,jpg,jpeg,svg,webp,pdf" 
