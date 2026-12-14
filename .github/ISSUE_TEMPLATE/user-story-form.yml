@@ -1,8 +1,7 @@
-name: User story (Formulaire)
+name: User story
+type: User story
 description: Création d'une user story
 title: '[US] '
-labels: 
-  - user-story
 body:
   - type: dropdown
     id: role

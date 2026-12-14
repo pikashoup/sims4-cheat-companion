@@ -1,0 +1,40 @@
+name: Epic
+type: Epic
+description: Création d'un Epic
+title: '[EPIC] '
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Objectif fonctionnel
+      description: Quel besoin global cet Epic doit-il satisfaire ?
+      placeholder: Permettre au joueur de...
+    validations: 
+      required: true
+  - type: textarea
+    id: perimeter
+    attributes: 
+      label: Périmètre fonctionnel
+      description: Quels besoins sont couverts par cet Epic ?
+      placeholder: |
+        - Fonctionnalité 1
+        - Fonctionnalité 2
+        - Fonctionnalité 3
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Objectif de livraison
+      options:
+        - MVP
+        - V1.0 hors MVP
+        - Plusieurs versions
+      multiple: false
+    validations:
+      required: true
+  - type: textarea
+    id: informations
+    attributes:
+      label: Informations complémentaires
+      placeholder: Contraintes, références, liens vers d'autres Issues
