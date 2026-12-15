@@ -1,0 +1,663 @@
+﻿code;priorite;reference;objet;constat;traitement
+DESCRIPTION_PROVISOIRE;P2;C002;households.make_bills_delinquent;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C009;households.get_value {householdId};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C016;camera.focus_on_position;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C017;camera.shake;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C019;careers.list_careers;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C020;careers.offer_assignments;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C021;careers.offer_specific_assignment;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C022;careers.show_early_warning_dialog;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C023;carry.get_carried_objects;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C026;death.kill_many_npcs;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C027;debug.force_error;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C028;debug.force_neighbors_home;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C029;debug.toggle_initial_story_progression;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C032;fire.alert_all_sims;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C036;fullscreen;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C038;gardening.cleanup_gardening_objects;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C039;greetings.make_all_sims_ungreeted;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C040;greetings.toggle_greeted_rel_bit;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C070;debug.enable_wedding {simId1} {simId2};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C075;greetings.make_sim_ungreeted {simId};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C116;bucks.update_bucks_by_amount {bucksType} {amount};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C117;bucks.lock_all_perks_for_bucks_type {bucksType} {simId} {state};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C118;bucks.unlock_perk {perk} true;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C119;bucks.unlock_perk {perk} true {bucksType} {simId};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C120;careers.add_career {career};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C121;careers.demote {career};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C122;careers.promote {career};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C123;careers.remove_career {career};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C124;careers.retire {career};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C131;traits.equip_trait {trait};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C132;traits.remove_trait {trait};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C134;clubs.add_sim_to_club;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C135;clubs.remove_sim_from_club;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C136;seasons.advance_season;Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C138;seasons.set_season {season};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C139;seasons.set_season_length {length};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C142;famepoints {amount};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C143;eco_footprint.set_eco_footprint_state {state};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C146;stats.set_skill_level {skill} {level} {horseId};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C147;bb.increaserentalunitcap {state};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+DESCRIPTION_PROVISOIRE;P2;C148;bucks.lock_perk {perk} {bucksType} {simId};Pas de description dans inventaire harmonisé ni correspondance exacte du catalogue de base.;Description rédigée en V0.2.
+LABEL_MANQUANT;P2;P0007;motive_toddler_attention;Aucun libellé fourni.;Libellé renseigné en V0.2 : Attention (bambin)
+LABEL_MANQUANT;P2;P0011;adult_writer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Écrivain
+LABEL_MANQUANT;P2;P0134;anger;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mort de colère
+LABEL_MANQUANT;P2;P0136;drown;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mort par noyade
+LABEL_MANQUANT;P2;P0137;exhaust;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mort d’épuisement
+LABEL_MANQUANT;P2;P0139;ghost_cowplant;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : plante vache
+LABEL_MANQUANT;P2;P0140;ghost_electrocution;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : électrocution
+LABEL_MANQUANT;P2;P0141;ghost_embarrassment;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : embarras
+LABEL_MANQUANT;P2;P0142;ghost_fire;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : incendie
+LABEL_MANQUANT;P2;P0143;ghost_laugh;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : rire
+LABEL_MANQUANT;P2;P0144;hunger;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mort de faim
+LABEL_MANQUANT;P2;P0145;oldage;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mort de vieillesse
+LABEL_MANQUANT;P2;P0476;AdditionalWorker_1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Employé supplémentaire 1
+LABEL_MANQUANT;P2;P0477;AdditionalWorker_2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Employé supplémentaire 2
+LABEL_MANQUANT;P2;P0478;CheckoutSpeed_Large;Aucun libellé fourni.;Libellé renseigné en V0.2 : Encaissement très rapide
+LABEL_MANQUANT;P2;P0479;CheckoutSpeed_Small;Aucun libellé fourni.;Libellé renseigné en V0.2 : Encaissement rapide
+LABEL_MANQUANT;P2;P0480;CustomerBrowseTime;Aucun libellé fourni.;Libellé renseigné en V0.2 : Temps de visite des clients prolongé
+LABEL_MANQUANT;P2;P0481;CustomerPurchaseIntent;Aucun libellé fourni.;Libellé renseigné en V0.2 : Intention d’achat accrue
+LABEL_MANQUANT;P2;P0482;DecreaseRestocking_Temporary;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réapprovisionnement moins cher temporairement
+LABEL_MANQUANT;P2;P0483;DescreaseRestockingCost;Aucun libellé fourni.;Libellé renseigné en V0.2 : Coût de réapprovisionnement réduit
+LABEL_MANQUANT;P2;P0484;ImproveManagementSocials;Aucun libellé fourni.;Libellé renseigné en V0.2 : Interactions de gestion améliorées
+LABEL_MANQUANT;P2;P0485;ImproveRetailSocials;Aucun libellé fourni.;Libellé renseigné en V0.2 : Interactions de vente améliorées
+LABEL_MANQUANT;P2;P0486;InstantRestock;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réapprovisionnement instantané
+LABEL_MANQUANT;P2;P0487;PedestalMimic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Présentoir supplémentaire
+LABEL_MANQUANT;P2;P0488;RegisterMimic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Caisse enregistreuse supplémentaire
+LABEL_MANQUANT;P2;P0489;RestockSpeed_Large;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réapprovisionnement très rapide
+LABEL_MANQUANT;P2;P0490;RestockSpeed_Small;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réapprovisionnement rapide
+LABEL_MANQUANT;P2;P0491;RetailOutfit;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tenue de commerce
+LABEL_MANQUANT;P2;P0492;SignageMimic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Enseigne supplémentaire
+LABEL_MANQUANT;P2;P0493;StorePlacard_1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Plaque de commerce 1
+LABEL_MANQUANT;P2;P0494;StorePlacard_2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Plaque de commerce 2
+LABEL_MANQUANT;P2;P0495;SureSaleSocial;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vente garantie
+LABEL_MANQUANT;P2;P0496;adult_active_scientist;Aucun libellé fourni.;Libellé renseigné en V0.2 : Scientifique
+LABEL_MANQUANT;P2;P0497;detective;Aucun libellé fourni.;Libellé renseigné en V0.2 : Détective
+LABEL_MANQUANT;P2;P0498;doctor;Aucun libellé fourni.;Libellé renseigné en V0.2 : Médecin
+LABEL_MANQUANT;P2;P0499;major_baking;Aucun libellé fourni.;Libellé renseigné en V0.2 : Pâtisserie
+LABEL_MANQUANT;P2;P0500;retail_maintenance;Aucun libellé fourni.;Libellé renseigné en V0.2 : Entretien du commerce
+LABEL_MANQUANT;P2;P0501;retail_sales;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vente
+LABEL_MANQUANT;P2;P0502;retail_workethic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Éthique professionnelle
+LABEL_MANQUANT;P2;P0504;trait_OccultAlien;Aucun libellé fourni.;Libellé renseigné en V0.2 : Extraterrestre
+LABEL_MANQUANT;P2;P0514;Major_DJ;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mixage DJ (variante)
+LABEL_MANQUANT;P2;P0515;Major_DJMixing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mixage DJ
+LABEL_MANQUANT;P2;P0516;Minor_Dancing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Danse
+LABEL_MANQUANT;P2;P0518;activist;Aucun libellé fourni.;Libellé renseigné en V0.2 : Politique
+LABEL_MANQUANT;P2;P0519;adult_critic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Critique
+LABEL_MANQUANT;P2;P0520;socialmedia;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réseaux sociaux
+LABEL_MANQUANT;P2;P0521;major_singing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Chant
+LABEL_MANQUANT;P2;P0523;AdditionalVet_1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vétérinaire supplémentaire 1
+LABEL_MANQUANT;P2;P0524;AdditionalVet_2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vétérinaire supplémentaire 2
+LABEL_MANQUANT;P2;P0525;ReducePetStress;Aucun libellé fourni.;Libellé renseigné en V0.2 : Stress des animaux réduit
+LABEL_MANQUANT;P2;P0526;SupplyQuality;Aucun libellé fourni.;Libellé renseigné en V0.2 : Qualité des fournitures
+LABEL_MANQUANT;P2;P0527;UnlockCASItem;Aucun libellé fourni.;Libellé renseigné en V0.2 : Élément du CAS débloqué
+LABEL_MANQUANT;P2;P0528;vetperks_InspirationalSpeechSocial;Aucun libellé fourni.;Libellé renseigné en V0.2 : Discours motivant (clinique)
+LABEL_MANQUANT;P2;P0529;vetperks_LengthenImpatienceTimeout;Aucun libellé fourni.;Libellé renseigné en V0.2 : Clients plus patients (clinique)
+LABEL_MANQUANT;P2;P0530;vetperks_LowerChanceBadEvents_Small;Aucun libellé fourni.;Libellé renseigné en V0.2 : Moins d’incidents (clinique)
+LABEL_MANQUANT;P2;P0531;vetperks_LowerEmployeeTrainingCost;Aucun libellé fourni.;Libellé renseigné en V0.2 : Formation du personnel moins chère (clinique)
+LABEL_MANQUANT;P2;P0532;vetperks_MoreCustomers;Aucun libellé fourni.;Libellé renseigné en V0.2 : Plus de clients (clinique)
+LABEL_MANQUANT;P2;P0533;vet;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vétérinaire
+LABEL_MANQUANT;P2;P0534;Major_Vet;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vétérinaire
+LABEL_MANQUANT;P2;P0535;skill_Dog;Aucun libellé fourni.;Libellé renseigné en V0.2 : Dressage
+LABEL_MANQUANT;P2;P0536;LTR_SimToPet_Friendship_Main;Aucun libellé fourni.;Libellé renseigné en V0.2 : Amitié entre Sim et animal
+LABEL_MANQUANT;P2;P0538;Attraction;Aucun libellé fourni.;Libellé renseigné en V0.2 : Attirance
+LABEL_MANQUANT;P2;P0539;Ghost_OldAge;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : vieillesse
+LABEL_MANQUANT;P2;P0540;Adult_Gardener;Aucun libellé fourni.;Libellé renseigné en V0.2 : Jardinier
+LABEL_MANQUANT;P2;P0541;Scout;Aucun libellé fourni.;Libellé renseigné en V0.2 : Scoutisme
+LABEL_MANQUANT;P2;P0542;Hidden_Skating;Aucun libellé fourni.;Libellé renseigné en V0.2 : Patinage
+LABEL_MANQUANT;P2;P0543;Major_Flowerarranging;Aucun libellé fourni.;Libellé renseigné en V0.2 : Composition florale
+LABEL_MANQUANT;P2;P0544;statistic_skill_AdultMajor_FlowerArranging;Aucun libellé fourni.;Libellé renseigné en V0.2 : Composition florale (variante)
+LABEL_MANQUANT;P2;P0545;0;Aucun libellé fourni.;Libellé renseigné en V0.2 : 7 jours (code 0)
+LABEL_MANQUANT;P2;P0546;1;Aucun libellé fourni.;Libellé renseigné en V0.2 : 14 jours (code 1)
+LABEL_MANQUANT;P2;P0547;3;Aucun libellé fourni.;Libellé renseigné en V0.2 : 28 jours (code 3)
+LABEL_MANQUANT;P2;P0565;0;Aucun libellé fourni.;Libellé renseigné en V0.2 : Été
+LABEL_MANQUANT;P2;P0566;1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Automne
+LABEL_MANQUANT;P2;P0567;2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Hiver
+LABEL_MANQUANT;P2;P0568;3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Printemps
+LABEL_MANQUANT;P2;P0570;BurningMan;Aucun libellé fourni.;Libellé renseigné en V0.2 : Résistance à la chaleur extrême
+LABEL_MANQUANT;P2;P0571;ColdAcclimation;Aucun libellé fourni.;Libellé renseigné en V0.2 : Acclimatation au froid
+LABEL_MANQUANT;P2;P0572;FatherWinterBaby;Aucun libellé fourni.;Libellé renseigné en V0.2 : Enfant du Père Hiver
+LABEL_MANQUANT;P2;P0573;Ghost_Frozen;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : gel
+LABEL_MANQUANT;P2;P0574;Ghost_Lightning;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : foudre
+LABEL_MANQUANT;P2;P0575;Ghost_Overheat;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : surchauffe
+LABEL_MANQUANT;P2;P0576;HeatAcclimation;Aucun libellé fourni.;Libellé renseigné en V0.2 : Acclimatation à la chaleur
+LABEL_MANQUANT;P2;P0577;IceMan;Aucun libellé fourni.;Libellé renseigné en V0.2 : Résistance au froid extrême
+LABEL_MANQUANT;P2;P0578;ScoutingAptitude;Aucun libellé fourni.;Libellé renseigné en V0.2 : Aptitude au scoutisme
+LABEL_MANQUANT;P2;P0579;Stormchaser;Aucun libellé fourni.;Libellé renseigné en V0.2 : Chasseur d’orages
+LABEL_MANQUANT;P2;P0580;Waterproof;Aucun libellé fourni.;Libellé renseigné en V0.2 : Imperméable
+LABEL_MANQUANT;P2;P0581;AllNighter;Aucun libellé fourni.;Libellé renseigné en V0.2 : Nuit blanche
+LABEL_MANQUANT;P2;P0582;CareerHopper;Aucun libellé fourni.;Libellé renseigné en V0.2 : Changement de carrière facilité
+LABEL_MANQUANT;P2;P0583;CelebuSerum;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sérum de célébrité
+LABEL_MANQUANT;P2;P0584;CorporatePartnership;Aucun libellé fourni.;Libellé renseigné en V0.2 : Partenariat commercial
+LABEL_MANQUANT;P2;P0585;EasyStreet;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vie facile
+LABEL_MANQUANT;P2;P0586;EstablishedName;Aucun libellé fourni.;Libellé renseigné en V0.2 : Nom reconnu
+LABEL_MANQUANT;P2;P0587;FanFavorite;Aucun libellé fourni.;Libellé renseigné en V0.2 : Favori du public
+LABEL_MANQUANT;P2;P0588;FeudBringer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fauteur de rivalités
+LABEL_MANQUANT;P2;P0589;GivingBack;Aucun libellé fourni.;Libellé renseigné en V0.2 : Rendre à la communauté
+LABEL_MANQUANT;P2;P0590;GoodReputation_Rally;Aucun libellé fourni.;Libellé renseigné en V0.2 : Rassembler grâce à sa réputation
+LABEL_MANQUANT;P2;P0591;Influencer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Influenceur
+LABEL_MANQUANT;P2;P0592;InstantBesties;Aucun libellé fourni.;Libellé renseigné en V0.2 : Amitiés instantanées
+LABEL_MANQUANT;P2;P0593;LifestyleBrand;Aucun libellé fourni.;Libellé renseigné en V0.2 : Marque de style de vie
+LABEL_MANQUANT;P2;P0594;Networking;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réseautage
+LABEL_MANQUANT;P2;P0595;Noticeable;Aucun libellé fourni.;Libellé renseigné en V0.2 : Remarqué
+LABEL_MANQUANT;P2;P0596;PlayTheVillain;Aucun libellé fourni.;Libellé renseigné en V0.2 : Jouer le méchant
+LABEL_MANQUANT;P2;P0597;PRPerson;Aucun libellé fourni.;Libellé renseigné en V0.2 : Agent de relations publiques
+LABEL_MANQUANT;P2;P0598;Squad;Aucun libellé fourni.;Libellé renseigné en V0.2 : Entourage
+LABEL_MANQUANT;P2;P0599;StarTreatment;Aucun libellé fourni.;Libellé renseigné en V0.2 : Traitement de star
+LABEL_MANQUANT;P2;P0600;Trailblazer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Précurseur
+LABEL_MANQUANT;P2;P0601;WhosBad;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mauvaise réputation assumée
+LABEL_MANQUANT;P2;P0602;Actor;Aucun libellé fourni.;Libellé renseigné en V0.2 : Acteur
+LABEL_MANQUANT;P2;P0603;DramaClub;Aucun libellé fourni.;Libellé renseigné en V0.2 : Club de théâtre
+LABEL_MANQUANT;P2;P0604;Major_Acting;Aucun libellé fourni.;Libellé renseigné en V0.2 : Jeu d’acteur
+LABEL_MANQUANT;P2;P0605;Minor_Media;Aucun libellé fourni.;Libellé renseigné en V0.2 : Production de médias
+LABEL_MANQUANT;P2;P0607;UnstoppableFame;Aucun libellé fourni.;Libellé renseigné en V0.2 : Célébrité inébranlable
+LABEL_MANQUANT;P2;P0608;WorldRenownedActor;Aucun libellé fourni.;Libellé renseigné en V0.2 : Acteur de renommée mondiale
+LABEL_MANQUANT;P2;P0609;Conservationist;Aucun libellé fourni.;Libellé renseigné en V0.2 : Écologiste
+LABEL_MANQUANT;P2;P0610;PartTime_Diver;Aucun libellé fourni.;Libellé renseigné en V0.2 : Plongeur (temps partiel)
+LABEL_MANQUANT;P2;P0611;PartTime_Fisherman;Aucun libellé fourni.;Libellé renseigné en V0.2 : Pêcheur (temps partiel)
+LABEL_MANQUANT;P2;P0612;PartTime_Lifeguard;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître-nageur (temps partiel)
+LABEL_MANQUANT;P2;P0613;Teen_Lifeguard;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître-nageur (ado)
+LABEL_MANQUANT;P2;P0615;trait_BeachBum_LaidBack;Aucun libellé fourni.;Libellé renseigné en V0.2 : Décontracté
+LABEL_MANQUANT;P2;P0616;trait_FriendOfTheSea;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ami de la mer
+LABEL_MANQUANT;P2;P0617;trait_Hidden_IslandAncestor_Elemental;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ancêtre insulaire élémentaire (trait caché)
+LABEL_MANQUANT;P2;P0618;trait_NaturalSpeaker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Orateur naturel
+LABEL_MANQUANT;P2;P0619;trait_OccultMermaid;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sirène
+LABEL_MANQUANT;P2;P0620;trait_OccultMermaid_MermaidForm;Aucun libellé fourni.;Libellé renseigné en V0.2 : Forme de sirène
+LABEL_MANQUANT;P2;P0621;career_volunteer_E-Sports;Aucun libellé fourni.;Libellé renseigné en V0.2 : Équipe d’e-sport
+LABEL_MANQUANT;P2;P0622;careers_volunteer_SoccerTeam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Équipe de football universitaire
+LABEL_MANQUANT;P2;P0623;Education;Aucun libellé fourni.;Libellé renseigné en V0.2 : Éducation
+LABEL_MANQUANT;P2;P0624;Engineering;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ingénieur
+LABEL_MANQUANT;P2;P0625;Law;Aucun libellé fourni.;Libellé renseigné en V0.2 : Droit
+LABEL_MANQUANT;P2;P0626;Major_ResearchDebate;Aucun libellé fourni.;Libellé renseigné en V0.2 : Recherche et débat
+LABEL_MANQUANT;P2;P0627;Major_Robotics;Aucun libellé fourni.;Libellé renseigné en V0.2 : Robotique
+LABEL_MANQUANT;P2;P0629;trait_Humanoid_Robots_MainTrait;Aucun libellé fourni.;Libellé renseigné en V0.2 : Servo (robot humanoïde)
+LABEL_MANQUANT;P2;P0630;trait_University_ArtHistoryDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire de l’art (BA)
+LABEL_MANQUANT;P2;P0631;trait_University_ArtHistoryDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire de l’art (BA, avec mention)
+LABEL_MANQUANT;P2;P0632;trait_University_ArtHistoryDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire de l’art (BS)
+LABEL_MANQUANT;P2;P0633;trait_University_ArtHistoryDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire de l’art (BS, avec mention)
+LABEL_MANQUANT;P2;P0634;trait_University_BiologyDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Biologie (BA)
+LABEL_MANQUANT;P2;P0635;trait_University_BiologyDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Biologie (BA, avec mention)
+LABEL_MANQUANT;P2;P0636;trait_University_BiologyDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Biologie (BS)
+LABEL_MANQUANT;P2;P0637;trait_University_BiologyDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Biologie (BS, avec mention)
+LABEL_MANQUANT;P2;P0638;trait_University_CommunicationsDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Communication (BA)
+LABEL_MANQUANT;P2;P0639;trait_University_CommunicationsDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Communication (BA, avec mention)
+LABEL_MANQUANT;P2;P0640;trait_University_CommunicationsDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Communication (BS)
+LABEL_MANQUANT;P2;P0641;trait_University_CommunicationsDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Communication (BS, avec mention)
+LABEL_MANQUANT;P2;P0642;trait_University_ComputerScienceDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Informatique (BA)
+LABEL_MANQUANT;P2;P0643;trait_University_ComputerScienceDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Informatique (BA, avec mention)
+LABEL_MANQUANT;P2;P0644;trait_University_ComputerScienceDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Informatique (BS)
+LABEL_MANQUANT;P2;P0645;trait_University_ComputerScienceDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Informatique (BS, avec mention)
+LABEL_MANQUANT;P2;P0646;trait_University_CulinaryArtsDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Arts culinaires (BA)
+LABEL_MANQUANT;P2;P0647;trait_University_CulinaryArtsDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Arts culinaires (BA, avec mention)
+LABEL_MANQUANT;P2;P0648;trait_University_CulinaryArtsDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Arts culinaires (BS)
+LABEL_MANQUANT;P2;P0649;trait_University_CulinaryArtsDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Arts culinaires (BS, avec mention)
+LABEL_MANQUANT;P2;P0650;trait_University_DramaDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Art dramatique (BA)
+LABEL_MANQUANT;P2;P0651;trait_University_DramaDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Art dramatique (BA, avec mention)
+LABEL_MANQUANT;P2;P0652;trait_University_DramaDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Art dramatique (BS)
+LABEL_MANQUANT;P2;P0653;trait_University_DramaDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Art dramatique (BS, avec mention)
+LABEL_MANQUANT;P2;P0654;trait_University_EconomicsDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Économie (BA)
+LABEL_MANQUANT;P2;P0655;trait_University_EconomicsDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Économie (BA, avec mention)
+LABEL_MANQUANT;P2;P0656;trait_University_EconomicsDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Économie (BS)
+LABEL_MANQUANT;P2;P0657;trait_University_EconomicsDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Économie (BS, avec mention)
+LABEL_MANQUANT;P2;P0658;trait_University_FineArtDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Beaux-arts (BA)
+LABEL_MANQUANT;P2;P0659;trait_University_FineArtDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Beaux-arts (BA, avec mention)
+LABEL_MANQUANT;P2;P0660;trait_University_FineArtDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Beaux-arts (BS)
+LABEL_MANQUANT;P2;P0661;trait_University_FineArtDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Beaux-arts (BS, avec mention)
+LABEL_MANQUANT;P2;P0662;trait_University_HistoryDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire (BA)
+LABEL_MANQUANT;P2;P0663;trait_University_HistoryDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire (BA, avec mention)
+LABEL_MANQUANT;P2;P0664;trait_University_HistoryDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire (BS)
+LABEL_MANQUANT;P2;P0665;trait_University_HistoryDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Histoire (BS, avec mention)
+LABEL_MANQUANT;P2;P0666;trait_University_LanguageAndLiteratureDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Langue et littérature (BA)
+LABEL_MANQUANT;P2;P0667;trait_University_LanguageAndLiteratureDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Langue et littérature (BA, avec mention)
+LABEL_MANQUANT;P2;P0668;trait_University_LanguageAndLiteratureDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Langue et littérature (BS)
+LABEL_MANQUANT;P2;P0669;trait_University_LanguageAndLiteratureDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Langue et littérature (BS, avec mention)
+LABEL_MANQUANT;P2;P0670;trait_University_PhysicsDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Physique (BA)
+LABEL_MANQUANT;P2;P0671;trait_University_PhysicsDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Physique (BA, avec mention)
+LABEL_MANQUANT;P2;P0672;trait_University_PhysicsDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Physique (BS)
+LABEL_MANQUANT;P2;P0673;trait_University_PhysicsDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Physique (BS, avec mention)
+LABEL_MANQUANT;P2;P0674;trait_University_PsychologyDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Psychologie (BA)
+LABEL_MANQUANT;P2;P0675;trait_University_PsychologyDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Psychologie (BA, avec mention)
+LABEL_MANQUANT;P2;P0676;trait_University_PsychologyDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Psychologie (BS)
+LABEL_MANQUANT;P2;P0677;trait_University_PsychologyDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Psychologie (BS, avec mention)
+LABEL_MANQUANT;P2;P0678;trait_University_VillainyDegreeBA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Infamie (BA)
+LABEL_MANQUANT;P2;P0679;trait_University_VillainyDegreeBAHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Infamie (BA, avec mention)
+LABEL_MANQUANT;P2;P0680;trait_University_VillainyDegreeBS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Infamie (BS)
+LABEL_MANQUANT;P2;P0681;trait_University_VillainyDegreeBSHonors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme : Infamie (BS, avec mention)
+LABEL_MANQUANT;P2;P0682;careers_Adult_CivilDesigner;Aucun libellé fourni.;Libellé renseigné en V0.2 : Concepteur civil
+LABEL_MANQUANT;P2;P0683;careers_Adult_Freelancer_Agency_Maker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fabricant indépendant
+LABEL_MANQUANT;P2;P0684;AdultMajor_Fabrication;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fabrication
+LABEL_MANQUANT;P2;P0685;AdultMinor_JuiceFizzing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fabrication de jus pétillant
+LABEL_MANQUANT;P2;P0686;0;Aucun libellé fourni.;Libellé renseigné en V0.2 : Écologique
+LABEL_MANQUANT;P2;P0687;1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Neutre
+LABEL_MANQUANT;P2;P0688;2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Industrielle
+LABEL_MANQUANT;P2;P0690;trait_ChampionOfThePeople;Aucun libellé fourni.;Libellé renseigné en V0.2 : Champion du peuple
+LABEL_MANQUANT;P2;P0691;trait_eco_master;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître de l’écologie
+LABEL_MANQUANT;P2;P0692;trait_EcoEngineer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ingénieur écologique
+LABEL_MANQUANT;P2;P0693;trait_entrepreneur;Aucun libellé fourni.;Libellé renseigné en V0.2 : Entrepreneur
+LABEL_MANQUANT;P2;P0694;trait_Fizzyhead;Aucun libellé fourni.;Libellé renseigné en V0.2 : Passionné de jus pétillant
+LABEL_MANQUANT;P2;P0695;trait_Ghost_Beetle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : scarabées
+LABEL_MANQUANT;P2;P0696;trait_Ghost_Flies;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : mouches
+LABEL_MANQUANT;P2;P0697;trait_makerNPC;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fabricant PNJ (trait caché)
+LABEL_MANQUANT;P2;P0698;trait_MasterMaker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître de la fabrication
+LABEL_MANQUANT;P2;P0699;trait_Nature_InfluentialIndividual;Aucun libellé fourni.;Libellé renseigné en V0.2 : Personnalité influente
+LABEL_MANQUANT;P2;P0700;corporateworker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Salarié d’entreprise
+LABEL_MANQUANT;P2;P0701;Major_RockClimbing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Escalade
+LABEL_MANQUANT;P2;P0702;Major_Skiing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ski
+LABEL_MANQUANT;P2;P0703;Major_Snowboarding;Aucun libellé fourni.;Libellé renseigné en V0.2 : Snowboard
+LABEL_MANQUANT;P2;P0705;ghost_vendingmachine;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : distributeur automatique
+LABEL_MANQUANT;P2;P0706;Trait_CorporateWorker_CharismaticCrooner;Aucun libellé fourni.;Libellé renseigné en V0.2 : Chanteur charismatique
+LABEL_MANQUANT;P2;P0707;Trait_CorporateWorker_LegendaryStamina;Aucun libellé fourni.;Libellé renseigné en V0.2 : Endurance légendaire
+LABEL_MANQUANT;P2;P0708;trait_excursion_mountaineer_rank1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alpiniste (rang 1)
+LABEL_MANQUANT;P2;P0709;trait_excursion_mountaineer_rank2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alpiniste (rang 2)
+LABEL_MANQUANT;P2;P0710;trait_excursion_mountaineer_rank3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alpiniste (rang 3)
+LABEL_MANQUANT;P2;P0711;trait_Lifestyles_AdrenalineSeeker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : recherche d’adrénaline
+LABEL_MANQUANT;P2;P0712;trait_Lifestyles_CloseKnit;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : cercle d’amis restreint
+LABEL_MANQUANT;P2;P0713;trait_Lifestyles_CoffeeFanatic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : accro au café
+LABEL_MANQUANT;P2;P0714;trait_Lifestyles_Energetic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : énergique
+LABEL_MANQUANT;P2;P0715;trait_Lifestyles_FrequentTraveler;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : voyageur fréquent
+LABEL_MANQUANT;P2;P0716;trait_Lifestyles_HealthFoodNut;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : alimentation saine
+LABEL_MANQUANT;P2;P0717;trait_Lifestyles_HungryForLove;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : en quête d’amour
+LABEL_MANQUANT;P2;P0718;trait_Lifestyles_Indoorsy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : préfère l’intérieur
+LABEL_MANQUANT;P2;P0719;trait_Lifestyles_JunkFoodDevourer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : malbouffe
+LABEL_MANQUANT;P2;P0720;trait_Lifestyles_Networker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : grand réseau social
+LABEL_MANQUANT;P2;P0721;trait_Lifestyles_NoNeedForRomance;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : pas besoin de romance
+LABEL_MANQUANT;P2;P0722;trait_Lifestyles_Outdoorsy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : préfère l’extérieur
+LABEL_MANQUANT;P2;P0723;trait_Lifestyles_Sedentary;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : sédentaire
+LABEL_MANQUANT;P2;P0724;trait_Lifestyles_Techie;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : technophile
+LABEL_MANQUANT;P2;P0725;trait_Lifestyles_Technophobe;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : technophobe
+LABEL_MANQUANT;P2;P0726;trait_Lifestyles_Workaholic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mode de vie : bourreau de travail
+LABEL_MANQUANT;P2;P0727;Trait_SurvivalInstinct;Aucun libellé fourni.;Libellé renseigné en V0.2 : Instinct de survie
+LABEL_MANQUANT;P2;P0728;Trait_WorldlyKnowledge;Aucun libellé fourni.;Libellé renseigné en V0.2 : Connaissance du monde
+LABEL_MANQUANT;P2;P0729;Skill_CrossStitch;Aucun libellé fourni.;Libellé renseigné en V0.2 : Point de croix
+LABEL_MANQUANT;P2;P0731;trait_Nature_Country;Aucun libellé fourni.;Libellé renseigné en V0.2 : Passion de la campagne
+LABEL_MANQUANT;P2;P0732;career_Teen_Highschool;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lycée
+LABEL_MANQUANT;P2;P0733;careers_Adult_PartTime_SimsfluencerSideHustle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Simfluenceur (adulte)
+LABEL_MANQUANT;P2;P0734;careers_Adult_PartTime_StreamerSideHustle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Streamer de jeux vidéo (adulte)
+LABEL_MANQUANT;P2;P0735;careers_Volunteer_HSTeam_CheerTeam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Équipe de cheerleading
+LABEL_MANQUANT;P2;P0736;careers_Volunteer_HSTeam_ChessTeam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Club d’échecs
+LABEL_MANQUANT;P2;P0737;careers_Volunteer_HSTeam_ComputerTeam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Club informatique
+LABEL_MANQUANT;P2;P0738;careers_Volunteer_HSTeam_FootballTeam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Équipe de football américain
+LABEL_MANQUANT;P2;P0739;cheer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Cheerleading
+LABEL_MANQUANT;P2;P0740;chess;Aucun libellé fourni.;Libellé renseigné en V0.2 : Échecs
+LABEL_MANQUANT;P2;P0741;computer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Informatique
+LABEL_MANQUANT;P2;P0742;football;Aucun libellé fourni.;Libellé renseigné en V0.2 : Football américain
+LABEL_MANQUANT;P2;P0743;hsteam_cheerteam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Cheerleading (lycée)
+LABEL_MANQUANT;P2;P0744;hsteam_chessteam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Échecs (lycée)
+LABEL_MANQUANT;P2;P0745;hsteam_computerteam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Informatique (lycée)
+LABEL_MANQUANT;P2;P0746;hsteam_footballteam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Football américain (lycée)
+LABEL_MANQUANT;P2;P0747;parttime_simsfluencersidehustle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Simfluenceur (temps partiel)
+LABEL_MANQUANT;P2;P0748;parttime_streamersidehustle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Streamer de jeux vidéo (temps partiel)
+LABEL_MANQUANT;P2;P0749;teen_simsfluencersidehustle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Simfluenceur (ado)
+LABEL_MANQUANT;P2;P0750;teen_streamersidehustle;Aucun libellé fourni.;Libellé renseigné en V0.2 : Streamer de jeux vidéo (ado)
+LABEL_MANQUANT;P2;P0751;adultminor_entrepreneur;Aucun libellé fourni.;Libellé renseigné en V0.2 : Entrepreneuriat
+LABEL_MANQUANT;P2;P0752;sentimentTrack_Actor_CloseTo_Target_ST_ThrowFootballBondingMoment;Aucun libellé fourni.;Libellé renseigné en V0.2 : Complicité lors d’un lancer de ballon
+LABEL_MANQUANT;P2;P0753;sentimenttrack_bitter_st_hsprom_noprominvite;Aucun libellé fourni.;Libellé renseigné en V0.2 : Rancœur : pas d’invitation au bal
+LABEL_MANQUANT;P2;P0754;sentimenttrack_close_lt_iknowtheyvegotmyback;Aucun libellé fourni.;Libellé renseigné en V0.2 : Je sais que je peux compter sur cette personne
+LABEL_MANQUANT;P2;P0755;sentimenttrack_close_lt_theyunderstand;Aucun libellé fourni.;Libellé renseigné en V0.2 : Cette personne me comprend
+LABEL_MANQUANT;P2;P0756;sentimenttrack_close_lt_twopeasinapod;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inséparables
+LABEL_MANQUANT;P2;P0757;sentimenttrack_close_st_goodfirstimpression;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bonne première impression
+LABEL_MANQUANT;P2;P0758;sentimenttrack_close_st_hsprom_skippingpromtoether;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sécher le bal ensemble
+LABEL_MANQUANT;P2;P0759;sentimenttrack_close_st_throwfootballbondingmoment;Aucun libellé fourni.;Libellé renseigné en V0.2 : Complicité au lancer de ballon
+LABEL_MANQUANT;P2;P0760;sentimenttrack_crush_lt_generic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Béguin
+LABEL_MANQUANT;P2;P0761;sentimenttrack_enamored_st_hsprom_impressedbypromposal;Aucun libellé fourni.;Libellé renseigné en V0.2 : Touché par la demande de bal
+LABEL_MANQUANT;P2;P0762;sentimenttrack_guilty_st_hsprom_brokenpact;Aucun libellé fourni.;Libellé renseigné en V0.2 : Culpabilité : pacte rompu
+LABEL_MANQUANT;P2;P0763;sentimenttrack_hurt_st_hsprom_brokenditchpromise;Aucun libellé fourni.;Libellé renseigné en V0.2 : Blessé par une promesse non tenue
+LABEL_MANQUANT;P2;P0764;sentimenttrack_needsdistance_st_friend;Aucun libellé fourni.;Libellé renseigné en V0.2 : Besoin de distance avec un ami
+LABEL_MANQUANT;P2;P0765;sentimenttrack_st_openablewindow_failevent;Aucun libellé fourni.;Libellé renseigné en V0.2 : Incident à la fenêtre
+LABEL_MANQUANT;P2;P0766;sentimenttrack_st_openablewindow_successevent;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réussite à la fenêtre
+LABEL_MANQUANT;P2;P0768;trait_Dauntless;Aucun libellé fourni.;Libellé renseigné en V0.2 : Intrépide
+LABEL_MANQUANT;P2;P0769;trait_Entrepreneur_TheKnowledge;Aucun libellé fourni.;Libellé renseigné en V0.2 : Savoir entrepreneurial
+LABEL_MANQUANT;P2;P0770;trait_Highflier;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ambitieux et performant
+LABEL_MANQUANT;P2;P0771;trait_HSExit_Dropout;Aucun libellé fourni.;Libellé renseigné en V0.2 : Abandon scolaire
+LABEL_MANQUANT;P2;P0772;trait_HSExit_EarnedGED;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme d’équivalence obtenu
+LABEL_MANQUANT;P2;P0773;trait_HSExit_Expelled;Aucun libellé fourni.;Libellé renseigné en V0.2 : Exclusion du lycée
+LABEL_MANQUANT;P2;P0774;trait_HSExit_Graduate_Early;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme du lycée obtenu en avance
+LABEL_MANQUANT;P2;P0775;trait_HSExit_Graduate_Honors;Aucun libellé fourni.;Libellé renseigné en V0.2 : Diplôme du lycée avec mention
+LABEL_MANQUANT;P2;P0776;trait_HSExit_Graduate_Valedictorian;Aucun libellé fourni.;Libellé renseigné en V0.2 : Major de promotion du lycée
+LABEL_MANQUANT;P2;P0777;trait_Iconic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Iconique
+LABEL_MANQUANT;P2;P0778;trait_Overachiever;Aucun libellé fourni.;Libellé renseigné en V0.2 : Perfectionniste scolaire
+LABEL_MANQUANT;P2;P0779;trait_PartyAnimal;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fêtard
+LABEL_MANQUANT;P2;P0780;trait_Relatable;Aucun libellé fourni.;Libellé renseigné en V0.2 : Facile à comprendre
+LABEL_MANQUANT;P2;P0781;trait_SociallyAwkward;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mal à l’aise en société
+LABEL_MANQUANT;P2;P0782;trait_TeenPranks_Prankster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Farceur du lycée
+LABEL_MANQUANT;P2;P0783;trait_Untroubled;Aucun libellé fourni.;Libellé renseigné en V0.2 : Imperturbable
+LABEL_MANQUANT;P2;P0784;sentimentTrack_Actor_CloseTo_Target_LT_BabyShower;Aucun libellé fourni.;Libellé renseigné en V0.2 : Complicité lors d’une fête prénatale
+LABEL_MANQUANT;P2;P0785;sentimentTrack_Actor_CloseTo_Target_ST_MoveIn_FromMovingIn;Aucun libellé fourni.;Libellé renseigné en V0.2 : Emménagement ensemble
+LABEL_MANQUANT;P2;P0787;trait_infant_happy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Nourrisson heureux
+LABEL_MANQUANT;P2;P0788;trait_infant_unhappy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Nourrisson malheureux
+LABEL_MANQUANT;P2;P0789;trait_top_notch_infant;Aucun libellé fourni.;Libellé renseigné en V0.2 : Nourrisson au top
+LABEL_MANQUANT;P2;P0935;AdultMajor_EquestrianSkill;Aucun libellé fourni.;Libellé renseigné en V0.2 : Équitation
+LABEL_MANQUANT;P2;P0936;AdultMinor_RanchNectar;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fabrication de nectar
+LABEL_MANQUANT;P2;P0937;Horse_Agility;Aucun libellé fourni.;Libellé renseigné en V0.2 : Agilité
+LABEL_MANQUANT;P2;P0938;Horse_Endurance;Aucun libellé fourni.;Libellé renseigné en V0.2 : Endurance
+LABEL_MANQUANT;P2;P0939;Horse_Jumping;Aucun libellé fourni.;Libellé renseigné en V0.2 : Saut d’obstacles
+LABEL_MANQUANT;P2;P0940;Horse_Temperament;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament
+LABEL_MANQUANT;P2;P0941;sentimentTrack_Actor_CloseTo_Target_ST_spouseCollectedManure;Aucun libellé fourni.;Libellé renseigné en V0.2 : Conjoint ayant ramassé du fumier
+LABEL_MANQUANT;P2;P0943;off;Aucun libellé fourni.;Libellé renseigné en V0.2 : Désactiver
+LABEL_MANQUANT;P2;P0944;on;Aucun libellé fourni.;Libellé renseigné en V0.2 : Activer
+LABEL_MANQUANT;P2;P0946;RomanceConsultant;Aucun libellé fourni.;Libellé renseigné en V0.2 : Consultant en amour
+LABEL_MANQUANT;P2;P0947;Major_Romance;Aucun libellé fourni.;Libellé renseigné en V0.2 : Romance
+LABEL_MANQUANT;P2;P0948;sentimentTrack_Actor_CloseTo_Target_ST_MakingItWork;Aucun libellé fourni.;Libellé renseigné en V0.2 : Faire fonctionner la relation
+LABEL_MANQUANT;P2;P0949;sentimentTrack_Actor_CloseTo_Target_ST_RelationshipCounseling_InTherapy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Thérapie de couple
+LABEL_MANQUANT;P2;P0951;trait_RomanticallyReserved;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réservé en amour
+LABEL_MANQUANT;P2;P0952;trait_romanticsage;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sage en amour
+LABEL_MANQUANT;P2;P0953;active_reaper;Aucun libellé fourni.;Libellé renseigné en V0.2 : Faucheur
+LABEL_MANQUANT;P2;P0954;mortician;Aucun libellé fourni.;Libellé renseigné en V0.2 : Pompes funèbres
+LABEL_MANQUANT;P2;P0955;Minor_Thanatology;Aucun libellé fourni.;Libellé renseigné en V0.2 : Thanatologie
+LABEL_MANQUANT;P2;P0956;sentimentTrack_Actor_CloseTo_Target_ST_WarmEmbrace;Aucun libellé fourni.;Libellé renseigné en V0.2 : Étreinte chaleureuse
+LABEL_MANQUANT;P2;P0957;sentimentTrack_Actor_CloseTo_Target_ST_Wills_FulfilledFuneralWishes;Aucun libellé fourni.;Libellé renseigné en V0.2 : Dernières volontés respectées
+LABEL_MANQUANT;P2;P0959;GhostWhisperer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Confident des fantômes
+LABEL_MANQUANT;P2;P0960;Grimborn;Aucun libellé fourni.;Libellé renseigné en V0.2 : Enfant de la Faucheuse
+LABEL_MANQUANT;P2;P0961;GrimDescendant;Aucun libellé fourni.;Libellé renseigné en V0.2 : Descendant de la Faucheuse
+LABEL_MANQUANT;P2;P0962;trait_ChasedByDeath;Aucun libellé fourni.;Libellé renseigné en V0.2 : Poursuivi par la mort
+LABEL_MANQUANT;P2;P0963;trait_macabre;Aucun libellé fourni.;Libellé renseigné en V0.2 : Macabre
+LABEL_MANQUANT;P2;P0964;trait_skeptic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sceptique
+LABEL_MANQUANT;P2;P0969;Major_Pottery;Aucun libellé fourni.;Libellé renseigné en V0.2 : Poterie
+LABEL_MANQUANT;P2;P0970;Major_Tattooing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tatouage
+LABEL_MANQUANT;P2;P0971;sentimentTrack_Actor_CloseTo_Target_LT_Mentorship_MentorToMentee;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lien entre mentor et élève
+LABEL_MANQUANT;P2;P0972;sentimentTrack_Actor_CloseTo_Target_ST_FamilyTattoo;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tatouage familial
+LABEL_MANQUANT;P2;P0973;sentimentTrack_Actor_CloseTo_Target_ST_FriendTattoo;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tatouage entre amis
+LABEL_MANQUANT;P2;P0974;rankedStatistic_SmallBusiness_Rank;Aucun libellé fourni.;Libellé renseigné en V0.2 : Rang de la petite entreprise
+LABEL_MANQUANT;P2;P0975;rankedStatistic_SmallBusiness_Reputation;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réputation de la petite entreprise
+LABEL_MANQUANT;P2;P0977;trait_shady;Aucun libellé fourni.;Libellé renseigné en V0.2 : Louche
+LABEL_MANQUANT;P2;P0983;Naturopath;Aucun libellé fourni.;Libellé renseigné en V0.2 : Naturopathe
+LABEL_MANQUANT;P2;P0984;Major_Apothecary;Aucun libellé fourni.;Libellé renseigné en V0.2 : Apothicaire
+LABEL_MANQUANT;P2;P0985;Skill_NLS;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vie en harmonie avec la nature (à confirmer)
+LABEL_MANQUANT;P2;P0986;sentimentTrack_Actor_CloseTo_Target_LT_EnchantedBond;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lien enchanté
+LABEL_MANQUANT;P2;P0987;rankedStatistic_FairyOccult_FairyXP;Aucun libellé fourni.;Libellé renseigné en V0.2 : Expérience de fée
+LABEL_MANQUANT;P2;P0989;DarkPath_DarkPixie;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lutin de la voie sombre
+LABEL_MANQUANT;P2;P0990;HighFaeLineage;Aucun libellé fourni.;Libellé renseigné en V0.2 : Haute lignée féerique
+LABEL_MANQUANT;P2;P0991;LightPath_LightPixie;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lutin de la voie lumineuse
+LABEL_MANQUANT;P2;P0992;NaturesBestBud;Aucun libellé fourni.;Libellé renseigné en V0.2 : Meilleur ami de la nature
+LABEL_MANQUANT;P2;P0993;trait_FairyStories_Initiation_IntoThePixieland;Aucun libellé fourni.;Libellé renseigné en V0.2 : Initiation au monde des fées
+LABEL_MANQUANT;P2;P0994;trait_Ghost_EmotionalStarvation;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : privation émotionnelle
+LABEL_MANQUANT;P2;P0995;Trait_Mystical;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mystique
+LABEL_MANQUANT;P2;P0996;trait_NaturalMeds_HealsWithPills;Aucun libellé fourni.;Libellé renseigné en V0.2 : Guérison par les médicaments
+LABEL_MANQUANT;P2;P0997;Trait_Plantlover;Aucun libellé fourni.;Libellé renseigné en V0.2 : Amoureux des plantes
+LABEL_MANQUANT;P2;P0998;trait_ProblemFairy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fée à problèmes
+LABEL_MANQUANT;P2;P0999;trait_Rogue;Aucun libellé fourni.;Libellé renseigné en V0.2 : Rebelle
+LABEL_MANQUANT;P2;P1001;parkworker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Employé de parc
+LABEL_MANQUANT;P2;P1002;diving;Aucun libellé fourni.;Libellé renseigné en V0.2 : Plongée
+LABEL_MANQUANT;P2;P1003;entomology;Aucun libellé fourni.;Libellé renseigné en V0.2 : Entomologie
+LABEL_MANQUANT;P2;P1004;major_papercraft;Aucun libellé fourni.;Libellé renseigné en V0.2 : Création en papier
+LABEL_MANQUANT;P2;P1005;skill_archery;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tir à l’arc
+LABEL_MANQUANT;P2;P1006;sentimentTrack_Actor_CloseTo_IF_ST_FriendToTheUnreal;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ami de l’irréel
+LABEL_MANQUANT;P2;P1007;sentimentTrack_Actor_CloseTo_Target_ST_Getaway_Alliance;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alliance en séjour
+LABEL_MANQUANT;P2;P1008;sentimentTrack_Actor_CloseTo_Target_ST_Getaway_Clique;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bande d’amis en séjour
+LABEL_MANQUANT;P2;P1009;sentimentTrack_Actor_CloseTo_Target_ST_HideAndSeek;Aucun libellé fourni.;Libellé renseigné en V0.2 : Partie de cache-cache
+LABEL_MANQUANT;P2;P1010;commodity_ChildhoodInspiration_Tracker_AboutScience;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : sciences
+LABEL_MANQUANT;P2;P1011;commodity_ChildhoodInspiration_Tracker_AboutTechnology;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : technologie
+LABEL_MANQUANT;P2;P1012;commodity_ChildhoodInspiration_Tracker_AspiringAuthor;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : devenir écrivain
+LABEL_MANQUANT;P2;P1013;commodity_ChildhoodInspiration_Tracker_BeActive;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : être actif
+LABEL_MANQUANT;P2;P1014;commodity_ChildhoodInspiration_Tracker_BeAHorsePerson;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : aimer les chevaux
+LABEL_MANQUANT;P2;P1015;commodity_ChildhoodInspiration_Tracker_BeTheGeek;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : être geek
+LABEL_MANQUANT;P2;P1016;commodity_ChildhoodInspiration_Tracker_BeUseful;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : être utile
+LABEL_MANQUANT;P2;P1018;trait_Competitive;Aucun libellé fourni.;Libellé renseigné en V0.2 : Compétitif
+LABEL_MANQUANT;P2;P1019;trait_Reward_ChildhoodInspiration_AboutCuisine;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : cuisine
+LABEL_MANQUANT;P2;P1020;trait_Reward_ChildhoodInspiration_BeAGoodStudent;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : bon élève
+LABEL_MANQUANT;P2;P1021;trait_Reward_ChildhoodInspiration_BeARogue;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : rebelle
+LABEL_MANQUANT;P2;P1022;trait_Reward_ChildhoodInspiration_BeATraveler;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : voyageur
+LABEL_MANQUANT;P2;P1023;trait_Reward_ChildhoodInspiration_BeAwayFromHome;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : loin de chez soi
+LABEL_MANQUANT;P2;P1024;trait_Reward_ChildhoodInspiration_BeCrafty;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : artisanat
+LABEL_MANQUANT;P2;P1025;trait_Reward_ChildhoodInspiration_BeUseful;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : être utile
+LABEL_MANQUANT;P2;P1026;trait_Reward_ChildhoodInspiration_EstablishAnImage;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : soigner son image
+LABEL_MANQUANT;P2;P1027;trait_Reward_ChildhoodInspiration_ExploreOcean;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : explorer l’océan
+LABEL_MANQUANT;P2;P1028;trait_Reward_ChildhoodInspiration_FeedYourself;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : se nourrir seul
+LABEL_MANQUANT;P2;P1029;trait_Reward_ChildhoodInspiration_FollowInFootsteps_OnTour;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : suivre une tournée
+LABEL_MANQUANT;P2;P1030;trait_Reward_ChildhoodInspiration_FollowInFootsteps_Sketches;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : suivre des croquis
+LABEL_MANQUANT;P2;P1031;trait_Reward_ChildhoodInspiration_FollowInFootsteps_SwimTeam;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : équipe de natation
+LABEL_MANQUANT;P2;P1032;trait_Reward_ChildhoodInspiration_FormBondsAwayFromHome;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : créer des liens en séjour
+LABEL_MANQUANT;P2;P1033;trait_Reward_ChildhoodInspiration_HaveBestImaginaryFriend_Monster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : ami imaginaire monstre
+LABEL_MANQUANT;P2;P1034;trait_Reward_ChildhoodInspiration_HaveBestImaginaryFriend_Pegacorn;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : ami imaginaire pégacorne
+LABEL_MANQUANT;P2;P1035;trait_Reward_ChildhoodInspiration_HaveBestImaginaryFriend_SpookyKid;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : ami imaginaire enfant effrayant
+LABEL_MANQUANT;P2;P1036;trait_Reward_ChildhoodInspiration_HaveBestImaginaryFriend_WildChild;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : ami imaginaire enfant sauvage
+LABEL_MANQUANT;P2;P1037;trait_Reward_ChildhoodInspiration_LearnToDive;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : apprendre à plonger
+LABEL_MANQUANT;P2;P1038;trait_Reward_ChildhoodInspiration_LiveDangerously;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : vivre dangereusement
+LABEL_MANQUANT;P2;P1039;trait_Reward_ChildhoodInspiration_MasterArchery;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : maîtriser le tir à l’arc
+LABEL_MANQUANT;P2;P1040;trait_Reward_ChildhoodInspiration_MasterFishing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : maîtriser la pêche
+LABEL_MANQUANT;P2;P1041;trait_Reward_ChildhoodInspiration_NurturePlants;Aucun libellé fourni.;Libellé renseigné en V0.2 : Inspiration d’enfance : prendre soin des plantes
+LABEL_MANQUANT;P2;P1042;Noble;Aucun libellé fourni.;Libellé renseigné en V0.2 : Noble (carrière)
+LABEL_MANQUANT;P2;P1043;major_Swordmanship;Aucun libellé fourni.;Libellé renseigné en V0.2 : Escrime (variante)
+LABEL_MANQUANT;P2;P1044;major_swordsmanship;Aucun libellé fourni.;Libellé renseigné en V0.2 : Escrime
+LABEL_MANQUANT;P2;P1045;rankedstatistic_Dynasty_prestige;Aucun libellé fourni.;Libellé renseigné en V0.2 : Prestige de la dynastie
+LABEL_MANQUANT;P2;P1046;rankedstatistic_Dynasty_unity;Aucun libellé fourni.;Libellé renseigné en V0.2 : Unité de la dynastie
+LABEL_MANQUANT;P2;P1048;trait_Ghost_SecretPassageway;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : passage secret
+LABEL_MANQUANT;P2;P1049;trait_noblecareer_BlueBlood;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sang bleu
+LABEL_MANQUANT;P2;P1050;trait_noblecareer_ExRank;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ancien rang de noblesse
+LABEL_MANQUANT;P2;P1051;trait_noblecareer_Promised;Aucun libellé fourni.;Libellé renseigné en V0.2 : Promis en mariage
+LABEL_MANQUANT;P2;P1052;trait_noblecareer_RegalRomancer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Séducteur royal
+LABEL_MANQUANT;P2;P1053;trait_Threadshifter;Aucun libellé fourni.;Libellé renseigné en V0.2 : Manipulateur des fils du destin
+LABEL_MANQUANT;P2;P1054;Major_Herbalism;Aucun libellé fourni.;Libellé renseigné en V0.2 : Herboristerie
+LABEL_MANQUANT;P2;P1056;major_wellness;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bien-être
+LABEL_MANQUANT;P2;P1058;AdditionalChef;Aucun libellé fourni.;Libellé renseigné en V0.2 : Chef supplémentaire
+LABEL_MANQUANT;P2;P1059;AdditionalWaiter_1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Serveur supplémentaire 1
+LABEL_MANQUANT;P2;P1060;AdditionalWaiter_2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Serveur supplémentaire 2
+LABEL_MANQUANT;P2;P1061;CheaperIngredients_1;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ingrédients moins chers 1
+LABEL_MANQUANT;P2;P1062;CheaperIngredients_2;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ingrédients moins chers 2
+LABEL_MANQUANT;P2;P1063;ChefsHat;Aucun libellé fourni.;Libellé renseigné en V0.2 : Toque de chef
+LABEL_MANQUANT;P2;P1064;EatFaster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Repas plus rapides
+LABEL_MANQUANT;P2;P1065;ExpensiveOrders;Aucun libellé fourni.;Libellé renseigné en V0.2 : Commandes plus chères
+LABEL_MANQUANT;P2;P1066;IngredientCostDiscount;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réduction du prix des ingrédients
+LABEL_MANQUANT;P2;P1067;IngredientQualityOptions;Aucun libellé fourni.;Libellé renseigné en V0.2 : Choix de la qualité des ingrédients
+LABEL_MANQUANT;P2;P1068;InspirationalSpeechSocial;Aucun libellé fourni.;Libellé renseigné en V0.2 : Discours motivant (restaurant)
+LABEL_MANQUANT;P2;P1069;LengthenImpatienceTimeout;Aucun libellé fourni.;Libellé renseigné en V0.2 : Clients plus patients (restaurant)
+LABEL_MANQUANT;P2;P1070;LowerChanceBadEvents_Small;Aucun libellé fourni.;Libellé renseigné en V0.2 : Moins d’incidents (restaurant)
+LABEL_MANQUANT;P2;P1071;LowerEmployeeTrainingCost;Aucun libellé fourni.;Libellé renseigné en V0.2 : Formation du personnel moins chère (restaurant)
+LABEL_MANQUANT;P2;P1072;MoreCustomers;Aucun libellé fourni.;Libellé renseigné en V0.2 : Plus de clients (restaurant)
+LABEL_MANQUANT;P2;P1073;RecommendDishFrequency;Aucun libellé fourni.;Libellé renseigné en V0.2 : Recommandations de plats plus fréquentes
+LABEL_MANQUANT;P2;P1074;RecommendDishSocial;Aucun libellé fourni.;Libellé renseigné en V0.2 : Recommander un plat
+LABEL_MANQUANT;P2;P1075;RiskFreeMarkup;Aucun libellé fourni.;Libellé renseigné en V0.2 : Pourboires généreux
+LABEL_MANQUANT;P2;P1077;AlluringVisage_3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Visage séduisant (rang 3)
+LABEL_MANQUANT;P2;P1078;AlwaysWelcome;Aucun libellé fourni.;Libellé renseigné en V0.2 : Toujours bienvenu
+LABEL_MANQUANT;P2;P1079;BatForm;Aucun libellé fourni.;Libellé renseigné en V0.2 : Forme de chauve-souris
+LABEL_MANQUANT;P2;P1080;Command;Aucun libellé fourni.;Libellé renseigné en V0.2 : Commandement
+LABEL_MANQUANT;P2;P1081;DetectPersonality;Aucun libellé fourni.;Libellé renseigné en V0.2 : Détecter la personnalité
+LABEL_MANQUANT;P2;P1082;EmotionalBurst_3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Explosion émotionnelle (rang 3)
+LABEL_MANQUANT;P2;P1083;EmotionalDampening_Level3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Émotions atténuées (rang 3)
+LABEL_MANQUANT;P2;P1084;GarlicImmunity;Aucun libellé fourni.;Libellé renseigné en V0.2 : Immunité à l’ail
+LABEL_MANQUANT;P2;P1085;Hallucinate;Aucun libellé fourni.;Libellé renseigné en V0.2 : Hallucinations
+LABEL_MANQUANT;P2;P1086;IrresistibleSlumber;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sommeil irrésistible
+LABEL_MANQUANT;P2;P1087;LoseHumanity_Fun;Aucun libellé fourni.;Libellé renseigné en V0.2 : Perte du besoin de divertissement
+LABEL_MANQUANT;P2;P1088;LoseHumanity_Hygiene;Aucun libellé fourni.;Libellé renseigné en V0.2 : Perte du besoin d’hygiène
+LABEL_MANQUANT;P2;P1089;LoseHumanity_Social;Aucun libellé fourni.;Libellé renseigné en V0.2 : Perte du besoin social
+LABEL_MANQUANT;P2;P1090;ManipulateLifeSpirit;Aucun libellé fourni.;Libellé renseigné en V0.2 : Manipuler l’esprit vital
+LABEL_MANQUANT;P2;P1091;Mesmerize;Aucun libellé fourni.;Libellé renseigné en V0.2 : Hypnotiser
+LABEL_MANQUANT;P2;P1092;MistForm;Aucun libellé fourni.;Libellé renseigné en V0.2 : Forme de brume
+LABEL_MANQUANT;P2;P1093;NeedsNaughtiness;Aucun libellé fourni.;Libellé renseigné en V0.2 : Priver de besoins
+LABEL_MANQUANT;P2;P1094;NocturnalAffinity_Level3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Affinité nocturne (rang 3)
+LABEL_MANQUANT;P2;P1095;PotentPower_3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Puissance accrue (rang 3)
+LABEL_MANQUANT;P2;P1096;ResistanceSolis_Level3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Résistance au soleil (rang 3)
+LABEL_MANQUANT;P2;P1097;TameTheThirst;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maîtriser la soif
+LABEL_MANQUANT;P2;P1098;VampireCreation;Aucun libellé fourni.;Libellé renseigné en V0.2 : Création de vampires
+LABEL_MANQUANT;P2;P1099;VampireRun;Aucun libellé fourni.;Libellé renseigné en V0.2 : Course vampirique
+LABEL_MANQUANT;P2;P1100;VampiricSlumber_Level3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sommeil vampirique (rang 3)
+LABEL_MANQUANT;P2;P1101;VampiricStrength_Level3;Aucun libellé fourni.;Libellé renseigné en V0.2 : Force vampirique (rang 3)
+LABEL_MANQUANT;P2;P1102;Major_PipeOrgan;Aucun libellé fourni.;Libellé renseigné en V0.2 : Orgue
+LABEL_MANQUANT;P2;P1103;Vampirelore;Aucun libellé fourni.;Libellé renseigné en V0.2 : Coutumes des vampires
+LABEL_MANQUANT;P2;P1104;commodity_BecomingVampire;Aucun libellé fourni.;Libellé renseigné en V0.2 : Transformation en vampire
+LABEL_MANQUANT;P2;P1105;commodity_Vampire_SunExposure;Aucun libellé fourni.;Libellé renseigné en V0.2 : Exposition du vampire au soleil
+LABEL_MANQUANT;P2;P1106;rankedStatistic_Occult_VampireXP;Aucun libellé fourni.;Libellé renseigné en V0.2 : Expérience vampirique
+LABEL_MANQUANT;P2;P1108;RegainedHumanity;Aucun libellé fourni.;Libellé renseigné en V0.2 : Humanité retrouvée
+LABEL_MANQUANT;P2;P1109;TheMaster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Le maître
+LABEL_MANQUANT;P2;P1110;trait_OccultVampire;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vampire
+LABEL_MANQUANT;P2;P1111;TrueMaster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Véritable maître
+LABEL_MANQUANT;P2;P1112;Vampire_Sun;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : soleil (vampire)
+LABEL_MANQUANT;P2;P1113;40961;Aucun libellé fourni.;Libellé renseigné en V0.2 : Pouvoirs vampiriques (40961)
+LABEL_MANQUANT;P2;P1114;40962;Aucun libellé fourni.;Libellé renseigné en V0.2 : Faiblesses vampiriques (40962)
+LABEL_MANQUANT;P2;P1115;Major_Parenting;Aucun libellé fourni.;Libellé renseigné en V0.2 : Éducation
+LABEL_MANQUANT;P2;P1116;lifeSkillStatistic_ConflictResolution;Aucun libellé fourni.;Libellé renseigné en V0.2 : Résolution de conflits
+LABEL_MANQUANT;P2;P1117;lifeSkillStatistic_EmotionalControl;Aucun libellé fourni.;Libellé renseigné en V0.2 : Contrôle des émotions
+LABEL_MANQUANT;P2;P1118;lifeSkillStatistic_Empathy;Aucun libellé fourni.;Libellé renseigné en V0.2 : Empathie
+LABEL_MANQUANT;P2;P1119;lifeSkillStatistic_Manners;Aucun libellé fourni.;Libellé renseigné en V0.2 : Manières
+LABEL_MANQUANT;P2;P1120;lifeSkillStatistic_Responsibility;Aucun libellé fourni.;Libellé renseigné en V0.2 : Responsabilité
+LABEL_MANQUANT;P2;P1122;Argumentative;Aucun libellé fourni.;Libellé renseigné en V0.2 : Querelleur
+LABEL_MANQUANT;P2;P1123;BadManners;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mauvaises manières
+LABEL_MANQUANT;P2;P1124;Compassionate;Aucun libellé fourni.;Libellé renseigné en V0.2 : Compatissant
+LABEL_MANQUANT;P2;P1125;EmotionalControl;Aucun libellé fourni.;Libellé renseigné en V0.2 : Contrôle des émotions
+LABEL_MANQUANT;P2;P1126;GoodManners;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bonnes manières
+LABEL_MANQUANT;P2;P1127;Irresponsible;Aucun libellé fourni.;Libellé renseigné en V0.2 : Irresponsable
+LABEL_MANQUANT;P2;P1128;LifeSkills_Responsible;Aucun libellé fourni.;Libellé renseigné en V0.2 : Responsable
+LABEL_MANQUANT;P2;P1129;LifeSkills_Unfeeling;Aucun libellé fourni.;Libellé renseigné en V0.2 : Insensible
+LABEL_MANQUANT;P2;P1130;Mediator;Aucun libellé fourni.;Libellé renseigné en V0.2 : Médiateur
+LABEL_MANQUANT;P2;P1131;Uncontrolled;Aucun libellé fourni.;Libellé renseigné en V0.2 : Émotions incontrôlées
+LABEL_MANQUANT;P2;P1132;Adultminor_localculture;Aucun libellé fourni.;Libellé renseigné en V0.2 : Culture locale
+LABEL_MANQUANT;P2;P1133;major_archaeology;Aucun libellé fourni.;Libellé renseigné en V0.2 : Archéologie
+LABEL_MANQUANT;P2;P1134;Minor_LocalCulture;Aucun libellé fourni.;Libellé renseigné en V0.2 : Culture locale (variante)
+LABEL_MANQUANT;P2;P1136;Poison;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mort par empoisonnement
+LABEL_MANQUANT;P2;P1137;Trait_Hidden_Skeleton_ServiceSkeleton;Aucun libellé fourni.;Libellé renseigné en V0.2 : Squelette de service (trait caché)
+LABEL_MANQUANT;P2;P1138;Buff_Skeleton;Aucun libellé fourni.;Libellé renseigné en V0.2 : Squelette
+LABEL_MANQUANT;P2;P1139;military;Aucun libellé fourni.;Libellé renseigné en V0.2 : Militaire
+LABEL_MANQUANT;P2;P1141;ghost_motherplant;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : plante mère
+LABEL_MANQUANT;P2;P1142;strangerville_infected;Aucun libellé fourni.;Libellé renseigné en V0.2 : Infecté par StrangerVille
+LABEL_MANQUANT;P2;P1143;strangerville_vaccinated;Aucun libellé fourni.;Libellé renseigné en V0.2 : Vacciné contre l’infection de StrangerVille
+LABEL_MANQUANT;P2;P1144;witchPerks_Alchemy_1_BlenderArm;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alchimie : bras mélangeur
+LABEL_MANQUANT;P2;P1145;witchPerks_Alchemy_2_FrugalCombinations;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alchimie : combinaisons économiques
+LABEL_MANQUANT;P2;P1146;witchPerks_Alchemy_3_ExtraChemistry;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alchimie : chimie améliorée
+LABEL_MANQUANT;P2;P1147;witchPerks_Alchemy_4_MixMaster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alchimie : maître des mélanges
+LABEL_MANQUANT;P2;P1148;witchPerks_Alchemy_5_PotentPotables;Aucun libellé fourni.;Libellé renseigné en V0.2 : Alchimie : potions puissantes
+LABEL_MANQUANT;P2;P1149;witchPerks_Open_1A_IncredibleForager;Aucun libellé fourni.;Libellé renseigné en V0.2 : Cueillette exceptionnelle
+LABEL_MANQUANT;P2;P1150;witchPerks_Open_1B_Experimenter;Aucun libellé fourni.;Libellé renseigné en V0.2 : Expérimentation
+LABEL_MANQUANT;P2;P1151;witchPerks_Open_2A_InsightfulEye;Aucun libellé fourni.;Libellé renseigné en V0.2 : Œil perspicace
+LABEL_MANQUANT;P2;P1152;witchPerks_Open_2B_WitchSocialite;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sorcier sociable
+LABEL_MANQUANT;P2;P1153;witchPerks_Open_3A_MischiefMaster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître de la magie malicieuse
+LABEL_MANQUANT;P2;P1154;witchPerks_Open_3B_TameTheUntameable;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maîtriser l’indomptable
+LABEL_MANQUANT;P2;P1155;witchPerks_Open_3C_PracticedPracticality;Aucun libellé fourni.;Libellé renseigné en V0.2 : Pratique de la magie pratique
+LABEL_MANQUANT;P2;P1156;witchPerks_Open_4A_NaturalMentor;Aucun libellé fourni.;Libellé renseigné en V0.2 : Mentor naturel
+LABEL_MANQUANT;P2;P1157;witchPerks_Open_4B_MagicalDiscounts;Aucun libellé fourni.;Libellé renseigné en V0.2 : Réductions magiques
+LABEL_MANQUANT;P2;P1158;witchPerks_Prowess_1_KnowledgeIsMagic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Le savoir est magique
+LABEL_MANQUANT;P2;P1159;witchPerks_Prowess_2_MoteHound;Aucun libellé fourni.;Libellé renseigné en V0.2 : Chasseur de particules magiques
+LABEL_MANQUANT;P2;P1160;witchPerks_Prowess_3_ChargeControl;Aucun libellé fourni.;Libellé renseigné en V0.2 : Contrôle de la charge
+LABEL_MANQUANT;P2;P1161;witchPerks_Prowess_4_Hexproof;Aucun libellé fourni.;Libellé renseigné en V0.2 : Protection contre les malédictions
+LABEL_MANQUANT;P2;P1162;witchPerks_Prowess_5_MagicalResonance;Aucun libellé fourni.;Libellé renseigné en V0.2 : Résonance magique
+LABEL_MANQUANT;P2;P1163;witchPerks_Spellcasting_1_Discharge;Aucun libellé fourni.;Libellé renseigné en V0.2 : Décharge magique
+LABEL_MANQUANT;P2;P1164;witchPerks_Spellcasting_2_PowerShunt;Aucun libellé fourni.;Libellé renseigné en V0.2 : Dérivation de puissance
+LABEL_MANQUANT;P2;P1165;witchPerks_Spellcasting_3_SpectralReach;Aucun libellé fourni.;Libellé renseigné en V0.2 : Portée spectrale
+LABEL_MANQUANT;P2;P1166;witchPerks_Spellcasting_4_MasterCaster;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître des sorts
+LABEL_MANQUANT;P2;P1167;witchPerks_Spellcasting_5_MasterDuelist;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître des duels
+LABEL_MANQUANT;P2;P1168;rankedStatistic_WitchOccult_WitchXP;Aucun libellé fourni.;Libellé renseigné en V0.2 : Expérience de lanceur de sorts
+LABEL_MANQUANT;P2;P1170;ghost_witchoverload;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : surcharge magique
+LABEL_MANQUANT;P2;P1171;trait_Cauldron_Potion_Immortality;Aucun libellé fourni.;Libellé renseigné en V0.2 : Immortalité (potion)
+LABEL_MANQUANT;P2;P1172;Trait_Curses_FountainOfMagic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : fontaine de magie
+LABEL_MANQUANT;P2;P1173;Trait_Curses_HexofDuelist;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : duelliste maudit
+LABEL_MANQUANT;P2;P1174;Trait_Curses_InfectiousLaughter;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : rire contagieux
+LABEL_MANQUANT;P2;P1175;Trait_Curses_NightStalker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : rôdeur nocturne
+LABEL_MANQUANT;P2;P1176;Trait_Curses_PunchableFace;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : visage à frapper
+LABEL_MANQUANT;P2;P1177;Trait_Curses_Repulsiveness;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : répulsion
+LABEL_MANQUANT;P2;P1178;Trait_Curses_SweatyStench;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : odeur de transpiration
+LABEL_MANQUANT;P2;P1179;Trait_Curses_TouchyFeely;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : contacts affectueux
+LABEL_MANQUANT;P2;P1180;Trait_Curses_WildMagic;Aucun libellé fourni.;Libellé renseigné en V0.2 : Malédiction : magie sauvage
+LABEL_MANQUANT;P2;P1181;trait_Ghost_Curses_NightStalker_Stalker;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme rôdeur nocturne (malédiction)
+LABEL_MANQUANT;P2;P1182;trait_Ghost_WitchOverload;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : surcharge de magie
+LABEL_MANQUANT;P2;P1183;Trait_Knowledge_SlingerofSpells;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître des sorts
+LABEL_MANQUANT;P2;P1184;Trait_Nature_MasterMixer;Aucun libellé fourni.;Libellé renseigné en V0.2 : Maître des mélanges
+LABEL_MANQUANT;P2;P1185;trait_Occult_WitchOccult;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lanceur de sorts
+LABEL_MANQUANT;P2;P1186;Trait_Occult_WitchOccult_BloodlineAncient;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lignée magique ancienne
+LABEL_MANQUANT;P2;P1187;Trait_Occult_WitchOccult_BloodlineStrong;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lignée magique forte
+LABEL_MANQUANT;P2;P1188;Trait_Occult_WitchOccult_BloodlineWeak;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lignée magique faible
+LABEL_MANQUANT;P2;P1189;49153;Aucun libellé fourni.;Libellé renseigné en V0.2 : Points de talent magique (49153)
+LABEL_MANQUANT;P2;P1190;buff_AtMagicHQ;Aucun libellé fourni.;Libellé renseigné en V0.2 : Au quartier général de la magie
+LABEL_MANQUANT;P2;P1191;buff_Cauldron_Potion_Luck_Potent;Aucun libellé fourni.;Libellé renseigné en V0.2 : Potion de chance puissante
+LABEL_MANQUANT;P2;P1192;buff_MagicSage_Mischief;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sage de la magie malicieuse
+LABEL_MANQUANT;P2;P1193;buff_MagicSage_Practical;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sage de la magie pratique
+LABEL_MANQUANT;P2;P1194;buff_MagicSage_Untamed;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sage de la magie indomptée
+LABEL_MANQUANT;P2;P1195;buff_WitchOccult_LockCharge;Aucun libellé fourni.;Libellé renseigné en V0.2 : Charge magique verrouillée
+LABEL_MANQUANT;P2;P1197;51201;Aucun libellé fourni.;Libellé renseigné en V0.2 : Monnaie de Batuu (51201, à confirmer)
+LABEL_MANQUANT;P2;P1198;Deco;Aucun libellé fourni.;Libellé renseigné en V0.2 : Décorateur d’intérieur
+LABEL_MANQUANT;P2;P1199;Interior;Aucun libellé fourni.;Libellé renseigné en V0.2 : Décorateur d’intérieur (variante)
+LABEL_MANQUANT;P2;P1201;sentimentTrack_Actor_CloseTo_Target_ST_Teaset_TeaParty;Aucun libellé fourni.;Libellé renseigné en V0.2 : Goûter autour du thé
+LABEL_MANQUANT;P2;P1203;sentimentTrack_Actor_CloseTo_Target_LT_LycanBond;Aucun libellé fourni.;Libellé renseigné en V0.2 : Lien lycanthrope
+LABEL_MANQUANT;P2;P1204;sentimentTrack_Actor_CloseTo_Target_ST_WolfyWarmth;Aucun libellé fourni.;Libellé renseigné en V0.2 : Chaleur lupine
+LABEL_MANQUANT;P2;P1205;rankedStatistic_Werewolf_Progression;Aucun libellé fourni.;Libellé renseigné en V0.2 : Progression de loup-garou
+LABEL_MANQUANT;P2;P1207;trait_occultwerewolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Loup-garou
+LABEL_MANQUANT;P2;P1208;trait_OccultWerewolf_AspirationTraits_BetterFuryContro;Aucun libellé fourni.;Libellé renseigné en V0.2 : Meilleur contrôle de la fureur
+LABEL_MANQUANT;P2;P1209;trait_OccultWerewolf_AspirationTraits_BetterTurning;Aucun libellé fourni.;Libellé renseigné en V0.2 : Meilleure transformation
+LABEL_MANQUANT;P2;P1210;trait_OccultWerewolf_AspirationTraits_FormerLycan;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ancien lycanthrope
+LABEL_MANQUANT;P2;P1211;trait_OccultWerewolf_AspirationTraits_FriendlyWolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Loup amical
+LABEL_MANQUANT;P2;P1212;trait_OccultWerewolf_AspirationTraits_MoreFear;Aucun libellé fourni.;Libellé renseigné en V0.2 : Peur accrue
+LABEL_MANQUANT;P2;P1213;trait_OccultWerewolf_DormantWolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Loup dormant
+LABEL_MANQUANT;P2;P1214;trait_OccultWerewolf_GreaterWolfBlood;Aucun libellé fourni.;Libellé renseigné en V0.2 : Sang de loup supérieur
+LABEL_MANQUANT;P2;P1215;trait_OccultWerewolf_InitiationBonusTrait;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bonus d’initiation de loup-garou
+LABEL_MANQUANT;P2;P1216;trait_OccultWerewolf_Temperaments_AntiCapitalistCanine;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : canidé anticapitaliste
+LABEL_MANQUANT;P2;P1217;trait_OccultWerewolf_Temperaments_BigBadWolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : grand méchant loup
+LABEL_MANQUANT;P2;P1218;trait_OccultWerewolf_Temperaments_Carnivore;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : carnivore
+LABEL_MANQUANT;P2;P1219;trait_OccultWerewolf_Temperaments_EasyExcitable;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : facilement excitable
+LABEL_MANQUANT;P2;P1220;trait_OccultWerewolf_Temperaments_FeelsOutcasted;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : sentiment d’exclusion
+LABEL_MANQUANT;P2;P1221;trait_OccultWerewolf_Temperaments_Frisky;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : joueur
+LABEL_MANQUANT;P2;P1222;trait_OccultWerewolf_Temperaments_GrumpyWolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : loup grognon
+LABEL_MANQUANT;P2;P1223;trait_OccultWerewolf_Temperaments_HatesBeingWet;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : déteste être mouillé
+LABEL_MANQUANT;P2;P1224;trait_OccultWerewolf_Temperaments_HungryLikeTheWolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : faim de loup
+LABEL_MANQUANT;P2;P1225;trait_OccultWerewolf_Temperaments_Lunar_ForestMark;Aucun libellé fourni.;Libellé renseigné en V0.2 : Marque lunaire : forêt
+LABEL_MANQUANT;P2;P1226;trait_OccultWerewolf_Temperaments_Lunar_HuntMark;Aucun libellé fourni.;Libellé renseigné en V0.2 : Marque lunaire : chasse
+LABEL_MANQUANT;P2;P1227;trait_OccultWerewolf_Temperaments_Lunar_NightMark;Aucun libellé fourni.;Libellé renseigné en V0.2 : Marque lunaire : nuit
+LABEL_MANQUANT;P2;P1228;trait_OccultWerewolf_Temperaments_Lunar_WolfMark;Aucun libellé fourni.;Libellé renseigné en V0.2 : Marque lunaire : loup
+LABEL_MANQUANT;P2;P1229;trait_OccultWerewolf_Temperaments_MustBeClean;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : besoin de propreté
+LABEL_MANQUANT;P2;P1230;trait_OccultWerewolf_Temperaments_NightWolf;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : loup nocturne
+LABEL_MANQUANT;P2;P1231;trait_OccultWerewolf_Temperaments_Prideful;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : fier
+LABEL_MANQUANT;P2;P1232;trait_OccultWerewolf_Temperaments_RestlessAnimal;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : animal agité
+LABEL_MANQUANT;P2;P1233;trait_OccultWerewolf_Temperaments_SensitiveHearing;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : ouïe sensible
+LABEL_MANQUANT;P2;P1234;trait_OccultWerewolf_Temperaments_SurvivalInstincts;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : instinct de survie
+LABEL_MANQUANT;P2;P1235;trait_OccultWerewolf_Temperaments_Territorial;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : territorial
+LABEL_MANQUANT;P2;P1236;trait_OccultWerewolf_Temperaments_WolfBrain;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : cerveau de loup
+LABEL_MANQUANT;P2;P1237;trait_OccultWerewolf_Temperaments_WrackedWithGuilt;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tempérament : rongé par la culpabilité
+LABEL_MANQUANT;P2;P1238;trait_WerewolfPack_FriendA;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ami de la meute des Collectifs de la Lune
+LABEL_MANQUANT;P2;P1239;trait_WerewolfPack_FriendB;Aucun libellé fourni.;Libellé renseigné en V0.2 : Ami de la meute des Crocs sauvages
+LABEL_MANQUANT;P2;P1249;Minor_Bowling;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bowling (variante)
+LABEL_MANQUANT;P2;P1250;Skill_Bowling;Aucun libellé fourni.;Libellé renseigné en V0.2 : Bowling
+LABEL_MANQUANT;P2;P1252;Skill_Hidden_TreadMill;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tapis de course (compétence cachée)
+LABEL_MANQUANT;P2;P1259;ghost_murphybed;Aucun libellé fourni.;Libellé renseigné en V0.2 : Fantôme : lit escamotable
+LABEL_MANQUANT;P2;P1260;AdultMajor_Knitting;Aucun libellé fourni.;Libellé renseigné en V0.2 : Tricot
+LABEL_MANQUANT;P2;P1262;Paranormalinvestigator;Aucun libellé fourni.;Libellé renseigné en V0.2 : Enquêteur paranormal
+LABEL_MANQUANT;P2;P1263;Minor_Medium;Aucun libellé fourni.;Libellé renseigné en V0.2 : Médium
+LABEL_MANQUANT;P2;P1265;trait_Freelancer_Career_ParanormalInvestigator_License;Aucun libellé fourni.;Libellé renseigné en V0.2 : Licence d’enquêteur paranormal
+LABEL_MANQUANT;P2;P1267;Major_Gemology;Aucun libellé fourni.;Libellé renseigné en V0.2 : Gemmologie
+TITRE_TECHNIQUE;P2;C002;households.make_bills_delinquent;Titre technique plutôt que libellé français.;Titre français renseigné : Mettre les factures en retard
+TITRE_TECHNIQUE;P2;C009;households.get_value {householdId};Titre technique plutôt que libellé français.;Titre français renseigné : Consulter la valeur d’un foyer
+TITRE_TECHNIQUE;P2;C016;camera.focus_on_position;Titre technique plutôt que libellé français.;Titre français renseigné : Centrer la caméra sur une position
+TITRE_TECHNIQUE;P2;C017;camera.shake;Titre technique plutôt que libellé français.;Titre français renseigné : Faire trembler la caméra
+TITRE_TECHNIQUE;P2;C019;careers.list_careers;Titre technique plutôt que libellé français.;Titre français renseigné : Lister les carrières
+TITRE_TECHNIQUE;P2;C020;careers.offer_assignments;Titre technique plutôt que libellé français.;Titre français renseigné : Proposer des missions professionnelles
+TITRE_TECHNIQUE;P2;C021;careers.offer_specific_assignment;Titre technique plutôt que libellé français.;Titre français renseigné : Proposer une mission précise
+TITRE_TECHNIQUE;P2;C022;careers.show_early_warning_dialog;Titre technique plutôt que libellé français.;Titre français renseigné : Afficher un avertissement professionnel
+TITRE_TECHNIQUE;P2;C023;carry.get_carried_objects;Titre technique plutôt que libellé français.;Titre français renseigné : Lister les objets portés
+TITRE_TECHNIQUE;P2;C026;death.kill_many_npcs;Titre technique plutôt que libellé français.;Titre français renseigné : Déclencher la mort de plusieurs PNJ
+TITRE_TECHNIQUE;P2;C027;debug.force_error;Titre technique plutôt que libellé français.;Titre français renseigné : Déclencher une erreur de débogage
+TITRE_TECHNIQUE;P2;C028;debug.force_neighbors_home;Titre technique plutôt que libellé français.;Titre français renseigné : Renvoyer les voisins chez eux
+TITRE_TECHNIQUE;P2;C029;debug.toggle_initial_story_progression;Titre technique plutôt que libellé français.;Titre français renseigné : Basculer la progression initiale des histoires
+TITRE_TECHNIQUE;P2;C032;fire.alert_all_sims;Titre technique plutôt que libellé français.;Titre français renseigné : Alerter les Sims d’un incendie
+TITRE_TECHNIQUE;P2;C036;fullscreen;Titre technique plutôt que libellé français.;Titre français renseigné : Basculer le mode plein écran
+TITRE_TECHNIQUE;P2;C038;gardening.cleanup_gardening_objects;Titre technique plutôt que libellé français.;Titre français renseigné : Nettoyer les objets de jardinage
+TITRE_TECHNIQUE;P2;C039;greetings.make_all_sims_ungreeted;Titre technique plutôt que libellé français.;Titre français renseigné : Réinitialiser les salutations de tous les Sims
+TITRE_TECHNIQUE;P2;C040;greetings.toggle_greeted_rel_bit;Titre technique plutôt que libellé français.;Titre français renseigné : Basculer l’état de salutation
+TITRE_TECHNIQUE;P2;C070;debug.enable_wedding {simId1} {simId2};Titre technique plutôt que libellé français.;Titre français renseigné : Autoriser un mariage entre deux Sims
+TITRE_TECHNIQUE;P2;C075;greetings.make_sim_ungreeted {simId};Titre technique plutôt que libellé français.;Titre français renseigné : Réinitialiser la salutation d’un Sim
+TITRE_TECHNIQUE;P2;C134;clubs.add_sim_to_club;Titre technique plutôt que libellé français.;Titre français renseigné : Ajouter un Sim à un groupe
+TITRE_TECHNIQUE;P2;C135;clubs.remove_sim_from_club;Titre technique plutôt que libellé français.;Titre français renseigné : Retirer un Sim d’un groupe
+TITRE_TECHNIQUE;P2;C136;seasons.advance_season;Titre technique plutôt que libellé français.;Titre français renseigné : Passer à la saison suivante
+TITRE_TECHNIQUE;P2;C142;famepoints {amount};Titre technique plutôt que libellé français.;Titre français renseigné : Ajouter des points de notoriété
+TITRE_TECHNIQUE;P2;C147;bb.increaserentalunitcap {state};Titre technique plutôt que libellé français.;Titre français renseigné : Basculer la limite des logements locatifs
+SOURCE_MANQUANTE;P3;C004;kaching;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 23
+SOURCE_MANQUANTE;P3;C005;motherlode;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 23, 24, 26
+SOURCE_MANQUANTE;P3;C006;rosebud;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 23
+SOURCE_MANQUANTE;P3;C007;freerealestate {state};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 23, 24
+SOURCE_MANQUANTE;P3;C013;aspirations.complete_current_milestone;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 23
+SOURCE_MANQUANTE;P3;C041;help;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 24
+SOURCE_MANQUANTE;P3;C044;objects.consumables_infinite_toggle;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 25
+SOURCE_MANQUANTE;P3;C049;relationship.introduce_sim_to_all_others;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5
+SOURCE_MANQUANTE;P3;C050;relationships.create_friends_for_sim;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5
+SOURCE_MANQUANTE;P3;C056;sims.fill_all_commodities;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 23
+SOURCE_MANQUANTE;P3;C065;ui.dialog.auto_respond;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 25
+SOURCE_MANQUANTE;P3;C069;death.toggle {state};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 23, 24, 25
+SOURCE_MANQUANTE;P3;C076;headlineeffects {state};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 24
+SOURCE_MANQUANTE;P3;C082;resetSim {firstName} {lastName};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 22, 23, 24
+SOURCE_MANQUANTE;P3;C084;sims.get_sim_id_by_name {firstName} {lastName};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5
+SOURCE_MANQUANTE;P3;C085;sims.give_satisfaction_points {amount};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 22, 23
+SOURCE_MANQUANTE;P3;C089;sims.spawnsimple {count};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 25
+SOURCE_MANQUANTE;P3;C091;testingcheats {state};Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 23, 26
+SOURCE_MANQUANTE;P3;C092;cas.fulleditmode;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 16, 22, 23, 25
+SOURCE_MANQUANTE;P3;C097;sims.modify_career_outfit_in_cas;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 25
+SOURCE_MANQUANTE;P3;C103;bb.enablefreebuild;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 22, 23
+SOURCE_MANQUANTE;P3;C105;bb.ignoregameplayunlocksentitlement;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 22, 23, 25
+SOURCE_MANQUANTE;P3;C106;bb.showhiddenobjects;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 16, 22, 23, 25, 26
+SOURCE_MANQUANTE;P3;C107;bb.showliveeditobjects;Aucune source dans inventaire harmonisé.;Source documentaire ajoutée : 5, 22, 25, 26
+BORNE_CONFLIT;P1;P0057;Statistic_Skill_Toddler_Potty;"Maximum 5 demandé par la PO ; maximum 3 indiqué dans l’inventaire structuré et LifeSim.";V0.3 : maximum corrigé à 3 après arbitrage de la PO, en accord avec les sources documentaires existantes. Pas de test en jeu.

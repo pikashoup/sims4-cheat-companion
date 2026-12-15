@@ -1,0 +1,4211 @@
+[
+  {
+    "id": 1,
+    "title": "Déclencher l’échéance des factures",
+    "command": "households.force_bills_due",
+    "description": "Rend les factures du foyer exigibles immédiatement, sans attendre leur échéance habituelle. Le comportement exact de cette commande interne reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 5,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 2,
+    "title": "Mettre les factures en retard",
+    "command": "households.make_bills_delinquent",
+    "description": "Commande interne destinée à faire passer les factures du foyer en situation d’impayé. Les conséquences sur les services du terrain restent à vérifier.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 9,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Basculer les notifications de factures",
+    "command": "households.toggle_bill_notifications",
+    "description": "Active ou désactive les notifications relatives aux factures du foyer. Ne modifie pas directement le solde bancaire.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 5,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 4,
+    "title": "Ajouter 1 000 § (kaching)",
+    "command": "kaching",
+    "description": "Crédite les fonds du foyer actif de 1 000 simflouz. Le code peut être répété pour augmenter le budget.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 6,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      23
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Ajouter 50 000 §",
+    "command": "motherlode",
+    "description": "Crédite le foyer actif de 50 000 simflouz, sans modifier les fonds des autres foyers.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 6,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      23,
+      24,
+      26
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ajouter 1 000 § (rosebud)",
+    "command": "rosebud",
+    "description": "Ajoute 1 000 simflouz à l’argent disponible du foyer actif, comme kaching.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 6,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      23
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Terrains résidentiels gratuits",
+    "command": "freerealestate {state}",
+    "description": "Permet d’emménager sur un terrain résidentiel sans en payer le prix. Choisis l’état souhaité et saisis la commande depuis la carte des mondes.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. À utiliser depuis la carte des mondes.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nÀ utiliser depuis la carte des mondes.",
+    "verification_date": null,
+    "id_theme": 7,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 1,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      23,
+      24
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Paiement automatique des factures",
+    "command": "households.autopay_bills {state}",
+    "description": "Active ou désactive la gestion automatique des factures. Le comportement et la syntaxe exacte de cette commande sont à confirmer.",
+    "is_generated": true,
+    "notes": "EA au singulier ; variante plurielle dans Sims Community\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante de syntaxe à vérifier\nLa FAQ EA emploie une variante de syntaxe ; vérifier la commande exacte avant publication.",
+    "verification_date": null,
+    "id_theme": 5,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 2,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      25
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Consulter la valeur d’un foyer",
+    "command": "households.get_value {household_id}",
+    "description": "Commande de consultation de la valeur d’un foyer à partir de son identifiant interne. Le format du résultat est à confirmer.",
+    "is_generated": true,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 9,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 3,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Définir les fonds du foyer",
+    "command": "money {amount}",
+    "description": "Remplace le solde actuel du foyer par le montant choisi. Contrairement à motherlode, ce code ne vient pas simplement ajouter une somme au budget existant.",
+    "is_generated": true,
+    "notes": "EA décrit un ajout ; autres guides indiquent un solde fixé\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante de syntaxe à vérifier\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 6,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 4,
+        "position": 1,
+        "is_required": true,
+        "minimum": 0,
+        "maximum": 9999999,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      23
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Ajouter ou retirer de l’argent",
+    "command": "sims.modify_funds {amount}",
+    "description": "Modifie les fonds du foyer actif d’un montant signé : une valeur positive augmente le solde, une valeur négative le réduit. Vérifier la disponibilité de la commande.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Valeur signée ; limites à vérifier.\nValeur signée ; limites à vérifier.",
+    "verification_date": null,
+    "id_theme": 6,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 5,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 12,
+    "title": "Terminer toute l’aspiration",
+    "command": "aspirations.complete_aspiration",
+    "description": "Commande recensée pour terminer l’aspiration du Sim actif. Vérifier si toutes les étapes sont effectivement validées.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 11,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 13,
+    "title": "Terminer l’étape actuelle",
+    "command": "aspirations.complete_current_milestone",
+    "description": "Valide l’étape en cours de l’aspiration sélectionnée pour le Sim actif, afin de progresser vers l’étape suivante.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 11,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      23
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Terminer un objectif",
+    "command": "aspirations.complete_objective",
+    "description": "Commande interne destinée à valider un objectif d’aspiration. Les arguments éventuellement requis restent à identifier.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 11,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 15,
+    "title": "Basculer le multitâche autonome",
+    "command": "autonomy.toggle_user_directed_interaction_full_autonomy_ping",
+    "description": "Bascule un réglage interne lié à l’autonomie et aux interactions dirigées par le joueur. Son effet précis doit être confirmé.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 12,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 16,
+    "title": "Centrer la caméra sur une position",
+    "command": "camera.focus_on_position",
+    "description": "Commande de débogage destinée à déplacer le point de vue de la caméra vers une position. Les coordonnées requises restent à documenter.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Faire trembler la caméra",
+    "command": "camera.shake",
+    "description": "Commande interne associée à un effet de secousse de la caméra. Les arguments et la durée de l’effet restent à confirmer.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Augmenter les performances",
+    "command": "careers.add_performance",
+    "description": "Commande recensée pour augmenter les performances professionnelles du Sim. Le montant de progression et la disponibilité sont à vérifier.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 19,
+    "title": "Lister les carrières",
+    "command": "careers.list_careers",
+    "description": "Demande la liste des carrières connues du jeu. Il s’agit d’une commande de consultation interne, dont le format de sortie reste à confirmer.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Proposer des missions professionnelles",
+    "command": "careers.offer_assignments",
+    "description": "Commande interne associée à la proposition de missions de carrière. Les carrières concernées et les arguments attendus restent à vérifier.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Proposer une mission précise",
+    "command": "careers.offer_specific_assignment",
+    "description": "Commande interne destinée à proposer une mission professionnelle particulière. L’identifiant de la mission et les arguments requis restent à documenter.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Afficher un avertissement professionnel",
+    "command": "careers.show_early_warning_dialog",
+    "description": "Commande de débogage associée à l’affichage d’un avertissement de carrière. Son déclenchement exact est à vérifier.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Lister les objets portés",
+    "command": "carry.get_carried_objects",
+    "description": "Commande interne destinée à consulter les objets qu’un Sim porte. La sélection du Sim et le format du résultat restent à confirmer.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Modifier l’heure",
+    "command": "clock.setgametime",
+    "description": "Commande recensée pour modifier l’heure du jeu. La syntaxe complète et les effets sur les événements programmés restent à vérifier.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 17,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 25,
+    "title": "Accélérer la fabrication",
+    "command": "crafting.shorten_phases",
+    "description": "Commande interne visant à raccourcir les étapes de fabrication d’un objet. Les activités compatibles restent à déterminer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 26,
+    "title": "Déclencher la mort de plusieurs PNJ",
+    "command": "death.kill_many_npcs",
+    "description": "Commande de débogage associée à la mort de plusieurs personnages non jouables. Le périmètre et les arguments ne sont pas établis ; ne pas essayer dans une sauvegarde importante.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Déclencher une erreur de débogage",
+    "command": "debug.force_error",
+    "description": "Provoque potentiellement une erreur interne à des fins de diagnostic. Commande expérimentale à ne pas utiliser dans une partie importante.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Renvoyer les voisins chez eux",
+    "command": "debug.force_neighbors_home",
+    "description": "Commande interne destinée à renvoyer les voisins vers leur domicile. Les Sims ciblés et les conditions d’exécution restent à vérifier.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Basculer la progression initiale des histoires",
+    "command": "debug.toggle_initial_story_progression",
+    "description": "Commande interne liée à l’initialisation de la progression des histoires du quartier. Son effet sur la sauvegarde reste à déterminer.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Désactiver les effets de l’environnement",
+    "command": "environment_score.disable",
+    "description": "Désactive le système de score environnemental associé au décor. Vérifier l’effet sur les états d’esprit des Sims.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 31,
+    "title": "Réactiver les effets de l’environnement",
+    "command": "environment_score.enable",
+    "description": "Réactive le système de score environnemental après sa désactivation. L’effet exact reste à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 32,
+    "title": "Alerter les Sims d’un incendie",
+    "command": "fire.alert_all_sims",
+    "description": "Commande interne destinée à signaler un incendie aux Sims présents. Le périmètre de l’alerte et les conditions restent à vérifier.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Éteindre les incendies du terrain",
+    "command": "fire.kill",
+    "description": "Commande recensée pour arrêter les incendies en cours sur le terrain. Son effet sur les objets déjà endommagés reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 27,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 34,
+    "title": "Donner à un objet une apparence brûlée",
+    "command": "fire.singe_object",
+    "description": "Commande interne associée à l’apparence brûlée d’un objet. La manière de désigner l’objet reste à documenter.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 27,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 35,
+    "title": "Donner au Sim une apparence brûlée",
+    "command": "fire.singe_sim",
+    "description": "Commande interne associée à l’apparence brûlée d’un Sim. La cible et les effets exacts restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 27,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 36,
+    "title": "Basculer le mode plein écran",
+    "command": "fullscreen",
+    "description": "Alterne entre l’affichage en plein écran et le mode fenêtré du jeu.",
+    "is_generated": false,
+    "notes": "Variante à comparer à l’inventaire initial",
+    "verification_date": null,
+    "id_theme": 2,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      24
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Basculer le plein écran",
+    "command": "fullscreentoggle",
+    "description": "Autre commande recensée pour basculer le mode d’affichage de la fenêtre. La disponibilité selon la version du jeu reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante à comparer à l’inventaire initial",
+    "verification_date": null,
+    "id_theme": 10,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      22
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Nettoyer les objets de jardinage",
+    "command": "gardening.cleanup_gardening_objects",
+    "description": "Commande interne de nettoyage des objets liés au jardinage. Les éléments concernés restent à identifier avant utilisation.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Réinitialiser les salutations de tous les Sims",
+    "command": "greetings.make_all_sims_ungreeted",
+    "description": "Commande interne destinée à effacer l’état de salutation des Sims. Elle ne doit pas être assimilée à une suppression de toutes les relations sans vérification.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Basculer l’état de salutation",
+    "command": "greetings.toggle_greeted_rel_bit",
+    "description": "Commande interne liée à l’indicateur de salutation d’une relation entre Sims. Les arguments et l’effet exact restent à vérifier.",
+    "is_generated": false,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Afficher les commandes disponibles",
+    "command": "help",
+    "description": "Affiche dans la console les commandes accessibles. Utile pour découvrir les commandes disponibles dans la version du jeu utilisée.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      24
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Lister les foyers et leurs identifiants",
+    "command": "households.list",
+    "description": "Commande de consultation destinée à lister les foyers et leurs identifiants internes. Le contenu exact de la sortie reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 43,
+    "title": "Vider l’inventaire personnel du Sim actif",
+    "command": "inventory.purge",
+    "description": "Commande recensée pour supprimer le contenu de l’inventaire personnel du Sim actif. Sauvegarde de test recommandée, car des objets peuvent être perdus.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Destructeur : supprime potentiellement le contenu de l’inventaire.\nDestructeur : supprime potentiellement le contenu de l’inventaire.",
+    "verification_date": null,
+    "id_theme": 28,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 44,
+    "title": "Basculer les consommables illimités",
+    "command": "objects.consumables_infinite_toggle",
+    "description": "Bascule un réglage permettant potentiellement de conserver les objets consommables. Les arguments exacts et les objets concernés restent à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      25
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Associer un objet à la tête",
+    "command": "objects.set_as_head",
+    "description": "Commande interne associée à l’action de placer un objet sur la tête d’un Sim. La cible et les arguments restent à documenter.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 17,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 46,
+    "title": "Déclencher une grossesse",
+    "command": "pregnancy.start",
+    "description": "Ancienne commande recensée pour déclencher une grossesse. Son fonctionnement natif et ses conditions restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Archivé : masquer par défaut dans le catalogue actif.\nArchivé : masquer par défaut dans le catalogue actif.\nAncien catalogue : obsolète, à arbitrer.",
+    "verification_date": null,
+    "id_theme": 24,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 47,
+    "title": "Lister les foyers prédéfinis",
+    "command": "premade_household.list_premade_household_ids",
+    "description": "Commande de consultation des identifiants de foyers prédéfinis du jeu. Le format de sortie reste à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 48,
+    "title": "Effacer les relations du Sim",
+    "command": "relationship.clear",
+    "description": "Commande recensée pour effacer les relations d’un Sim. La cible et le caractère réversible de l’opération restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Potentiellement destructeur.\nPotentiellement destructeur.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 49,
+    "title": "Faire connaître les autres Sims",
+    "command": "relationship.introduce_sim_to_all_others",
+    "description": "Présente le Sim actif à d’autres Sims du monde. Le périmètre exact des connaissances créées dépend de la commande et reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 32,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Créer un Sim ami",
+    "command": "relationships.create_friends_for_sim",
+    "description": "Commande recensée pour créer un nouveau Sim ayant un lien d’amitié avec le Sim actif. La disponibilité native reste à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 32,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Réinitialiser plusieurs Sims",
+    "command": "resetSim *",
+    "description": "Demande une réinitialisation collective des Sims. À utiliser avec prudence si plusieurs personnages ont des actions en cours.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 52,
+    "title": "Ajouter un Sim au foyer (ancienne commande)",
+    "command": "sims.add_to_family",
+    "description": "Ancienne commande destinée à ajouter un Sim au foyer actif. Les conditions de sélection et la disponibilité sans mod restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Archivé : masquer par défaut dans le catalogue actif.\nArchivé : masquer par défaut dans le catalogue actif.\nAncien catalogue : obsolète, à arbitrer.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 53,
+    "title": "Atteindre le prochain anniversaire",
+    "command": "sims.age_max_progress",
+    "description": "Commande interne destinée à faire progresser la barre d’âge jusqu’à son terme. Le déclenchement effectif d’un anniversaire reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 39,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 54,
+    "title": "Faire vieillir un Sim",
+    "command": "sims.age_up",
+    "description": "Ancienne commande associée au passage à l’âge suivant. Sa disponibilité dans le jeu sans mod reste à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Archivé : masquer par défaut dans le catalogue actif.\nArchivé : masquer par défaut dans le catalogue actif.\nAncien catalogue : obsolète, à arbitrer.",
+    "verification_date": null,
+    "id_theme": 39,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 55,
+    "title": "Réinitialiser les compétences et statistiques",
+    "command": "sims.clear_all_stats",
+    "description": "Commande interne visant à réinitialiser des statistiques du Sim. Les compétences et autres données effectivement affectées restent à déterminer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Potentiellement destructeur.\nPotentiellement destructeur.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 56,
+    "title": "Remplir tous les besoins du Sim actif",
+    "command": "sims.fill_all_commodities",
+    "description": "Remplit les jauges de besoins du Sim actif, par exemple la faim, l’énergie et l’hygiène.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 14,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      23
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Interrompre les interactions",
+    "command": "sims.interrupt",
+    "description": "Commande interne visant à interrompre les interactions en cours du Sim. Son effet sur la file d’actions reste à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 58,
+    "title": "Passer à la tranche d’âge suivante",
+    "command": "sims.phase_up",
+    "description": "Commande recensée pour avancer une phase du Sim. La nature exacte de cette phase et son lien avec l’âge restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 39,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 59,
+    "title": "Supprimer tous les états d’esprit",
+    "command": "sims.remove_all_buffs",
+    "description": "Retire les états d’esprit du Sim actif pour revenir à une humeur moins influencée par les effets temporaires. Disponibilité native à vérifier.",
+    "is_generated": false,
+    "notes": "EA le liste ; Sims Online le place dans la section mod\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "verification_date": null,
+    "id_theme": 40,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      23,
+      25
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Réinitialiser l’ensemble des Sims",
+    "command": "sims.reset_all",
+    "description": "Commande recensée pour réinitialiser collectivement les Sims. Les personnages ciblés et les conséquences sur les actions restent à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 61,
+    "title": "Générer un Sim (ancienne commande)",
+    "command": "sims.spawn",
+    "description": "Ancienne commande de génération d’un Sim. La syntaxe et la disponibilité native doivent être vérifiées.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Archivé : masquer par défaut dans le catalogue actif.\nArchivé : masquer par défaut dans le catalogue actif.\nAncien catalogue : obsolète, à arbitrer.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 62,
+    "title": "Remplir tous les besoins du foyer",
+    "command": "stats.fill_commodities_household",
+    "description": "Commande recensée pour satisfaire les besoins de l’ensemble du foyer. Vérifier la syntaxe exacte, notamment la variante fill_all_commodities_household.",
+    "is_generated": false,
+    "notes": "EA ; comparer stats.fill_commodities_household\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante de syntaxe à vérifier\nLa FAQ EA emploie une variante de syntaxe ; vérifier la commande exacte avant publication.",
+    "verification_date": null,
+    "id_theme": 14,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Modifier un besoin en pourcentage",
+    "command": "stats.set_commodity_percent",
+    "description": "Commande interne associée au réglage d’un besoin en pourcentage. Le besoin ciblé et la valeur attendue restent à documenter.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 17,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 64,
+    "title": "Supprimer les traits",
+    "command": "traits.clear_traits",
+    "description": "Retire potentiellement plusieurs traits du Sim. Les catégories de traits concernées et les conséquences sur les récompenses restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Commande potentiellement destructive.\nCommande potentiellement destructive.",
+    "verification_date": null,
+    "id_theme": 38,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      1,
+      10
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Répondre automatiquement aux dialogues",
+    "command": "ui.dialog.auto_respond",
+    "description": "Active une fonction de réponse automatique aux dialogues. Le comportement des différentes fenêtres de choix reste à confirmer.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 21,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      25
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Définir les performances",
+    "command": "careers.set_performance {value}",
+    "description": "Fixe une valeur de performance professionnelle pour le Sim actif. Les bornes admises et la disponibilité restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Bornes inconnues.\nBornes inconnues.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 6,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 67,
+    "title": "Avancer le temps (ancienne commande)",
+    "command": "clock.advance_game_time {hours} {minutes} {seconds}",
+    "description": "Ancienne commande destinée à avancer l’horloge du jeu du nombre d’heures, de minutes et de secondes indiqué. Son effet sur les événements planifiés reste à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Archivé : masquer par défaut dans le catalogue actif.\nArchivé : masquer par défaut dans le catalogue actif.\nAncien catalogue : obsolète, à arbitrer.",
+    "verification_date": null,
+    "id_theme": 37,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 7,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 8,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 9,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 68,
+    "title": "Modifier la vitesse du jeu",
+    "command": "clock.setspeed {speed}",
+    "description": "Modifie la vitesse de simulation à partir de la valeur choisie. Les valeurs reconnues par le jeu restent à confirmer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 37,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 10,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 69,
+    "title": "Autoriser la mort",
+    "command": "death.toggle {state}",
+    "description": "Bascule la possibilité de mourir pour les Sims. Ce réglage ne ressuscite pas les personnages déjà décédés.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 30,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 11,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      23,
+      24,
+      25
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Autoriser un mariage entre deux Sims",
+    "command": "debug.enable_wedding {sim_id_1} {sim_id_2}",
+    "description": "Commande de débogage associée à l’activation d’un mariage entre deux Sims désignés par leurs identifiants internes. Les conditions et effets restent à vérifier.",
+    "is_generated": true,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 12,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 13,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Remplir un besoin",
+    "command": "fillmotive {motive}",
+    "description": "Remplit le besoin sélectionné pour le Sim actif. Choisis une jauge dans la liste pour générer la commande correspondante.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 14,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 14,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      22
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Autoriser les incendies",
+    "command": "fire.toggle_enabled {state}",
+    "description": "Commande recensée pour activer ou désactiver les incendies. Les situations déjà en cours et les valeurs acceptées restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 27,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 15,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 73,
+    "title": "Afficher les FPS",
+    "command": "fps {state}",
+    "description": "Affiche ou masque le compteur d’images par seconde pour observer les performances graphiques du jeu.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 10,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 16,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 74,
+    "title": "Identifier un lien généalogique",
+    "command": "genealogy.find_relation {sim_id_1} {sim_id_2}",
+    "description": "Commande de consultation destinée à identifier le lien généalogique entre deux Sims, à partir de leurs identifiants internes. Le format du résultat reste à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 25,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 12,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 13,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 75,
+    "title": "Réinitialiser la salutation d’un Sim",
+    "command": "greetings.make_sim_ungreeted {sim_id}",
+    "description": "Commande interne visant à effacer l’état de salutation d’un Sim identifié. Elle ne supprime pas nécessairement ses relations ; effet à vérifier.",
+    "is_generated": true,
+    "notes": "Syntaxe et effets à contrôler ; certaines commandes peuvent être destructrices",
+    "verification_date": null,
+    "id_theme": 36,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 17,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Afficher les plumbobs et bulles",
+    "command": "headlineeffects {state}",
+    "description": "Affiche ou masque les éléments visuels au-dessus des Sims, notamment le prisme et les bulles. Pratique pour les captures d’écran.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 10,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 18,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      24
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Surlignage au survol",
+    "command": "hovereffects {state}",
+    "description": "Active ou désactive la mise en évidence visuelle des éléments survolés avec le curseur.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 10,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 19,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 78,
+    "title": "Synchroniser la musique avec la vitesse du jeu",
+    "command": "matchspeedstereo {state}",
+    "description": "Commande recensée pour synchroniser la lecture de la musique avec la vitesse de simulation. Le comportement précis reste à confirmer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 10,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 20,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 79,
+    "title": "Forcer le nombre de bébés",
+    "command": "pregnancy.force_offspring_count {sim_id} {count}",
+    "description": "Indique le nombre de bébés souhaité pour une grossesse en cours, en ciblant le Sim par son identifiant interne. La compatibilité native reste à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Correction partie 3 : sources contradictoires ; limite maximale non établie.\nVariante de syntaxe à vérifier\nCorrection partie 3 : sources contradictoires ; limite maximale non établie.\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "verification_date": null,
+    "id_theme": 24,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 17,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 21,
+        "position": 2,
+        "is_required": true,
+        "minimum": 1,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Ajouter un lien relationnel",
+    "command": "relationship.add_bit {sim_id_1} {sim_id_2} {relationship_bit}",
+    "description": "Commande interne destinée à ajouter un indicateur relationnel entre deux Sims. Les identifiants et les types de liens autorisés restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Impact sur l’arbre généalogique et disponibilité native à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nImpact sur l’arbre généalogique et disponibilité native à vérifier.",
+    "verification_date": null,
+    "id_theme": 29,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 12,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 13,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 22,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 81,
+    "title": "Supprimer une relation",
+    "command": "relationship.destroy {sim_id_1} {sim_id_2}",
+    "description": "Commande recensée pour supprimer une relation entre deux Sims désignés par leurs identifiants internes. À tester sur une copie de sauvegarde.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Action potentiellement destructive.\nAction potentiellement destructive.",
+    "verification_date": null,
+    "id_theme": 32,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 12,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 13,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 82,
+    "title": "Réinitialiser un Sim",
+    "command": "resetSim {first_name} {last_name}",
+    "description": "Réinitialise le Sim désigné par son prénom et son nom. Utile lorsqu’un personnage est bloqué ou qu’une interaction ne se termine pas.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 22,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 23,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 24,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Ajouter des jours à la barre d’âge",
+    "command": "sims.age_add_progress {days}",
+    "description": "Commande interne visant à avancer la progression de l’âge d’un Sim d’un nombre de jours. Le comportement à la limite d’une tranche d’âge reste à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 39,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 25,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 84,
+    "title": "Obtenir l’identifiant d’un Sim",
+    "command": "sims.get_sim_id_by_name {first_name} {last_name}",
+    "description": "Retrouve l’identifiant interne du Sim à partir de son prénom et de son nom. Cet identifiant peut ensuite servir dans d’autres commandes.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 26,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 23,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 24,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Ajouter des points de satisfaction",
+    "command": "sims.give_satisfaction_points {amount}",
+    "description": "Ajoute au Sim actif le nombre choisi de points de satisfaction, utilisables notamment pour acheter des récompenses.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Maximum et acceptation des valeurs négatives à vérifier.\nMaximum et acceptation des valeurs négatives à vérifier.\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 34,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 26,
+        "position": 1,
+        "is_required": true,
+        "minimum": 0,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      16,
+      22,
+      23
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Retirer un état d’esprit de tous les Sims",
+    "command": "sims.remove_buff_from_all {buff}",
+    "description": "Commande recensée pour retirer un état d’esprit donné de tous les Sims concernés. La disponibilité sans mod reste à confirmer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP06, GP08. Compatibilité de chaque valeur avec cette action à vérifier.\nRéférentiel des buffs incomplet ; identifiant à vérifier.",
+    "verification_date": null,
+    "id_theme": 40,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "GP06",
+      "GP08"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 27,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 87,
+    "title": "Modifier la durée de vie",
+    "command": "sims.set_age_speed_option {speed}",
+    "description": "Commande interne associée au réglage de la durée de vie des Sims. Les valeurs de vitesse et les effets sur la sauvegarde restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 39,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 28,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 88,
+    "title": "Modifier le vieillissement des foyers joués",
+    "command": "sims.set_aging_enabled_option {state}",
+    "description": "Commande recensée pour modifier le vieillissement des foyers joués. Les valeurs et les foyers concernés restent à confirmer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Valeurs reprises de la partie 3, non testées personnellement.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nValeurs reprises de la partie 3, non testées personnellement.",
+    "verification_date": null,
+    "id_theme": 39,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 29,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 89,
+    "title": "Générer des Sims",
+    "command": "sims.spawnsimple {count}",
+    "description": "Génère le nombre indiqué de Sims. Éviter les valeurs élevées sur une sauvegarde importante ; la disponibilité et les limites restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 31,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 30,
+        "position": 1,
+        "is_required": true,
+        "minimum": 1,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      25
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Modifier une statistique",
+    "command": "stats.add_to_stat {stat} {value}",
+    "description": "Ajoute une quantité à une statistique interne choisie. La valeur peut être signée selon la statistique ; les bornes et la compatibilité restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Identifiants et bornes à compléter.\nIdentifiants et bornes à compléter.",
+    "verification_date": null,
+    "id_theme": 35,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 31,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 32,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 91,
+    "title": "Activer ou désactiver les cheats avancés",
+    "command": "testingcheats {state}",
+    "description": "Active les triches avancées utilisées par de nombreux autres codes. Sur console, leur activation peut désactiver les succès et trophées de la sauvegarde.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur PlayStation et Xbox, l’activation désactive les succès et trophées pour la sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSur PlayStation et Xbox, l’activation désactive les succès et trophées pour la sauvegarde.",
+    "verification_date": null,
+    "id_theme": 19,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 33,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      23,
+      26
+    ]
+  },
+  {
+    "id": 92,
+    "title": "Édition complète du Sim",
+    "command": "cas.fulleditmode",
+    "description": "Permet une modification plus complète du Sim dans Créer un Sim, au-delà des changements habituellement accessibles pendant la partie.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 45,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      16,
+      22,
+      23,
+      25
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Retirer un objet placé sur la tête",
+    "command": "objects.remove_object_set_as_head",
+    "description": "Commande interne destinée à retirer un objet précédemment associé à la tête d’un Sim. Les conditions d’exécution restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 42,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 94,
+    "title": "Générer une tenue",
+    "command": "outfits.generate_outfit",
+    "description": "Commande interne de génération d’une tenue. Les catégories de vêtements et les arguments éventuellement requis restent à documenter.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 44,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 95,
+    "title": "Identifier les tags d’une tenue",
+    "command": "outfits.get_tags",
+    "description": "Commande de consultation des étiquettes techniques associées à une tenue. Le format de sortie et la cible restent à confirmer.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 44,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 96,
+    "title": "Supprimer une tenue",
+    "command": "outfits.remove_outfit",
+    "description": "Commande interne destinée à retirer une tenue. L’index de la tenue et la manière de désigner le Sim restent à vérifier.",
+    "is_generated": false,
+    "notes": "Classé fixe faute de paramètres connus ; syntaxe à compléter.\nFiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe complète ou paramètres non confirmés ; ne pas générer de commande.\nSyntaxe complète ou paramètres non confirmés ; ne pas générer de commande.",
+    "verification_date": null,
+    "id_theme": 44,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 97,
+    "title": "Modifier la tenue professionnelle",
+    "command": "sims.modify_career_outfit_in_cas",
+    "description": "Permet d’accéder à la modification de la tenue de travail dans Créer un Sim. La présence éventuelle d’un identifiant de Sim dans la syntaxe reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 45,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      25
+    ]
+  },
+  {
+    "id": 98,
+    "title": "Ouvrir le CAS pour le Sim actif",
+    "command": "sims.modify_in_cas",
+    "description": "Commande recensée pour ouvrir Créer un Sim avec le Sim actif. Les possibilités d’édition restent à confirmer.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 45,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 99,
+    "title": "Salir le Sim actif",
+    "command": "sims.set_grubby",
+    "description": "Commande interne associée à l’état sale du Sim actif. Son effet sur l’hygiène et l’apparence reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 42,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 100,
+    "title": "Modifier la vitesse des animations",
+    "command": "casclockspeed {speed}",
+    "description": "Modifie la vitesse des animations dans Créer un Sim. Utile pour préparer des captures d’écran ; les valeurs acceptées restent à confirmer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. 0 : immobile ; 1 : normale. Valeurs décimales à vérifier.\n0 : immobile ; 1 : normale. Valeurs décimales à vérifier.",
+    "verification_date": null,
+    "id_theme": 41,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 34,
+        "position": 1,
+        "is_required": true,
+        "minimum": 0,
+        "maximum": 10,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 101,
+    "title": "Changer de tenue",
+    "command": "outfits.switch_outfit {index}",
+    "description": "Commande interne visant à sélectionner une tenue à partir de son index. Les catégories de tenues et l’indexation restent à documenter.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 44,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 35,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 102,
+    "title": "Modifier la latéralité",
+    "command": "sims.set_handedness {sim_id}",
+    "description": "Commande interne associée à la latéralité d’un Sim, désigné par son identifiant. Les arguments exacts et l’effet restent à vérifier.",
+    "is_generated": true,
+    "notes": "Fiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Syntaxe et valeur de latéralité éventuelle à confirmer.\nSyntaxe et valeur de latéralité éventuelle à confirmer.",
+    "verification_date": null,
+    "id_theme": 42,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 17,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 103,
+    "title": "Construire sur les terrains verrouillés",
+    "command": "bb.enablefreebuild",
+    "description": "Autorise l’édition de terrains habituellement verrouillés, comme certains lieux de carrière ou terrains spéciaux.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Selon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.\nSelon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.",
+    "verification_date": null,
+    "id_theme": 47,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [
+      {
+        "id_platform": 1,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 2,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 3,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 4,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      }
+    ],
+    "sources": [
+      5,
+      16,
+      22,
+      23
+    ]
+  },
+  {
+    "id": 104,
+    "title": "Forcer la sortie du mode Construction",
+    "command": "bb.forceexit",
+    "description": "Commande interne visant à quitter le mode Construction. Le comportement en présence de modifications non enregistrées reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 105,
+    "title": "Débloquer les récompenses verrouillées",
+    "command": "bb.ignoregameplayunlocksentitlement",
+    "description": "Rend accessibles dans le catalogue les objets et récompenses normalement verrouillés derrière la progression des carrières.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Selon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.\nSelon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.",
+    "verification_date": null,
+    "id_theme": 47,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [
+      {
+        "id_platform": 1,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 2,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 3,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 4,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      }
+    ],
+    "sources": [
+      5,
+      16,
+      22,
+      23,
+      25
+    ]
+  },
+  {
+    "id": 106,
+    "title": "Afficher les objets cachés",
+    "command": "bb.showhiddenobjects",
+    "description": "Affiche des objets cachés du catalogue Construction/Achat, notamment des éléments utilisés par le jeu et non vendus habituellement.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Selon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.\nSelon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.",
+    "verification_date": null,
+    "id_theme": 47,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [
+      {
+        "id_platform": 1,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 2,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 3,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 4,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      }
+    ],
+    "sources": [
+      5,
+      16,
+      22,
+      23,
+      25,
+      26
+    ]
+  },
+  {
+    "id": 107,
+    "title": "Afficher les décors des mondes",
+    "command": "bb.showliveeditobjects",
+    "description": "Rend accessibles des éléments de décor utilisés dans les mondes, tels que des objets d’environnement. Peut être combiné avec l’affichage des objets cachés.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Saisir bb.showhiddenobjects au préalable.\nSaisir bb.showhiddenobjects au préalable.",
+    "verification_date": null,
+    "id_theme": 47,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [
+      106
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      22,
+      25,
+      26
+    ]
+  },
+  {
+    "id": 108,
+    "title": "Recalculer la porte d’entrée",
+    "command": "door.recalculate_front_door",
+    "description": "Commande interne visant à recalculer la porte considérée comme entrée principale du terrain. Les conditions de sélection restent à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 109,
+    "title": "Vérifier la porte d’entrée",
+    "command": "door.validate_front_door",
+    "description": "Commande interne destinée à vérifier la porte d’entrée du terrain. Le résultat et les corrections éventuelles restent à documenter.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 110,
+    "title": "Supprimer les objets du terrain",
+    "command": "objects.clear_lot",
+    "description": "Commande de débogage associée à la suppression d’objets du terrain. Risque de perte de contenu : utiliser uniquement une sauvegarde de test.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Potentiellement destructeur.\nPotentiellement destructeur.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 111,
+    "title": "Supprimer les petits objets encombrants",
+    "command": "objects.clear_minor",
+    "description": "Commande interne destinée à retirer certains petits objets encombrants. La liste des objets affectés reste à vérifier.",
+    "is_generated": false,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 112,
+    "title": "Placement libre",
+    "command": "bb.moveobjects {state}",
+    "description": "Active ou désactive le placement libre des objets en mode Construction. Permet de contourner certaines restrictions de positionnement habituelles.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Selon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante de syntaxe à vérifier\nVariante à comparer à l’inventaire initial\nSelon le recensement, ne nécessite pas testingcheats et ne désactive pas à lui seul les trophées.",
+    "verification_date": null,
+    "id_theme": 50,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 36,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [
+      {
+        "id_platform": 1,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 2,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 3,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      },
+      {
+        "id_platform": 4,
+        "state": "compatible",
+        "notes": "Compatibilité relevée dans le catalogue de base, non testée en jeu."
+      }
+    ],
+    "sources": [
+      5,
+      16,
+      22,
+      23,
+      25
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Définir la porte d’entrée",
+    "command": "door.set_front_door {object_id}",
+    "description": "Commande interne visant à désigner une porte comme entrée principale à partir de son identifiant d’objet. La syntaxe et la disponibilité restent à confirmer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 37,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 114,
+    "title": "Faire apparaître un objet",
+    "command": "objects.gsi_create_obj {object_id}",
+    "description": "Commande de débogage destinée à créer un objet à partir de son identifiant technique. Les objets compatibles et la cible restent à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Référentiel des objets non recensé.\nRéférentiel des objets non recensé.",
+    "verification_date": null,
+    "id_theme": 49,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 37,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 115,
+    "title": "Réinitialiser un objet",
+    "command": "objects.reset {object_id}",
+    "description": "Commande recensée pour réinitialiser un objet à partir de son identifiant interne. L’effet sur son état et ses interactions reste à vérifier.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "verification_date": null,
+    "id_theme": 48,
+    "id_status": 2,
+    "packs": [
+      "BG"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 37,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": []
+  },
+  {
+    "id": 116,
+    "title": "Modifier une monnaie spéciale",
+    "command": "bucks.update_bucks_by_amount {bucks_type} {amount}",
+    "description": "Modifie le solde d’une monnaie spéciale selon son type et le montant indiqué. Les monnaies disponibles dépendent des packs et la syntaxe reste à vérifier.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSyntaxe incomplète ; types de monnaie à recenser\nSyntaxe sans paramètres également relevée, à vérifier\nGP09 : exemple update_bucks_by_amount relevé pour 51201. GP04 et GP08 : candidats issus du référentiel commun, documentés pour lock_all_perks_for_bucks_type ; compatibilité avec update_bucks_by_amount non confirmée.",
+    "verification_date": null,
+    "id_theme": 8,
+    "id_status": 2,
+    "packs": [
+      "GP04",
+      "GP08",
+      "GP09"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 38,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 4,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 117,
+    "title": "Réinitialiser les avantages d’un type",
+    "command": "bucks.lock_all_perks_for_bucks_type {bucks_type} {sim_id} {state}",
+    "description": "Commande destinée à verrouiller ou réinitialiser les avantages d’un type donné pour un Sim identifié. Le rôle exact du dernier état reste à confirmer.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP09. Compatibilité de chaque valeur avec cette action à vérifier.",
+    "verification_date": null,
+    "id_theme": 13,
+    "id_status": 2,
+    "packs": [
+      "GP04",
+      "GP08",
+      "GP09"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 38,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 17,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 39,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      12
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Débloquer un avantage d’activité",
+    "command": "bucks.unlock_perk {perk} true",
+    "description": "Débloque un avantage lié à une activité commerciale, par exemple une boutique, un restaurant ou une clinique vétérinaire. Sélectionne un avantage compatible avec l’activité.",
+    "is_generated": true,
+    "notes": "Clinique ; testingcheats selon source\nCommerce possédé ; article en vente ; testingcheats selon source\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRestaurant possédé ; testingcheats selon source",
+    "verification_date": null,
+    "id_theme": 13,
+    "id_status": 2,
+    "packs": [
+      "EP01",
+      "EP04",
+      "GP03"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 40,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5
+    ]
+  },
+  {
+    "id": 119,
+    "title": "Débloquer un avantage du Sim",
+    "command": "bucks.unlock_perk {perk} true {bucks_type} {sim_id}",
+    "description": "Débloque un avantage associé à un Sim, en combinant l’avantage, le type de monnaie et l’identifiant du Sim. Ces sélections doivent correspondre au même système d’avantages.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRang requis ; incompatibilités pouvoirs/faiblesses ; ID du Sim\nAttention : le type de monnaie doit correspondre au contexte de l’avantage. Filtrage dépendant non représenté ; ne pas activer ce générateur avant arbitrage.",
+    "verification_date": null,
+    "id_theme": 13,
+    "id_status": 2,
+    "packs": [
+      "EP06",
+      "GP04",
+      "GP08"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 41,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 42,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 17,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      4,
+      5,
+      11,
+      12,
+      14
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Rejoindre une carrière",
+    "command": "careers.add_career {career}",
+    "description": "Fait rejoindre au Sim actif la carrière sélectionnée. Les carrières, activités scolaires et emplois à temps partiel n’acceptent pas nécessairement tous cette action.",
+    "is_generated": true,
+    "notes": "Clinique vétérinaire : vérifier si carrière réellement accessible\nIdentifiant relevé dans la table des carrières ; actions à valider séparément\nIdentifiants à tester par action\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP12",
+      "EP16",
+      "EP17",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP07",
+      "GP10",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 43,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      8,
+      11,
+      22,
+      25
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Rétrograder un Sim",
+    "command": "careers.demote {career}",
+    "description": "Fait descendre le Sim d’un échelon dans la carrière sélectionnée, s’il l’exerce. Les actions disponibles dépendent du type de carrière.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP12",
+      "EP16",
+      "EP17",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP07",
+      "GP10",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 43,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      6,
+      16,
+      21,
+      23
+    ]
+  },
+  {
+    "id": 122,
+    "title": "Promouvoir un Sim",
+    "command": "careers.promote {career}",
+    "description": "Fait progresser le Sim actif dans la carrière choisie, sans attendre la promotion habituelle. Sélectionne une carrière que le Sim exerce déjà.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante signalée avec EP12\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP12",
+      "EP16",
+      "EP17",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP07",
+      "GP10",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 43,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      6,
+      11,
+      16,
+      18,
+      21,
+      22,
+      23
+    ]
+  },
+  {
+    "id": 123,
+    "title": "Quitter une carrière",
+    "command": "careers.remove_career {career}",
+    "description": "Fait quitter au Sim actif la carrière sélectionnée. Vérifier que le Sim occupe bien cet emploi avant de générer la commande.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante careers.remove à vérifier\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP12",
+      "EP16",
+      "EP17",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP07",
+      "GP10",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 43,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      16,
+      22,
+      23,
+      25
+    ]
+  },
+  {
+    "id": 124,
+    "title": "Prendre sa retraite",
+    "command": "careers.retire {career}",
+    "description": "Permet au Sim de prendre sa retraite dans la carrière sélectionnée. Les conditions d’âge et d’éligibilité restent à vérifier selon la carrière.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 15,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP12",
+      "EP16",
+      "EP17",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP07",
+      "GP10",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 43,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      5,
+      22
+    ]
+  },
+  {
+    "id": 126,
+    "title": "Modifier une relation ou un sentiment",
+    "command": "modifyrelationship {first_name_1} {last_name_1} {first_name_2} {last_name_2} {amount} {relationship_type}",
+    "description": "Modifie une relation entre deux Sims désignés par leurs prénoms et noms. Le montant et le type de relation permettent d’agir sur l’amitié, la romance ou certains sentiments recensés.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Relation directionnelle. Syntaxe, bornes et rattachement individuel à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Variation additive ; noms composés et guillemets à tester.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariation additive ; noms composés et guillemets à tester.\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 32,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP04",
+      "EP12",
+      "EP13",
+      "EP14",
+      "EP16",
+      "EP17",
+      "EP18",
+      "EP19",
+      "EP20",
+      "GP11",
+      "GP12"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 44,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 45,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 46,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 47,
+        "position": 4,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 5,
+        "position": 5,
+        "is_required": true,
+        "minimum": -100,
+        "maximum": 100,
+        "overrides": []
+      },
+      {
+        "id_parameter": 48,
+        "position": 6,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      2,
+      5,
+      7,
+      11
+    ]
+  },
+  {
+    "id": 127,
+    "title": "Ajouter un état d’esprit",
+    "command": "sims.add_buff {buff}",
+    "description": "Ajoute au Sim un état d’esprit à partir de son identifiant technique. Plusieurs variantes anciennes peuvent nécessiter un mod ; la disponibilité native reste à vérifier.",
+    "is_generated": true,
+    "notes": "Buffs : disponibilité native à contrôler\nDurée indiquée : 12 h ; buff potentiellement verrouillé\nInventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier. Archivé : masquer par défaut dans le catalogue actif.\nInventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Sources contradictoires ; commande historique, ne pas présenter comme fonctionnelle. Archivé : masquer par défaut dans le catalogue actif.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante mild mentionnée, à contrôler\nRéférentiel des buffs incomplet ; identifiant à vérifier.\nArchivé : masquer par défaut dans le catalogue actif.\nÀ ne pas publier avant vérification de la disponibilité native.\nAncien catalogue : obsolète, à arbitrer.",
+    "verification_date": null,
+    "id_theme": 40,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "GP06",
+      "GP08"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 27,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      11,
+      19
+    ]
+  },
+  {
+    "id": 128,
+    "title": "Retirer un état d’esprit",
+    "command": "sims.remove_buff {buff}",
+    "description": "Retire un état d’esprit sélectionné à partir de son identifiant technique. La disponibilité de cette commande sans mod reste à vérifier.",
+    "is_generated": true,
+    "notes": "Buff potentiellement verrouillé\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP08. Compatibilité de chaque valeur avec cette action à vérifier.\nRéférentiel des buffs incomplet ; identifiant à vérifier.",
+    "verification_date": null,
+    "id_theme": 40,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "GP06",
+      "GP08"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 27,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 129,
+    "title": "Modifier une compétence",
+    "command": "stats.set_skill_level {skill} {level}",
+    "description": "Définit le niveau d’une compétence pour le Sim actif. Choisis la compétence puis un niveau compris dans ses bornes spécifiques : toutes les compétences ne possèdent pas le même nombre de niveaux.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Les bornes de level sont remplacées par celles de l’option skill sélectionnée. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPhotographie : pack et plafond contradictoires\nVariante ou compétence cachée à vérifier\nPacks concernés recalculés après arbitrage Photographie et Fitness.\nLes bornes de level sont remplacées par celles de l’option skill sélectionnée.\nSur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 18,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP02",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP11",
+      "EP12",
+      "EP14",
+      "EP16",
+      "EP17",
+      "EP18",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP01",
+      "GP02",
+      "GP04",
+      "GP05",
+      "GP06",
+      "SP10",
+      "SP11",
+      "SP17",
+      "SP18",
+      "SP49"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 49,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 50,
+        "position": 2,
+        "is_required": true,
+        "minimum": 1,
+        "maximum": 10,
+        "overrides": [
+          {
+            "id_parameter_value": 42,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 54,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 55,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 56,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 57,
+            "minimum_override": null,
+            "maximum_override": 3
+          },
+          {
+            "id_parameter_value": 58,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 500,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 501,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 502,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 516,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 535,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 542,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 605,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 685,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 729,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 751,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 936,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 955,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1002,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1003,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1005,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1103,
+            "minimum_override": null,
+            "maximum_override": 15
+          },
+          {
+            "id_parameter_value": 1132,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1134,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1249,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1250,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1252,
+            "minimum_override": null,
+            "maximum_override": 5
+          },
+          {
+            "id_parameter_value": 1263,
+            "minimum_override": null,
+            "maximum_override": 5
+          }
+        ]
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      3,
+      5,
+      11,
+      22,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ]
+  },
+  {
+    "id": 130,
+    "title": "Définir une statistique",
+    "command": "stats.set_stat {stat} {value}",
+    "description": "Fixe une statistique interne à la valeur choisie. Les statistiques concernent notamment des progressions occultes, des réputations ou des valeurs de caractère ; leurs échelles peuvent différer.",
+    "is_generated": true,
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Identifiants et bornes à compléter.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nIdentifiants et bornes à compléter.",
+    "verification_date": null,
+    "id_theme": 35,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP18",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP04",
+      "GP05",
+      "GP08",
+      "GP12"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 51,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 32,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      9,
+      11,
+      12,
+      17,
+      20,
+      21,
+      22
+    ]
+  },
+  {
+    "id": 131,
+    "title": "Ajouter un trait",
+    "command": "traits.equip_trait {trait}",
+    "description": "Attribue au Sim actif un trait sélectionné dans la liste, par exemple un trait de personnalité, une récompense, un diplôme ou un trait occulte. Certaines valeurs sont réservées à des packs ou à des situations particulières.",
+    "is_generated": true,
+    "notes": "Combinaison construite à partir du format des diplômes ; vérifier chaque identifiant et distinction BA/BS.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Ajouter un marqueur interne ne garantit pas l’effet recherché. Tester sur une sauvegarde dédiée.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Disponibilité hors événement à confirmer.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Identifiants et appartenance au jeu de base à vérifier individuellement.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Le trait seul ne garantit pas l’affectation du rôle de service.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Conditions d’âge, incompatibilités et rattachement de la peur de la magie à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Correction de la partie 3 : Laugher remplace Laugh. Restrictions d’âge à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Libellés, identifiants exacts et rattachement au jeu de base à confirmer individuellement. Végétarien : rattachement à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Rattachement au jeu de base et traduction officielle à confirmer. Identifiants repris du recensement.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sim bambin.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sim nourrisson.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nOrthographe BetterFuryContro relevée telle quelle, à vérifier\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 38,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP11",
+      "EP12",
+      "EP13",
+      "EP16",
+      "EP17",
+      "EP18",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP04",
+      "GP05",
+      "GP06",
+      "GP07",
+      "GP08",
+      "GP12",
+      "SP16",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 52,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      1,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      17,
+      19,
+      20,
+      21,
+      22
+    ]
+  },
+  {
+    "id": 132,
+    "title": "Retirer un trait",
+    "command": "traits.remove_trait {trait}",
+    "description": "Retire le trait sélectionné du Sim actif. Les traits cachés, occultes et liés à une progression peuvent avoir des effets particuliers ; vérifier leur compatibilité.",
+    "is_generated": true,
+    "notes": "Action inverse à vérifier individuellement\nInventaire antérieur, statut initial : doute ; affectation BG provisoire.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Ajouter un marqueur interne ne garantit pas l’effet recherché. Tester sur une sauvegarde dédiée.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Disponibilité hors événement à confirmer.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Identifiants et appartenance au jeu de base à vérifier individuellement.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Le trait seul ne garantit pas l’affectation du rôle de service.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Suffixes repris des préférences d’activités, existence individuelle à confirmer.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Conditions d’âge, incompatibilités et rattachement de la peur de la magie à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Correction de la partie 3 : Laugher remplace Laugh. Restrictions d’âge à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Libellés, identifiants exacts et rattachement au jeu de base à confirmer individuellement. Végétarien : rattachement à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Rattachement au jeu de base et traduction officielle à confirmer. Identifiants repris du recensement.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sim bambin.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sim nourrisson.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nPrérequis relevé : testingcheats true.",
+    "verification_date": null,
+    "id_theme": 38,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "EP01",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP11",
+      "EP12",
+      "EP13",
+      "EP16",
+      "EP17",
+      "EP18",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP04",
+      "GP05",
+      "GP06",
+      "GP07",
+      "GP08",
+      "GP12",
+      "SP16",
+      "SP18"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 52,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [
+      91
+    ],
+    "platforms": [],
+    "sources": [
+      1,
+      10,
+      11,
+      22
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Débloquer les éléments du CAS par pack",
+    "command": "cas.unlockbytag {pack_code}",
+    "description": "Débloque des éléments verrouillés dans Créer un Sim en ciblant un pack par son code technique. Tous les packs recensés ne sont pas nécessairement compatibles.",
+    "is_generated": true,
+    "notes": "Fiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Liste des packs compatibles à compléter ; option provenant du prérecensement des kits d’objets. Ne pas supposer que tous les packs sont compatibles.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Sans argument : fonctionnement à confirmer.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nTag du référentiel local ; présence réelle de contenu verrouillé non démontrée pour ce pack\nTags de kits conservés comme candidats ; périmètre packs gameplay à arbitrer.\nVariante sans paramètre à vérifier\nListe des packs compatibles à compléter ; option provenant du prérecensement des kits d’objets. Ne pas supposer que tous les packs sont compatibles.",
+    "verification_date": null,
+    "id_theme": 43,
+    "id_status": 2,
+    "packs": [
+      "BG",
+      "FP01",
+      "EP01",
+      "EP02",
+      "EP03",
+      "EP04",
+      "EP05",
+      "EP06",
+      "EP07",
+      "EP08",
+      "EP09",
+      "EP10",
+      "EP11",
+      "EP12",
+      "EP13",
+      "EP14",
+      "EP15",
+      "EP16",
+      "EP17",
+      "EP18",
+      "EP19",
+      "EP20",
+      "EP21",
+      "GP01",
+      "GP02",
+      "GP03",
+      "GP04",
+      "GP05",
+      "GP06",
+      "GP07",
+      "GP08",
+      "GP09",
+      "GP10",
+      "GP11",
+      "GP12",
+      "SP01",
+      "SP02",
+      "SP03",
+      "SP04",
+      "SP05",
+      "SP06",
+      "SP07",
+      "SP08",
+      "SP09",
+      "SP10",
+      "SP11",
+      "SP12",
+      "SP13",
+      "SP14",
+      "SP15",
+      "SP16",
+      "SP17",
+      "SP18",
+      "SP46",
+      "SP49",
+      "SP20",
+      "SP21",
+      "SP22",
+      "SP23",
+      "SP24",
+      "SP25",
+      "SP26",
+      "SP28",
+      "SP29",
+      "SP30",
+      "SP31",
+      "SP32",
+      "SP33",
+      "SP34",
+      "SP35",
+      "SP36",
+      "SP37",
+      "SP38",
+      "SP39",
+      "SP40",
+      "SP41",
+      "SP42",
+      "SP43",
+      "SP44",
+      "SP45",
+      "SP47",
+      "SP48",
+      "SP50",
+      "SP51",
+      "SP52",
+      "SP53",
+      "SP54",
+      "SP55",
+      "SP56",
+      "SP57",
+      "SP58",
+      "SP59",
+      "SP60",
+      "SP61",
+      "SP62",
+      "SP63",
+      "SP64",
+      "SP65",
+      "SP66",
+      "SP67",
+      "SP68",
+      "SP69",
+      "SP70",
+      "SP71",
+      "SP72",
+      "SP73",
+      "SP74",
+      "SP75",
+      "SP76",
+      "SP77",
+      "SP78",
+      "SP79",
+      "SP80",
+      "SP81",
+      "SP82",
+      "SP83",
+      "SP84",
+      "SP85",
+      "SP86"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 53,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11,
+      15,
+      25
+    ]
+  },
+  {
+    "id": 134,
+    "title": "Ajouter un Sim à un groupe",
+    "command": "clubs.add_sim_to_club",
+    "description": "Commande interne destinée à ajouter un Sim à un groupe de Vivre ensemble. Les identifiants du groupe et du Sim restent à documenter.",
+    "is_generated": false,
+    "notes": "Arguments incomplets, accès natif à vérifier",
+    "verification_date": null,
+    "id_theme": 16,
+    "id_status": 2,
+    "packs": [
+      "EP02"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 135,
+    "title": "Retirer un Sim d’un groupe",
+    "command": "clubs.remove_sim_from_club",
+    "description": "Commande interne destinée à retirer un Sim d’un groupe de Vivre ensemble. Les arguments et les conditions restent à vérifier.",
+    "is_generated": false,
+    "notes": "Arguments incomplets, accès natif à vérifier",
+    "verification_date": null,
+    "id_theme": 16,
+    "id_status": 2,
+    "packs": [
+      "EP02"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 136,
+    "title": "Passer à la saison suivante",
+    "command": "seasons.advance_season",
+    "description": "Fait avancer le calendrier vers la saison suivante. La disponibilité native de cette commande et ses effets sur les événements restent à vérifier.",
+    "is_generated": false,
+    "notes": "Sources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "verification_date": null,
+    "id_theme": 33,
+    "id_status": 2,
+    "packs": [
+      "EP05"
+    ],
+    "parameters": [],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      11,
+      22
+    ]
+  },
+  {
+    "id": 138,
+    "title": "Changer de saison",
+    "command": "seasons.set_season {season}",
+    "description": "Sélectionne la saison souhaitée pour le monde actif. La correspondance des valeurs et la disponibilité sans mod restent à confirmer.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "verification_date": null,
+    "id_theme": 33,
+    "id_status": 2,
+    "packs": [
+      "EP05"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 54,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      11,
+      22
+    ]
+  },
+  {
+    "id": 139,
+    "title": "Modifier la durée des saisons",
+    "command": "seasons.set_season_length {length}",
+    "description": "Modifie la durée des saisons selon l’option choisie. La correspondance des codes de durée et la disponibilité native restent à vérifier.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "verification_date": null,
+    "id_theme": 33,
+    "id_status": 2,
+    "packs": [
+      "EP05"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 55,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      5,
+      11
+    ]
+  },
+  {
+    "id": 142,
+    "title": "Ajouter des points de notoriété",
+    "command": "famepoints {amount}",
+    "description": "Commande recensée pour ajouter des points liés à la célébrité du Sim. La nature exacte des points et la syntaxe restent à confirmer.",
+    "is_generated": true,
+    "notes": null,
+    "verification_date": null,
+    "id_theme": 20,
+    "id_status": 2,
+    "packs": [
+      "EP06"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 4,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 143,
+    "title": "Modifier l’empreinte écologique",
+    "command": "eco_footprint.set_eco_footprint_state {state}",
+    "description": "Modifie l’état de l’empreinte écologique du quartier, entre écologique, neutre et industrielle. Les valeurs de sélection restent à vérifier en jeu.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 23,
+    "id_status": 2,
+    "packs": [
+      "EP09"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 56,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      11
+    ]
+  },
+  {
+    "id": 146,
+    "title": "Modifier une compétence du cheval",
+    "command": "stats.set_skill_level {skill} {level} {horse_id}",
+    "description": "Définit le niveau d’une compétence équine pour le cheval désigné par son identifiant interne. Sélectionne une compétence, puis le niveau souhaité.",
+    "is_generated": true,
+    "notes": "ID du cheval nécessaire\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "verification_date": null,
+    "id_theme": 18,
+    "id_status": 2,
+    "packs": [
+      "EP14"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 57,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 50,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": [
+          {
+            "id_parameter_value": 937,
+            "minimum_override": null,
+            "maximum_override": 10
+          },
+          {
+            "id_parameter_value": 938,
+            "minimum_override": null,
+            "maximum_override": 10
+          },
+          {
+            "id_parameter_value": 939,
+            "minimum_override": null,
+            "maximum_override": 10
+          },
+          {
+            "id_parameter_value": 940,
+            "minimum_override": null,
+            "maximum_override": 10
+          }
+        ]
+      },
+      {
+        "id_parameter": 58,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      22
+    ]
+  },
+  {
+    "id": 147,
+    "title": "Basculer la limite des logements locatifs",
+    "command": "bb.increaserentalunitcap {state}",
+    "description": "Commande recensée pour modifier la limite du nombre de logements locatifs sur un terrain. La valeur exacte de la limite et la disponibilité selon la version restent à vérifier.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante de syntaxe à vérifier",
+    "verification_date": null,
+    "id_theme": 46,
+    "id_status": 2,
+    "packs": [
+      "EP15"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 59,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      22
+    ]
+  },
+  {
+    "id": 148,
+    "title": "Verrouiller un avantage du Sim",
+    "command": "bucks.lock_perk {perk} {bucks_type} {sim_id}",
+    "description": "Verrouille un avantage associé à un Sim, en précisant l’avantage, le type de monnaie et l’identifiant du Sim. La compatibilité de ces trois valeurs reste à vérifier.",
+    "is_generated": true,
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : EP06, GP04. Compatibilité de chaque valeur avec cette action à vérifier.\nAttention : le type de monnaie doit correspondre au contexte de l’avantage. Filtrage dépendant non représenté ; ne pas activer ce générateur avant arbitrage.",
+    "verification_date": null,
+    "id_theme": 13,
+    "id_status": 2,
+    "packs": [
+      "EP06",
+      "GP04",
+      "GP08"
+    ],
+    "parameters": [
+      {
+        "id_parameter": 41,
+        "position": 1,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 42,
+        "position": 2,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      },
+      {
+        "id_parameter": 17,
+        "position": 3,
+        "is_required": true,
+        "minimum": null,
+        "maximum": null,
+        "overrides": []
+      }
+    ],
+    "prerequisites": [],
+    "platforms": [],
+    "sources": [
+      12
+    ]
+  }
+]

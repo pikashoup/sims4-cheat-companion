@@ -1,0 +1,1694 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "label": "Argent"
+    },
+    {
+      "id": 2,
+      "label": "Gameplay"
+    },
+    {
+      "id": 3,
+      "label": "CAS"
+    },
+    {
+      "id": 4,
+      "label": "Mode Construction"
+    }
+  ],
+  "themes": [
+    {
+      "id": 1,
+      "label": "Général",
+      "id_category": 1
+    },
+    {
+      "id": 2,
+      "label": "Général",
+      "id_category": 2
+    },
+    {
+      "id": 3,
+      "label": "Général",
+      "id_category": 3
+    },
+    {
+      "id": 4,
+      "label": "Général",
+      "id_category": 4
+    },
+    {
+      "id": 5,
+      "label": "Factures",
+      "id_category": 1
+    },
+    {
+      "id": 6,
+      "label": "Fonds du foyer",
+      "id_category": 1
+    },
+    {
+      "id": 7,
+      "label": "Immobilier",
+      "id_category": 1
+    },
+    {
+      "id": 8,
+      "label": "Monnaie",
+      "id_category": 1
+    },
+    {
+      "id": 9,
+      "label": "Technique",
+      "id_category": 1
+    },
+    {
+      "id": 10,
+      "label": "Affichage",
+      "id_category": 2
+    },
+    {
+      "id": 11,
+      "label": "Aspirations",
+      "id_category": 2
+    },
+    {
+      "id": 12,
+      "label": "Autonomie",
+      "id_category": 2
+    },
+    {
+      "id": 13,
+      "label": "Avantages",
+      "id_category": 2
+    },
+    {
+      "id": 14,
+      "label": "Besoins",
+      "id_category": 2
+    },
+    {
+      "id": 15,
+      "label": "Carrières",
+      "id_category": 2
+    },
+    {
+      "id": 16,
+      "label": "Clubs",
+      "id_category": 2
+    },
+    {
+      "id": 17,
+      "label": "Commandes avancées",
+      "id_category": 2
+    },
+    {
+      "id": 18,
+      "label": "Compétences",
+      "id_category": 2
+    },
+    {
+      "id": 19,
+      "label": "Console",
+      "id_category": 2
+    },
+    {
+      "id": 20,
+      "label": "Célébrité",
+      "id_category": 2
+    },
+    {
+      "id": 21,
+      "label": "Dialogues",
+      "id_category": 2
+    },
+    {
+      "id": 22,
+      "label": "Dépannage",
+      "id_category": 2
+    },
+    {
+      "id": 23,
+      "label": "Empreinte écologique",
+      "id_category": 2
+    },
+    {
+      "id": 24,
+      "label": "Grossesse",
+      "id_category": 2
+    },
+    {
+      "id": 25,
+      "label": "Généalogie",
+      "id_category": 2
+    },
+    {
+      "id": 26,
+      "label": "Identifiants",
+      "id_category": 2
+    },
+    {
+      "id": 27,
+      "label": "Incendies",
+      "id_category": 2
+    },
+    {
+      "id": 28,
+      "label": "Inventaire",
+      "id_category": 2
+    },
+    {
+      "id": 29,
+      "label": "Liens familiaux",
+      "id_category": 2
+    },
+    {
+      "id": 30,
+      "label": "Mort",
+      "id_category": 2
+    },
+    {
+      "id": 31,
+      "label": "PNJ",
+      "id_category": 2
+    },
+    {
+      "id": 32,
+      "label": "Relations",
+      "id_category": 2
+    },
+    {
+      "id": 33,
+      "label": "Saisons",
+      "id_category": 2
+    },
+    {
+      "id": 34,
+      "label": "Satisfaction",
+      "id_category": 2
+    },
+    {
+      "id": 35,
+      "label": "Statistiques",
+      "id_category": 2
+    },
+    {
+      "id": 36,
+      "label": "Technique",
+      "id_category": 2
+    },
+    {
+      "id": 37,
+      "label": "Temps",
+      "id_category": 2
+    },
+    {
+      "id": 38,
+      "label": "Traits de personnalité",
+      "id_category": 2
+    },
+    {
+      "id": 39,
+      "label": "Vieillissement",
+      "id_category": 2
+    },
+    {
+      "id": 40,
+      "label": "États d’esprit",
+      "id_category": 2
+    },
+    {
+      "id": 41,
+      "label": "Animations",
+      "id_category": 3
+    },
+    {
+      "id": 42,
+      "label": "Apparence",
+      "id_category": 3
+    },
+    {
+      "id": 43,
+      "label": "Déblocage",
+      "id_category": 3
+    },
+    {
+      "id": 44,
+      "label": "Tenues",
+      "id_category": 3
+    },
+    {
+      "id": 45,
+      "label": "Édition",
+      "id_category": 3
+    },
+    {
+      "id": 46,
+      "label": "Construction",
+      "id_category": 4
+    },
+    {
+      "id": 47,
+      "label": "Déblocage",
+      "id_category": 4
+    },
+    {
+      "id": 48,
+      "label": "Dépannage",
+      "id_category": 4
+    },
+    {
+      "id": 49,
+      "label": "Objets",
+      "id_category": 4
+    },
+    {
+      "id": 50,
+      "label": "Placement",
+      "id_category": 4
+    }
+  ],
+  "statuses": [
+    {
+      "id": 1,
+      "label": "Fonctionnel"
+    },
+    {
+      "id": 2,
+      "label": "Doute"
+    },
+    {
+      "id": 3,
+      "label": "Obsolète"
+    }
+  ],
+  "platforms": [
+    {
+      "id": 1,
+      "label": "PC"
+    },
+    {
+      "id": 2,
+      "label": "Mac"
+    },
+    {
+      "id": 3,
+      "label": "PlayStation"
+    },
+    {
+      "id": 4,
+      "label": "Xbox"
+    }
+  ],
+  "pack_types": [
+    {
+      "id": 1,
+      "label": "Jeu de base"
+    },
+    {
+      "id": 2,
+      "label": "Pack gratuit"
+    },
+    {
+      "id": 3,
+      "label": "Extension"
+    },
+    {
+      "id": 4,
+      "label": "Pack de jeu"
+    },
+    {
+      "id": 5,
+      "label": "Kit d’objets"
+    },
+    {
+      "id": 6,
+      "label": "Kit"
+    }
+  ],
+  "packs": [
+    {
+      "id": 1,
+      "code": "BG",
+      "name_fr": "Jeu de base",
+      "name_en": "Base Game",
+      "release_date": "2014-09-04",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4",
+      "id_pack_type": 1
+    },
+    {
+      "id": 2,
+      "code": "FP01",
+      "name_fr": "Fêtes de fin d’année",
+      "name_en": "Holiday Celebration Pack",
+      "release_date": "2014-12-16",
+      "description": null,
+      "official_url": null,
+      "id_pack_type": 2
+    },
+    {
+      "id": 3,
+      "code": "EP01",
+      "name_fr": "Au travail",
+      "name_en": "Get to Work",
+      "release_date": "2015-03-31",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 4,
+      "code": "EP02",
+      "name_fr": "Vivre ensemble",
+      "name_en": "Get Together",
+      "release_date": "2015-12-08",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 5,
+      "code": "EP03",
+      "name_fr": "Vie citadine",
+      "name_en": "City Living",
+      "release_date": "2016-11-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 6,
+      "code": "EP04",
+      "name_fr": "Chiens et chats",
+      "name_en": "Cats & Dogs",
+      "release_date": "2017-11-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 7,
+      "code": "EP05",
+      "name_fr": "Saisons",
+      "name_en": "Seasons",
+      "release_date": "2018-06-22",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 8,
+      "code": "EP06",
+      "name_fr": "Heure de gloire",
+      "name_en": "Get Famous",
+      "release_date": "2018-11-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 9,
+      "code": "EP07",
+      "name_fr": "Îles paradisiaques",
+      "name_en": "Island Living",
+      "release_date": "2019-06-21",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 10,
+      "code": "EP08",
+      "name_fr": "À la fac",
+      "name_en": "Discover University",
+      "release_date": "2019-11-15",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 11,
+      "code": "EP09",
+      "name_fr": "Écologie",
+      "name_en": "Eco Lifestyle",
+      "release_date": "2020-06-05",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 12,
+      "code": "EP10",
+      "name_fr": "Escapade enneigée",
+      "name_en": "Snowy Escape",
+      "release_date": "2020-11-13",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 13,
+      "code": "EP11",
+      "name_fr": "Vie à la campagne",
+      "name_en": "Cottage Living",
+      "release_date": "2021-07-22",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 14,
+      "code": "EP12",
+      "name_fr": "Années lycée",
+      "name_en": "High School Years",
+      "release_date": "2022-07-28",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 15,
+      "code": "EP13",
+      "name_fr": "Grandir ensemble",
+      "name_en": "Growing Together",
+      "release_date": "2023-03-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 16,
+      "code": "EP14",
+      "name_fr": "Vie au ranch",
+      "name_en": "Horse Ranch",
+      "release_date": "2023-07-20",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 17,
+      "code": "EP15",
+      "name_fr": "À louer",
+      "name_en": "For Rent",
+      "release_date": "2023-12-07",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 18,
+      "code": "EP16",
+      "name_fr": "Amour fou",
+      "name_en": "Lovestruck",
+      "release_date": "2024-07-25",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 19,
+      "code": "EP17",
+      "name_fr": "À la vie, à la mort",
+      "name_en": "Life & Death",
+      "release_date": "2024-10-31",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 20,
+      "code": "EP18",
+      "name_fr": "Business et loisirs",
+      "name_en": "Businesses & Hobbies",
+      "release_date": "2025-03-06",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 21,
+      "code": "EP19",
+      "name_fr": "Nature enchantée",
+      "name_en": "Enchanted by Nature",
+      "release_date": "2025-07-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 22,
+      "code": "EP20",
+      "name_fr": "À l’aventure",
+      "name_en": "Adventure Awaits",
+      "release_date": "2025-10-02",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 23,
+      "code": "EP21",
+      "name_fr": "Héritage et royauté",
+      "name_en": "Royalty & Legacy",
+      "release_date": "2026-02-12",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/expansion-packs",
+      "id_pack_type": 3
+    },
+    {
+      "id": 24,
+      "code": "GP01",
+      "name_fr": "Destination Nature",
+      "name_en": "Outdoor Retreat",
+      "release_date": "2015-01-13",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 25,
+      "code": "GP02",
+      "name_fr": "Détente au Spa",
+      "name_en": "Spa Day",
+      "release_date": "2015-07-14",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 26,
+      "code": "GP03",
+      "name_fr": "Au restaurant",
+      "name_en": "Dine Out",
+      "release_date": "2016-06-07",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 27,
+      "code": "GP04",
+      "name_fr": "Vampires",
+      "name_en": "Vampires",
+      "release_date": "2017-01-24",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 28,
+      "code": "GP05",
+      "name_fr": "Être parents",
+      "name_en": "Parenthood",
+      "release_date": "2017-05-30",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 29,
+      "code": "GP06",
+      "name_fr": "Dans la jungle",
+      "name_en": "Jungle Adventure",
+      "release_date": "2018-02-27",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 30,
+      "code": "GP07",
+      "name_fr": "StrangerVille",
+      "name_en": "StrangerVille",
+      "release_date": "2019-02-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 31,
+      "code": "GP08",
+      "name_fr": "Monde magique",
+      "name_en": "Realm of Magic",
+      "release_date": "2019-09-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 32,
+      "code": "GP09",
+      "name_fr": "Star Wars : Voyage sur Batuu",
+      "name_en": "Star Wars: Journey to Batuu",
+      "release_date": "2020-09-08",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 33,
+      "code": "GP10",
+      "name_fr": "Décoration d’intérieur",
+      "name_en": "Dream Home Decorator",
+      "release_date": "2021-06-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 34,
+      "code": "GP11",
+      "name_fr": "Mariage",
+      "name_en": "My Wedding Stories",
+      "release_date": "2022-02-23",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 35,
+      "code": "GP12",
+      "name_fr": "Loups-garous",
+      "name_en": "Werewolves",
+      "release_date": "2022-06-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/game-packs",
+      "id_pack_type": 4
+    },
+    {
+      "id": 36,
+      "code": "SP01",
+      "name_fr": "Soirée de luxe",
+      "name_en": "Luxury Party Stuff",
+      "release_date": "2015-05-19",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 37,
+      "code": "SP02",
+      "name_fr": "Ambiance patio",
+      "name_en": "Perfect Patio Stuff",
+      "release_date": "2015-06-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 38,
+      "code": "SP03",
+      "name_fr": "En cuisine",
+      "name_en": "Cool Kitchen Stuff",
+      "release_date": "2015-08-11",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 39,
+      "code": "SP04",
+      "name_fr": "Accessoires effrayants",
+      "name_en": "Spooky Stuff",
+      "release_date": "2015-09-29",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 40,
+      "code": "SP05",
+      "name_fr": "Comme au cinéma",
+      "name_en": "Movie Hangout Stuff",
+      "release_date": "2016-01-12",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 41,
+      "code": "SP06",
+      "name_fr": "Jardin romantique",
+      "name_en": "Romantic Garden Stuff",
+      "release_date": "2016-02-09",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 42,
+      "code": "SP07",
+      "name_fr": "Chambre d’enfants",
+      "name_en": "Kids Room Stuff",
+      "release_date": "2016-06-28",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 43,
+      "code": "SP08",
+      "name_fr": "En plein air",
+      "name_en": "Backyard Stuff",
+      "release_date": "2016-07-19",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 44,
+      "code": "SP09",
+      "name_fr": "Accessoires vintage",
+      "name_en": "Vintage Glamour Stuff",
+      "release_date": "2016-12-06",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 45,
+      "code": "SP10",
+      "name_fr": "Soirée Bowling",
+      "name_en": "Bowling Night Stuff",
+      "release_date": "2017-03-29",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 46,
+      "code": "SP11",
+      "name_fr": "Fitness",
+      "name_en": "Fitness Stuff",
+      "release_date": "2017-06-20",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 47,
+      "code": "SP12",
+      "name_fr": "Bambins",
+      "name_en": "Toddler Stuff",
+      "release_date": "2017-08-24",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 48,
+      "code": "SP13",
+      "name_fr": "Jour de lessive",
+      "name_en": "Laundry Day Stuff",
+      "release_date": "2018-01-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 49,
+      "code": "SP14",
+      "name_fr": "Premier animal de compagnie",
+      "name_en": "My First Pet Stuff",
+      "release_date": "2018-03-13",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 50,
+      "code": "SP15",
+      "name_fr": "Moschino",
+      "name_en": "Moschino Stuff",
+      "release_date": "2019-08-13",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 51,
+      "code": "SP16",
+      "name_fr": "Mini-maisons",
+      "name_en": "Tiny Living Stuff",
+      "release_date": "2020-01-21",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 52,
+      "code": "SP17",
+      "name_fr": "Tricot de pro",
+      "name_en": "Nifty Knitting Stuff",
+      "release_date": "2020-07-28",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 53,
+      "code": "SP18",
+      "name_fr": "Paranormal",
+      "name_en": "Paranormal Stuff",
+      "release_date": "2021-01-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 54,
+      "code": "SP46",
+      "name_fr": "Passion cuisine",
+      "name_en": "Home Chef Hustle Stuff",
+      "release_date": "2023-09-28",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 55,
+      "code": "SP49",
+      "name_fr": "Créations en cristal",
+      "name_en": "Crystal Creations Stuff",
+      "release_date": "2024-02-29",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/stuff-packs",
+      "id_pack_type": 5
+    },
+    {
+      "id": 56,
+      "code": "SP20",
+      "name_fr": "Look rétro",
+      "name_en": "Throwback Fit Kit",
+      "release_date": "2021-03-02",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 57,
+      "code": "SP21",
+      "name_fr": "Cuisine rustique",
+      "name_en": "Country Kitchen Kit",
+      "release_date": "2021-03-02",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 58,
+      "code": "SP22",
+      "name_fr": "Nettoyage de printemps",
+      "name_en": "Bust the Dust Kit",
+      "release_date": "2021-03-02",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 59,
+      "code": "SP23",
+      "name_fr": "Riad de rêve",
+      "name_en": "Courtyard Oasis Kit",
+      "release_date": "2021-05-18",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 60,
+      "code": "SP24",
+      "name_fr": "Rue de la mode",
+      "name_en": "Fashion Street Kit",
+      "release_date": "2021-10-05",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 61,
+      "code": "SP25",
+      "name_fr": "Loft industriel",
+      "name_en": "Industrial Loft Kit",
+      "release_date": "2021-08-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 62,
+      "code": "SP26",
+      "name_fr": "Incheon Style",
+      "name_en": "Incheon Arrivals Kit",
+      "release_date": "2021-10-05",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 63,
+      "code": "SP28",
+      "name_fr": "Nouveaux styles masculins",
+      "name_en": "Modern Menswear Kit",
+      "release_date": "2021-12-02",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 64,
+      "code": "SP29",
+      "name_fr": "Intérieurs fleuris",
+      "name_en": "Blooming Rooms Kit",
+      "release_date": "2021-11-09",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 65,
+      "code": "SP30",
+      "name_fr": "Tenues de carnaval",
+      "name_en": "Carnaval Streetwear Kit",
+      "release_date": "2022-02-03",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 66,
+      "code": "SP31",
+      "name_fr": "Déco maximaliste",
+      "name_en": "Decor to the Max Kit",
+      "release_date": "2022-03-21",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 67,
+      "code": "SP32",
+      "name_fr": "Tenues de soirée",
+      "name_en": "Moonlight Chic Kit",
+      "release_date": "2022-05-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 68,
+      "code": "SP33",
+      "name_fr": "Petits campeurs",
+      "name_en": "Little Campers Kit",
+      "release_date": "2022-05-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 69,
+      "code": "SP34",
+      "name_fr": "Premiers looks",
+      "name_en": "First Fits Kit",
+      "release_date": "2022-09-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 70,
+      "code": "SP35",
+      "name_fr": "Luxe dans le désert",
+      "name_en": "Desert Luxe Kit",
+      "release_date": "2022-09-14",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 71,
+      "code": "SP36",
+      "name_fr": "Chambre pastel",
+      "name_en": "Pastel Pop Kit",
+      "release_date": "2022-11-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 72,
+      "code": "SP37",
+      "name_fr": "Objets du quotidien",
+      "name_en": "Everyday Clutter Kit",
+      "release_date": "2022-11-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 73,
+      "code": "SP38",
+      "name_fr": "Collection Simtimité",
+      "name_en": "Simtimates Collection Kit",
+      "release_date": "2023-01-19",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 74,
+      "code": "SP39",
+      "name_fr": "Objets de salle de bain",
+      "name_en": "Bathroom Clutter Kit",
+      "release_date": "2023-01-19",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 75,
+      "code": "SP40",
+      "name_fr": "Havre végétal",
+      "name_en": "Greenhouse Haven Kit",
+      "release_date": "2023-04-20",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 76,
+      "code": "SP41",
+      "name_fr": "Trésors du grenier",
+      "name_en": "Basement Treasures Kit",
+      "release_date": "2023-04-20",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 77,
+      "code": "SP42",
+      "name_fr": "Retour du grunge",
+      "name_en": "Grunge Revival Kit",
+      "release_date": "2023-06-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 78,
+      "code": "SP43",
+      "name_fr": "Coin lecture",
+      "name_en": "Book Nook Kit",
+      "release_date": "2023-06-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 79,
+      "code": "SP44",
+      "name_fr": "À la piscine",
+      "name_en": "Poolside Splash Kit",
+      "release_date": "2023-09-07",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 80,
+      "code": "SP45",
+      "name_fr": "Luxe moderne",
+      "name_en": "Modern Luxe Kit",
+      "release_date": "2023-09-07",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 81,
+      "code": "SP47",
+      "name_fr": "Châteaux de caractère",
+      "name_en": "Castle Estate Kit",
+      "release_date": "2024-01-18",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 82,
+      "code": "SP48",
+      "name_fr": "Style gothique",
+      "name_en": "Goth Galore Kit",
+      "release_date": "2024-01-18",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 83,
+      "code": "SP50",
+      "name_fr": "Mode urbaine",
+      "name_en": "Urban Homage Kit",
+      "release_date": "2024-04-18",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 84,
+      "code": "SP51",
+      "name_fr": "Fête parfaite",
+      "name_en": "Party Essentials Kit",
+      "release_date": "2024-04-18",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 85,
+      "code": "SP52",
+      "name_fr": "Riviera italienne",
+      "name_en": "Riviera Retreat Kit",
+      "release_date": "2024-05-30",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 86,
+      "code": "SP53",
+      "name_fr": "Bistrot charmant",
+      "name_en": "Cozy Bistro Kit",
+      "release_date": "2024-05-30",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 87,
+      "code": "SP54",
+      "name_fr": "Atelier d’artiste",
+      "name_en": "Artist Studio Kit",
+      "release_date": "2024-09-19",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 88,
+      "code": "SP55",
+      "name_fr": "Chambre d’enfant enchantée",
+      "name_en": "Storybook Nursery Kit",
+      "release_date": "2024-09-19",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 89,
+      "code": "SP56",
+      "name_fr": "Soirée pyjama",
+      "name_en": "Sweet Slumber Party Kit",
+      "release_date": "2024-11-14",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 90,
+      "code": "SP57",
+      "name_fr": "Salon rétro",
+      "name_en": "Cozy Kitsch Kit",
+      "release_date": "2024-11-14",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 91,
+      "code": "SP58",
+      "name_fr": "Bureau gaming cosy",
+      "name_en": "Comfy Gamer Kit",
+      "release_date": "2025-01-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 92,
+      "code": "SP59",
+      "name_fr": "Boudoir secret",
+      "name_en": "Secret Sanctuary Kit",
+      "release_date": "2025-01-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 93,
+      "code": "SP60",
+      "name_fr": "Repaire de Casanova",
+      "name_en": "Casanova Cave Kit",
+      "release_date": "2025-01-16",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 94,
+      "code": "SP61",
+      "name_fr": "Salon élégant",
+      "name_en": "Refined Living Room Kit",
+      "release_date": "2025-01-30",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 95,
+      "code": "SP62",
+      "name_fr": "Chic professionnel",
+      "name_en": "Business Chic Kit",
+      "release_date": "2025-01-30",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 96,
+      "code": "SP63",
+      "name_fr": "Salle de bain sophistiquée",
+      "name_en": "Sleek Bathroom Kit",
+      "release_date": "2025-04-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 97,
+      "code": "SP64",
+      "name_fr": "Adorables détails",
+      "name_en": "Sweet Allure Kit",
+      "release_date": "2025-04-10",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 98,
+      "code": "SP65",
+      "name_fr": "Atelier de bricolage",
+      "name_en": "Restoration Workshop Kit",
+      "release_date": "2025-05-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 99,
+      "code": "SP66",
+      "name_fr": "Âge d’or",
+      "name_en": "Golden Years Kit",
+      "release_date": "2025-05-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 100,
+      "code": "SP67",
+      "name_fr": "Accessoires de cuisine",
+      "name_en": "Kitchen Clutter Kit",
+      "release_date": "2025-05-01",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 101,
+      "code": "SP68",
+      "name_fr": "Maison de Bob l’éponge",
+      "name_en": "SpongeBob’s House Kit",
+      "release_date": "2025-12-04",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 102,
+      "code": "SP69",
+      "name_fr": "Tenues d’automne",
+      "name_en": "Autumn Apparel Kit",
+      "release_date": "2025-10-09",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 103,
+      "code": "SP70",
+      "name_fr": "Chambre d’enfant Bob l’éponge",
+      "name_en": "SpongeBob Kid’s Room Kit",
+      "release_date": "2025-12-04",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 104,
+      "code": "SP71",
+      "name_fr": "Entrée bien rangée",
+      "name_en": "Grange Mudroom Kit",
+      "release_date": "2025-08-21",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 105,
+      "code": "SP72",
+      "name_fr": "Maquillage glamour",
+      "name_en": "Essential Glam Kit",
+      "release_date": "2025-08-21",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 106,
+      "code": "SP73",
+      "name_fr": "Refuge moderne",
+      "name_en": "Modern Retreat Kit",
+      "release_date": "2025-11-13",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 107,
+      "code": "SP74",
+      "name_fr": "Du jardin à l’assiette",
+      "name_en": "Garden to Table Kit",
+      "release_date": "2025-11-13",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 108,
+      "code": "SP75",
+      "name_fr": "Salle de jeu au pays des merveilles",
+      "name_en": "Wonderland Playroom Kit",
+      "release_date": "2026-02-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 109,
+      "code": "SP76",
+      "name_fr": "Styles classiques du cinéma",
+      "name_en": "Silver Screen Style Kit",
+      "release_date": "2026-02-12",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 110,
+      "code": "SP77",
+      "name_fr": "Thé au soleil",
+      "name_en": "Tea Time Solarium Kit",
+      "release_date": "2026-02-12",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 111,
+      "code": "SP78",
+      "name_fr": "Styles du bal masqué de Lady Bridgerton",
+      "name_en": "Lady Bridgerton’s Masquerade Ball Fashion Kit",
+      "release_date": "2026-05-14",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 112,
+      "code": "SP79",
+      "name_fr": "Salle de bal de Lady Bridgerton",
+      "name_en": "Lady Bridgerton’s Masquerade Ballroom Kit",
+      "release_date": "2026-05-14",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 113,
+      "code": "SP80",
+      "name_fr": "Atelier de musique",
+      "name_en": "Music Den Kit",
+      "release_date": "2026-07-23",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 114,
+      "code": "SP81",
+      "name_fr": "Plaines oniriques",
+      "name_en": "Prairie Dreams Kit",
+      "release_date": "2025-12-11",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 115,
+      "code": "SP82",
+      "name_fr": "Cour et jardin",
+      "name_en": "Yard Charm Kit",
+      "release_date": "2026-02-26",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 116,
+      "code": "SP83",
+      "name_fr": "Collection capsule Mean Girls",
+      "name_en": "Mean Girls Capsule Kit",
+      "release_date": "2026-08-27",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 117,
+      "code": "SP84",
+      "name_fr": "Collection capsule Clueless",
+      "name_en": "Clueless Capsule Kit",
+      "release_date": "2026-08-27",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 118,
+      "code": "SP85",
+      "name_fr": "Dressing de rêve",
+      "name_en": "Walk-In Closet Kit",
+      "release_date": "2026-12-03",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    },
+    {
+      "id": 119,
+      "code": "SP86",
+      "name_fr": "Coin d’écriture",
+      "name_en": "Writer’s Room Kit",
+      "release_date": "2026-12-03",
+      "description": null,
+      "official_url": "https://www.ea.com/fr/games/the-sims/the-sims-4/store/categories/kits",
+      "id_pack_type": 6
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://forums.ea.com/discussions/the-sims-4-general-discussion-en/list-of-traits-in-the-sims-4/4937330",
+      "title": "Forum EA — Liste des traits"
+    },
+    {
+      "id": 2,
+      "url": "https://luniversims.fr/index.html/les-sims-4/les-sims-4-tutoriels/sims-4-codes-de-triche-cheats-sur-les-sentiments-jeu-de-base-r1421/",
+      "title": "L’Univers Sims — Codes de sentiments"
+    },
+    {
+      "id": 3,
+      "url": "https://m0use.net/sims/sims-4-skill-cheat/",
+      "title": "m0use — Codes de compétences"
+    },
+    {
+      "id": 4,
+      "url": "https://myotakuworld.com/sims/sims-4-realm-of-magic-cheats",
+      "title": "My Otaku World — Monde magique"
+    },
+    {
+      "id": 5,
+      "url": "https://sims-online.com/sims-4-game-info/sims-4-game-cheats-codes/",
+      "title": "Sims Online — Guide des codes de triche"
+    },
+    {
+      "id": 6,
+      "url": "https://sims4mods.cc/cheats/university-school",
+      "title": "Sims4Mods — Université et école"
+    },
+    {
+      "id": 7,
+      "url": "https://simscommunity.info/2020/12/10/the-sims-4-sentiment-cheats/",
+      "title": "Sims Community — Codes de sentiments"
+    },
+    {
+      "id": 8,
+      "url": "https://simscommunity.info/2022/08/09/the-sims-4-high-school-years-cheats/",
+      "title": "Sims Community — Années lycée"
+    },
+    {
+      "id": 9,
+      "url": "https://simscommunity.info/2025/10/06/sims-4-adventure-awaits-cheats-list/",
+      "title": "Sims Community — À l’aventure"
+    },
+    {
+      "id": 10,
+      "url": "https://simscommunity.info/2026/07/07/the-sims-4-reward-traits-guide/",
+      "title": "Sims Community — Traits de récompense"
+    },
+    {
+      "id": 11,
+      "url": "https://simscommunity.info/sims-4-cheats/",
+      "title": "Sims Community — Guide des cheats"
+    },
+    {
+      "id": 12,
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2401489758",
+      "title": "Steam Community — Guide communautaire des cheats"
+    },
+    {
+      "id": 13,
+      "url": "https://www.carls-sims-4-guide.com/gamepacks/realmofmagic/cheats.php",
+      "title": "Carl’s Sims 4 Guide — Monde magique"
+    },
+    {
+      "id": 14,
+      "url": "https://www.cheatcc.com/articles/the-sims-4-realm-of-magic-cheats-cheat-codes/",
+      "title": "CheatCC — Monde magique"
+    },
+    {
+      "id": 15,
+      "url": "https://www.destructoid.com/how-to-use-locked-create-a-sim-cas-items-in-the-sims-4/",
+      "title": "Destructoid — Éléments verrouillés du CAS"
+    },
+    {
+      "id": 16,
+      "url": "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats",
+      "title": "EA — FAQ des codes de triche (anglais)"
+    },
+    {
+      "id": 17,
+      "url": "https://www.freetins.com/cheats/the-sims-4/",
+      "title": "Freetins — Codes de triche"
+    },
+    {
+      "id": 18,
+      "url": "https://www.ggrecon.com/guides/sims4-high-school-years-cheats/",
+      "title": "GGRecon — Années lycée"
+    },
+    {
+      "id": 19,
+      "url": "https://www.ggrecon.com/guides/sims4-spellcaster-cheats/",
+      "title": "GGRecon — Lanceurs de sorts"
+    },
+    {
+      "id": 20,
+      "url": "https://www.pcgamer.com/games/the-sims/sims-4-enchanted-by-nature-cheats/",
+      "title": "PC Gamer — Nature enchantée"
+    },
+    {
+      "id": 21,
+      "url": "https://www.pcgamer.com/games/the-sims/sims-4-royalty-legacy-cheats/",
+      "title": "PC Gamer — Héritage et royauté"
+    },
+    {
+      "id": 22,
+      "url": "https://www.pcgamer.com/sims-4-cheats/",
+      "title": "PC Gamer — Guide général des cheats"
+    },
+    {
+      "id": 23,
+      "url": "https://www.ea.com/fr/games/the-sims/the-sims-4/faq/cheats",
+      "title": "EA — FAQ des codes de triche (français)"
+    },
+    {
+      "id": 24,
+      "url": "https://cdn-assets-ts4.pulse.ea.com/Guide/TheSims4_PlayersGuide_FRENCH.pdf#page=12",
+      "title": "EA — Guide du joueur, codes de triche (2014)"
+    },
+    {
+      "id": 25,
+      "url": "https://sims.fandom.com/wiki/The_Sims_4/cheats",
+      "title": "The Sims Wiki — Codes de triche"
+    },
+    {
+      "id": 26,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/sims-4-deaths/",
+      "title": "EA — Morts dans le jeu de base"
+    },
+    {
+      "id": 27,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/research-and-debate-skill/",
+      "title": "EA — Recherche et débat"
+    },
+    {
+      "id": 28,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/video-gaming-skill/",
+      "title": "EA — Jeux vidéo"
+    },
+    {
+      "id": 29,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/programming-skill/",
+      "title": "EA — Programmation"
+    },
+    {
+      "id": 30,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/handiness-skill/",
+      "title": "EA — Bricolage"
+    },
+    {
+      "id": 31,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/child-skills/",
+      "title": "EA — Compétences d’enfant"
+    },
+    {
+      "id": 32,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/pottery-skill/",
+      "title": "EA — Poterie"
+    },
+    {
+      "id": 33,
+      "url": "https://help.ea.com/fr/articles/the-sims/the-sims-4/parenting-skill/",
+      "title": "EA — Éducation"
+    },
+    {
+      "id": 34,
+      "url": "https://lifesim.com/fr/games/sims-4/skills",
+      "title": "LifeSim — Compétences et niveaux (données de jeu)"
+    }
+  ]
+}
