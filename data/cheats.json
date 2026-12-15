@@ -5,7 +5,7 @@
     "command": "households.force_bills_due",
     "description": "Rend les factures du foyer exigibles immédiatement, sans attendre leur échéance habituelle. Le comportement exact de cette commande interne reste à vérifier.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.\nRevue V0.4 : Commande listée dans le guide communautaire ; disponibilité actuelle à tester.",
     "verification_date": null,
     "id_theme": 5,
     "id_status": 2,
@@ -15,7 +15,9 @@
     "parameters": [],
     "prerequisites": [],
     "platforms": [],
-    "sources": []
+    "sources": [
+      11
+    ]
   },
   {
     "id": 2,
@@ -43,7 +45,7 @@
     "command": "households.toggle_bill_notifications",
     "description": "Active ou désactive les notifications relatives aux factures du foyer. Ne modifie pas directement le solde bancaire.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.\nRevue V0.4 : Commande listée dans le guide communautaire ; disponibilité actuelle à tester.",
     "verification_date": null,
     "id_theme": 5,
     "id_status": 2,
@@ -53,7 +55,9 @@
     "parameters": [],
     "prerequisites": [],
     "platforms": [],
-    "sources": []
+    "sources": [
+      11
+    ]
   },
   {
     "id": 4,
@@ -129,7 +133,7 @@
     "command": "freerealestate {state}",
     "description": "Permet d’emménager sur un terrain résidentiel sans en payer le prix. Choisis l’état souhaité et saisis la commande depuis la carte des mondes.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. À utiliser depuis la carte des mondes.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nÀ utiliser depuis la carte des mondes.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. À utiliser depuis la carte des mondes.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nÀ utiliser depuis la carte des mondes.\nRevue V0.4 : Utiliser depuis la carte des mondes ; conserver on/off selon EA.",
     "verification_date": null,
     "id_theme": 7,
     "id_status": 2,
@@ -161,7 +165,7 @@
     "command": "households.autopay_bills {state}",
     "description": "Active ou désactive la gestion automatique des factures. Le comportement et la syntaxe exacte de cette commande sont à confirmer.",
     "is_generated": true,
-    "notes": "EA au singulier ; variante plurielle dans Sims Community\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante de syntaxe à vérifier\nLa FAQ EA emploie une variante de syntaxe ; vérifier la commande exacte avant publication.",
+    "notes": "EA au singulier ; variante plurielle dans Sims Community\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante de syntaxe à vérifier\nLa FAQ EA emploie une variante de syntaxe ; vérifier la commande exacte avant publication.\nRevue V0.4 : Divergence : EA indique household.autopay_bills, Sims Community households.autopay_bills. Ne pas trancher sans test.",
     "verification_date": null,
     "id_theme": 5,
     "id_status": 2,
@@ -181,6 +185,7 @@
     "prerequisites": [],
     "platforms": [],
     "sources": [
+      11,
       16,
       25
     ]
@@ -218,9 +223,9 @@
     "id": 10,
     "title": "Définir les fonds du foyer",
     "command": "money {amount}",
-    "description": "Remplace le solde actuel du foyer par le montant choisi. Contrairement à motherlode, ce code ne vient pas simplement ajouter une somme au budget existant.",
+    "description": "Fixe le solde du foyer au montant entier indiqué, en simflouz.",
     "is_generated": true,
-    "notes": "EA décrit un ajout ; autres guides indiquent un solde fixé\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante de syntaxe à vérifier\nPrérequis relevé : testingcheats true.",
+    "notes": "EA décrit un ajout ; autres guides indiquent un solde fixé\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante de syntaxe à vérifier\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Solde fixé, et non montant ajouté ; entier 0 à 9 999 999 selon Sims Community. Activer testingcheats true.",
     "verification_date": null,
     "id_theme": 6,
     "id_status": 2,
@@ -243,6 +248,7 @@
     "platforms": [],
     "sources": [
       5,
+      11,
       16,
       23
     ]
@@ -253,7 +259,7 @@
     "command": "sims.modify_funds {amount}",
     "description": "Modifie les fonds du foyer actif d’un montant signé : une valeur positive augmente le solde, une valeur négative le réduit. Vérifier la disponibilité de la commande.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Valeur signée ; limites à vérifier.\nValeur signée ; limites à vérifier.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Valeur signée ; limites à vérifier.\nValeur signée ; limites à vérifier.\nRevue V0.4 : Montant signé ; le guide confirme l’ajout mais ne donne pas de bornes. Ne pas inventer de limite.",
     "verification_date": null,
     "id_theme": 6,
     "id_status": 2,
@@ -272,7 +278,9 @@
     ],
     "prerequisites": [],
     "platforms": [],
-    "sources": []
+    "sources": [
+      11
+    ]
   },
   {
     "id": 12,
@@ -298,7 +306,7 @@
     "command": "aspirations.complete_current_milestone",
     "description": "Valide l’étape en cours de l’aspiration sélectionnée pour le Sim actif, afin de progresser vers l’étape suivante.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nRevue V0.4 : Activer testingcheats true selon les instructions générales du mode Vie ; sélectionner le Sim concerné.",
     "verification_date": null,
     "id_theme": 11,
     "id_status": 2,
@@ -306,11 +314,14 @@
       "BG"
     ],
     "parameters": [],
-    "prerequisites": [],
+    "prerequisites": [
+      91
+    ],
     "platforms": [],
     "sources": [
       16,
-      23
+      23,
+      38
     ]
   },
   {
@@ -896,7 +907,7 @@
     "command": "objects.consumables_infinite_toggle",
     "description": "Bascule un réglage permettant potentiellement de conserver les objets consommables. Les arguments exacts et les objets concernés restent à confirmer.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire.\nRevue V0.4 : Commande documentée par Carl ; sélectionner le Sim concerné. Disponibilité actuelle à tester.",
     "verification_date": null,
     "id_theme": 19,
     "id_status": 2,
@@ -907,7 +918,8 @@
     "prerequisites": [],
     "platforms": [],
     "sources": [
-      25
+      25,
+      38
     ]
   },
   {
@@ -1118,7 +1130,7 @@
     "command": "sims.fill_all_commodities",
     "description": "Remplit les jauges de besoins du Sim actif, par exemple la faim, l’énergie et l’hygiène.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nRevue V0.4 : Sélectionner le Sim dont les besoins doivent être remplis ; testingcheats conseillé selon les instructions EA du mode Vie.",
     "verification_date": null,
     "id_theme": 14,
     "id_status": 2,
@@ -1175,7 +1187,7 @@
     "command": "sims.remove_all_buffs",
     "description": "Retire les états d’esprit du Sim actif pour revenir à une humeur moins influencée par les effets temporaires. Disponibilité native à vérifier.",
     "is_generated": false,
-    "notes": "EA le liste ; Sims Online le place dans la section mod\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "notes": "EA le liste ; Sims Online le place dans la section mod\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nÀ ne pas publier avant vérification de la disponibilité native.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 40,
     "id_status": 2,
@@ -1231,10 +1243,10 @@
   {
     "id": 62,
     "title": "Remplir tous les besoins du foyer",
-    "command": "stats.fill_commodities_household",
+    "command": "stats.fill_all_commodities_household",
     "description": "Commande recensée pour satisfaire les besoins de l’ensemble du foyer. Vérifier la syntaxe exacte, notamment la variante fill_all_commodities_household.",
     "is_generated": false,
-    "notes": "EA ; comparer stats.fill_commodities_household\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante de syntaxe à vérifier\nLa FAQ EA emploie une variante de syntaxe ; vérifier la commande exacte avant publication.",
+    "notes": "EA ; comparer stats.fill_commodities_household\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nVariante de syntaxe à vérifier\nLa FAQ EA emploie une variante de syntaxe ; vérifier la commande exacte avant publication.\nRevue V0.4 : EA documente stats.fill_all_commodities_household ; l’ancienne forme stats.fill_commodities_household reste une variante à tester.",
     "verification_date": null,
     "id_theme": 14,
     "id_status": 2,
@@ -1712,7 +1724,7 @@
     "command": "pregnancy.force_offspring_count {sim_id} {count}",
     "description": "Indique le nombre de bébés souhaité pour une grossesse en cours, en ciblant le Sim par son identifiant interne. La compatibilité native reste à vérifier.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Correction partie 3 : sources contradictoires ; limite maximale non établie.\nVariante de syntaxe à vérifier\nCorrection partie 3 : sources contradictoires ; limite maximale non établie.\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Correction partie 3 : sources contradictoires ; limite maximale non établie.\nVariante de syntaxe à vérifier\nCorrection partie 3 : sources contradictoires ; limite maximale non établie.\nÀ ne pas publier avant vérification de la disponibilité native.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 24,
     "id_status": 2,
@@ -1827,7 +1839,7 @@
     "command": "resetSim {first_name} {last_name}",
     "description": "Réinitialise le Sim désigné par son prénom et son nom. Utile lorsqu’un personnage est bloqué ou qu’une interaction ne se termine pas.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nRevue V0.4 : Prénom et nom du Sim cible ; commande de réinitialisation, pas de suppression.",
     "verification_date": null,
     "id_theme": 22,
     "id_status": 2,
@@ -1894,7 +1906,7 @@
     "command": "sims.get_sim_id_by_name {first_name} {last_name}",
     "description": "Retrouve l’identifiant interne du Sim à partir de son prénom et de son nom. Cet identifiant peut ensuite servir dans d’autres commandes.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nRevue V0.4 : Identifiant à conserver comme chaîne de chiffres ; les noms composés et les guillemets doivent être testés.",
     "verification_date": null,
     "id_theme": 26,
     "id_status": 2,
@@ -1922,7 +1934,8 @@
     "prerequisites": [],
     "platforms": [],
     "sources": [
-      5
+      5,
+      11
     ]
   },
   {
@@ -1931,7 +1944,7 @@
     "command": "sims.give_satisfaction_points {amount}",
     "description": "Ajoute au Sim actif le nombre choisi de points de satisfaction, utilisables notamment pour acheter des récompenses.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Maximum et acceptation des valeurs négatives à vérifier.\nMaximum et acceptation des valeurs négatives à vérifier.\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Maximum et acceptation des valeurs négatives à vérifier.\nMaximum et acceptation des valeurs négatives à vérifier.\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Sélectionner le Sim ; points entiers ; maximum non établi. Activer testingcheats true.",
     "verification_date": null,
     "id_theme": 34,
     "id_status": 2,
@@ -1964,7 +1977,7 @@
     "command": "sims.remove_buff_from_all {buff}",
     "description": "Commande recensée pour retirer un état d’esprit donné de tous les Sims concernés. La disponibilité sans mod reste à confirmer.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP06, GP08. Compatibilité de chaque valeur avec cette action à vérifier.\nRéférentiel des buffs incomplet ; identifiant à vérifier.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP06, GP08. Compatibilité de chaque valeur avec cette action à vérifier.\nRéférentiel des buffs incomplet ; identifiant à vérifier.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 40,
     "id_status": 2,
@@ -1985,7 +1998,9 @@
     ],
     "prerequisites": [],
     "platforms": [],
-    "sources": []
+    "sources": [
+      5
+    ]
   },
   {
     "id": 87,
@@ -2142,7 +2157,7 @@
     "command": "cas.fulleditmode",
     "description": "Permet une modification plus complète du Sim dans Créer un Sim, au-delà des changements habituellement accessibles pendant la partie.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nRevue V0.4 : Activer testingcheats true avant la commande, puis ouvrir le CAS du Sim concerné.",
     "verification_date": null,
     "id_theme": 45,
     "id_status": 2,
@@ -2150,12 +2165,16 @@
       "BG"
     ],
     "parameters": [],
-    "prerequisites": [],
+    "prerequisites": [
+      91
+    ],
     "platforms": [],
     "sources": [
+      11,
       16,
       22,
       23,
+      24,
       25
     ]
   },
@@ -2237,7 +2256,7 @@
     "command": "sims.modify_career_outfit_in_cas",
     "description": "Permet d’accéder à la modification de la tenue de travail dans Créer un Sim. La présence éventuelle d’un identifiant de Sim dans la syntaxe reste à vérifier.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire.\nRevue V0.4 : Sélectionner un Sim ayant une tenue professionnelle ; ouvre le CAS dédié.",
     "verification_date": null,
     "id_theme": 45,
     "id_status": 2,
@@ -2249,6 +2268,7 @@
     "platforms": [],
     "sources": [
       5,
+      11,
       25
     ]
   },
@@ -2294,7 +2314,7 @@
     "command": "casclockspeed {speed}",
     "description": "Modifie la vitesse des animations dans Créer un Sim. Utile pour préparer des captures d’écran ; les valeurs acceptées restent à confirmer.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. 0 : immobile ; 1 : normale. Valeurs décimales à vérifier.\n0 : immobile ; 1 : normale. Valeurs décimales à vérifier.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. 0 : immobile ; 1 : normale. Valeurs décimales à vérifier.\n0 : immobile ; 1 : normale. Valeurs décimales à vérifier.\nRevue V0.4 : Plage 0 à 10 documentée ; 0 immobilise, 1 vitesse normale. Décimales à tester.",
     "verification_date": null,
     "id_theme": 41,
     "id_status": 2,
@@ -2313,7 +2333,9 @@
     ],
     "prerequisites": [],
     "platforms": [],
-    "sources": []
+    "sources": [
+      11
+    ]
   },
   {
     "id": 101,
@@ -2528,7 +2550,7 @@
     "command": "bb.showliveeditobjects",
     "description": "Rend accessibles des éléments de décor utilisés dans les mondes, tels que des objets d’environnement. Peut être combiné avec l’affichage des objets cachés.",
     "is_generated": false,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Saisir bb.showhiddenobjects au préalable.\nSaisir bb.showhiddenobjects au préalable.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Saisir bb.showhiddenobjects au préalable.\nSaisir bb.showhiddenobjects au préalable.\nRevue V0.4 : Activer bb.showhiddenobjects avant cette commande, puis consulter le catalogue Construction/Achat.",
     "verification_date": null,
     "id_theme": 47,
     "id_status": 2,
@@ -2542,6 +2564,7 @@
     "platforms": [],
     "sources": [
       5,
+      11,
       22,
       25,
       26
@@ -2760,7 +2783,7 @@
     "command": "bucks.update_bucks_by_amount {bucks_type} {amount}",
     "description": "Modifie le solde d’une monnaie spéciale selon son type et le montant indiqué. Les monnaies disponibles dépendent des packs et la syntaxe reste à vérifier.",
     "is_generated": true,
-    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSyntaxe incomplète ; types de monnaie à recenser\nSyntaxe sans paramètres également relevée, à vérifier\nGP09 : exemple update_bucks_by_amount relevé pour 51201. GP04 et GP08 : candidats issus du référentiel commun, documentés pour lock_all_perks_for_bucks_type ; compatibilité avec update_bucks_by_amount non confirmée.",
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSyntaxe incomplète ; types de monnaie à recenser\nSyntaxe sans paramètres également relevée, à vérifier\nGP09 : exemple update_bucks_by_amount relevé pour 51201. GP04 et GP08 : candidats issus du référentiel commun, documentés pour lock_all_perks_for_bucks_type ; compatibilité avec update_bucks_by_amount non confirmée.\nRevue V0.4 : 51201 (crédits de Batuu) documenté avec testingcheats true ; les trois autres monnaies restent candidates, non validées pour cette action.",
     "verification_date": null,
     "id_theme": 8,
     "id_status": 2,
@@ -2787,7 +2810,9 @@
         "overrides": []
       }
     ],
-    "prerequisites": [],
+    "prerequisites": [
+      91
+    ],
     "platforms": [],
     "sources": [
       11
@@ -2799,7 +2824,7 @@
     "command": "bucks.lock_all_perks_for_bucks_type {bucks_type} {sim_id} {state}",
     "description": "Commande destinée à verrouiller ou réinitialiser les avantages d’un type donné pour un Sim identifié. Le rôle exact du dernier état reste à confirmer.",
     "is_generated": true,
-    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP09. Compatibilité de chaque valeur avec cette action à vérifier.",
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP09. Compatibilité de chaque valeur avec cette action à vérifier.\nRevue V0.4 : 40961 + true (pouvoirs vampires), 40962 + false (faiblesses) documentés. ID du vampire requis. Autres monnaies et combinaisons non validées ; ne pas proposer toutes les combinaisons.",
     "verification_date": null,
     "id_theme": 13,
     "id_status": 2,
@@ -2838,6 +2863,7 @@
     "platforms": [],
     "sources": [
       5,
+      11,
       12
     ]
   },
@@ -2847,7 +2873,7 @@
     "command": "bucks.unlock_perk {perk} true",
     "description": "Débloque un avantage lié à une activité commerciale, par exemple une boutique, un restaurant ou une clinique vétérinaire. Sélectionne un avantage compatible avec l’activité.",
     "is_generated": true,
-    "notes": "Clinique ; testingcheats selon source\nCommerce possédé ; article en vente ; testingcheats selon source\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRestaurant possédé ; testingcheats selon source",
+    "notes": "Clinique ; testingcheats selon source\nCommerce possédé ; article en vente ; testingcheats selon source\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRestaurant possédé ; testingcheats selon source\nRevue V0.4 : Activer testingcheats true ; commerce, restaurant ou clinique possédé et ouvert selon le type d’avantage. Vérifier les conditions propres à chaque avantage.",
     "verification_date": null,
     "id_theme": 13,
     "id_status": 2,
@@ -2866,10 +2892,13 @@
         "overrides": []
       }
     ],
-    "prerequisites": [],
+    "prerequisites": [
+      91
+    ],
     "platforms": [],
     "sources": [
-      5
+      5,
+      11
     ]
   },
   {
@@ -2878,7 +2907,7 @@
     "command": "bucks.unlock_perk {perk} true {bucks_type} {sim_id}",
     "description": "Débloque un avantage associé à un Sim, en combinant l’avantage, le type de monnaie et l’identifiant du Sim. Ces sélections doivent correspondre au même système d’avantages.",
     "is_generated": true,
-    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRang requis ; incompatibilités pouvoirs/faiblesses ; ID du Sim\nAttention : le type de monnaie doit correspondre au contexte de l’avantage. Filtrage dépendant non représenté ; ne pas activer ce générateur avant arbitrage.",
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRang requis ; incompatibilités pouvoirs/faiblesses ; ID du Sim\nAttention : le type de monnaie doit correspondre au contexte de l’avantage. Filtrage dépendant non représenté ; ne pas activer ce générateur avant arbitrage.\nRevue V0.4 : ID du Sim et monnaie adaptée à l’avantage : 61441 pour avantages de célébrité, 40961 pour pouvoirs vampires ; rang et incompatibilités à vérifier. Ne pas activer un générateur de combinaisons libres.",
     "verification_date": null,
     "id_theme": 13,
     "id_status": 2,
@@ -2929,7 +2958,7 @@
     "command": "careers.add_career {career}",
     "description": "Fait rejoindre au Sim actif la carrière sélectionnée. Les carrières, activités scolaires et emplois à temps partiel n’acceptent pas nécessairement tous cette action.",
     "is_generated": true,
-    "notes": "Clinique vétérinaire : vérifier si carrière réellement accessible\nIdentifiant relevé dans la table des carrières ; actions à valider séparément\nIdentifiants à tester par action\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "notes": "Clinique vétérinaire : vérifier si carrière réellement accessible\nIdentifiant relevé dans la table des carrières ; actions à valider séparément\nIdentifiants à tester par action\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Activer testingcheats true et sélectionner le Sim. Pour promotion/rétrogradation/retrait/retraite, vérifier carrière actuelle et compatibilité de l’action ; la liste commune ne prouve pas chaque combinaison.",
     "verification_date": null,
     "id_theme": 15,
     "id_status": 2,
@@ -2982,7 +3011,7 @@
     "command": "careers.demote {career}",
     "description": "Fait descendre le Sim d’un échelon dans la carrière sélectionnée, s’il l’exerce. Les actions disponibles dépendent du type de carrière.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Activer testingcheats true et sélectionner le Sim. Pour promotion/rétrogradation/retrait/retraite, vérifier carrière actuelle et compatibilité de l’action ; la liste commune ne prouve pas chaque combinaison.",
     "verification_date": null,
     "id_theme": 15,
     "id_status": 2,
@@ -3023,6 +3052,7 @@
     "platforms": [],
     "sources": [
       6,
+      11,
       16,
       21,
       23
@@ -3034,7 +3064,7 @@
     "command": "careers.promote {career}",
     "description": "Fait progresser le Sim actif dans la carrière choisie, sans attendre la promotion habituelle. Sélectionne une carrière que le Sim exerce déjà.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante signalée avec EP12\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante signalée avec EP12\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Activer testingcheats true et sélectionner le Sim. Pour promotion/rétrogradation/retrait/retraite, vérifier carrière actuelle et compatibilité de l’action ; la liste commune ne prouve pas chaque combinaison.",
     "verification_date": null,
     "id_theme": 15,
     "id_status": 2,
@@ -3090,7 +3120,7 @@
     "command": "careers.remove_career {career}",
     "description": "Fait quitter au Sim actif la carrière sélectionnée. Vérifier que le Sim occupe bien cet emploi avant de générer la commande.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante careers.remove à vérifier\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante careers.remove à vérifier\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Activer testingcheats true et sélectionner le Sim. Pour promotion/rétrogradation/retrait/retraite, vérifier carrière actuelle et compatibilité de l’action ; la liste commune ne prouve pas chaque combinaison.",
     "verification_date": null,
     "id_theme": 15,
     "id_status": 2,
@@ -3131,6 +3161,7 @@
     "platforms": [],
     "sources": [
       5,
+      11,
       16,
       22,
       23,
@@ -3143,7 +3174,7 @@
     "command": "careers.retire {career}",
     "description": "Permet au Sim de prendre sa retraite dans la carrière sélectionnée. Les conditions d’âge et d’éligibilité restent à vérifier selon la carrière.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Compatibilité action/carrière à tester, particulièrement pour les indépendants et temps partiels. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRéférentiel partagé ; compatibilité par action à vérifier, voir actions relevées dans les paramètres.\nVariante à comparer à l’inventaire initial\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Activer testingcheats true et sélectionner le Sim. Pour promotion/rétrogradation/retrait/retraite, vérifier carrière actuelle et compatibilité de l’action ; la liste commune ne prouve pas chaque combinaison.",
     "verification_date": null,
     "id_theme": 15,
     "id_status": 2,
@@ -3184,6 +3215,7 @@
     "platforms": [],
     "sources": [
       5,
+      11,
       22
     ]
   },
@@ -3193,7 +3225,7 @@
     "command": "modifyrelationship {first_name_1} {last_name_1} {first_name_2} {last_name_2} {amount} {relationship_type}",
     "description": "Modifie une relation entre deux Sims désignés par leurs prénoms et noms. Le montant et le type de relation permettent d’agir sur l’amitié, la romance ou certains sentiments recensés.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Relation directionnelle. Syntaxe, bornes et rattachement individuel à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Variation additive ; noms composés et guillemets à tester.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariation additive ; noms composés et guillemets à tester.\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : doute ; affectation BG provisoire. Relation directionnelle. Syntaxe, bornes et rattachement individuel à vérifier.\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Variation additive ; noms composés et guillemets à tester.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariation additive ; noms composés et guillemets à tester.\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Montant entier de -100 à 100 pour les jauges de relation ; les sentiments nécessitent une qualification distincte. Sélectionner des noms valides.",
     "verification_date": null,
     "id_theme": 32,
     "id_status": 2,
@@ -3278,7 +3310,7 @@
     "command": "sims.add_buff {buff}",
     "description": "Ajoute au Sim un état d’esprit à partir de son identifiant technique. Plusieurs variantes anciennes peuvent nécessiter un mod ; la disponibilité native reste à vérifier.",
     "is_generated": true,
-    "notes": "Buffs : disponibilité native à contrôler\nDurée indiquée : 12 h ; buff potentiellement verrouillé\nInventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier. Archivé : masquer par défaut dans le catalogue actif.\nInventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Sources contradictoires ; commande historique, ne pas présenter comme fonctionnelle. Archivé : masquer par défaut dans le catalogue actif.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante mild mentionnée, à contrôler\nRéférentiel des buffs incomplet ; identifiant à vérifier.\nArchivé : masquer par défaut dans le catalogue actif.\nÀ ne pas publier avant vérification de la disponibilité native.\nAncien catalogue : obsolète, à arbitrer.",
+    "notes": "Buffs : disponibilité native à contrôler\nDurée indiquée : 12 h ; buff potentiellement verrouillé\nInventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier. Archivé : masquer par défaut dans le catalogue actif.\nInventaire antérieur, statut initial : obsolete ; affectation BG provisoire. Sources contradictoires ; commande historique, ne pas présenter comme fonctionnelle. Archivé : masquer par défaut dans le catalogue actif.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nVariante mild mentionnée, à contrôler\nRéférentiel des buffs incomplet ; identifiant à vérifier.\nArchivé : masquer par défaut dans le catalogue actif.\nÀ ne pas publier avant vérification de la disponibilité native.\nAncien catalogue : obsolète, à arbitrer.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 40,
     "id_status": 2,
@@ -3312,7 +3344,7 @@
     "command": "sims.remove_buff {buff}",
     "description": "Retire un état d’esprit sélectionné à partir de son identifiant technique. La disponibilité de cette commande sans mod reste à vérifier.",
     "is_generated": true,
-    "notes": "Buff potentiellement verrouillé\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP08. Compatibilité de chaque valeur avec cette action à vérifier.\nRéférentiel des buffs incomplet ; identifiant à vérifier.",
+    "notes": "Buff potentiellement verrouillé\nInventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Référentiel des buffs incomplet ; identifiant à vérifier.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPacks candidats ajoutés pour cohérence avec les paramètres liés : GP08. Compatibilité de chaque valeur avec cette action à vérifier.\nRéférentiel des buffs incomplet ; identifiant à vérifier.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 40,
     "id_status": 2,
@@ -3334,6 +3366,7 @@
     "prerequisites": [],
     "platforms": [],
     "sources": [
+      5,
       11
     ]
   },
@@ -3343,7 +3376,7 @@
     "command": "stats.set_skill_level {skill} {level}",
     "description": "Définit le niveau d’une compétence pour le Sim actif. Choisis la compétence puis un niveau compris dans ses bornes spécifiques : toutes les compétences ne possèdent pas le même nombre de niveaux.",
     "is_generated": true,
-    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Les bornes de level sont remplacées par celles de l’option skill sélectionnée. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPhotographie : pack et plafond contradictoires\nVariante ou compétence cachée à vérifier\nPacks concernés recalculés après arbitrage Photographie et Fitness.\nLes bornes de level sont remplacées par celles de l’option skill sélectionnée.\nSur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nPrérequis relevé : testingcheats true.",
+    "notes": "Inventaire antérieur, statut initial : fonctionnel ; affectation BG provisoire. Les bornes de level sont remplacées par celles de l’option skill sélectionnée. Sur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nPhotographie : pack et plafond contradictoires\nVariante ou compétence cachée à vérifier\nPacks concernés recalculés après arbitrage Photographie et Fitness.\nLes bornes de level sont remplacées par celles de l’option skill sélectionnée.\nSur console, l’activation préalable de testingcheats désactive les trophées de cette sauvegarde.\nPrérequis relevé : testingcheats true.\nRevue V0.4 : Sélectionner le Sim et respecter l’âge de la compétence. EA confirme Major_Photography et AdultMajor_EquestrianSkill ; Pot 3, autres compétences bambin 5, enfant 10, vampire 15 selon les guides. Les alias et compétences cachées restent à tester.",
     "verification_date": null,
     "id_theme": 18,
     "id_status": 2,
@@ -3554,7 +3587,10 @@
       31,
       32,
       33,
-      34
+      34,
+      35,
+      36,
+      37
     ]
   },
   {
@@ -3742,7 +3778,7 @@
     "command": "cas.unlockbytag {pack_code}",
     "description": "Débloque des éléments verrouillés dans Créer un Sim en ciblant un pack par son code technique. Tous les packs recensés ne sont pas nécessairement compatibles.",
     "is_generated": true,
-    "notes": "Fiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Liste des packs compatibles à compléter ; option provenant du prérecensement des kits d’objets. Ne pas supposer que tous les packs sont compatibles.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Sans argument : fonctionnement à confirmer.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nTag du référentiel local ; présence réelle de contenu verrouillé non démontrée pour ce pack\nTags de kits conservés comme candidats ; périmètre packs gameplay à arbitrer.\nVariante sans paramètre à vérifier\nListe des packs compatibles à compléter ; option provenant du prérecensement des kits d’objets. Ne pas supposer que tous les packs sont compatibles.",
+    "notes": "Fiche initiale incomplète\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Liste des packs compatibles à compléter ; option provenant du prérecensement des kits d’objets. Ne pas supposer que tous les packs sont compatibles.\nInventaire antérieur, statut initial : doute ; affectation BG provisoire. Sans argument : fonctionnement à confirmer.\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nTag du référentiel local ; présence réelle de contenu verrouillé non démontrée pour ce pack\nTags de kits conservés comme candidats ; périmètre packs gameplay à arbitrer.\nVariante sans paramètre à vérifier\nListe des packs compatibles à compléter ; option provenant du prérecensement des kits d’objets. Ne pas supposer que tous les packs sont compatibles.\nRevue V0.4 : Le guide indique aussi une forme sans argument. Les tags de packs ne prouvent pas la présence d’objets CAS verrouillés. Ne pas déclarer tous les tags fonctionnels.",
     "verification_date": null,
     "id_theme": 43,
     "id_status": 2,
@@ -3931,7 +3967,7 @@
     "command": "seasons.advance_season",
     "description": "Fait avancer le calendrier vers la saison suivante. La disponibilité native de cette commande et ses effets sur les événements restent à vérifier.",
     "is_generated": false,
-    "notes": "Sources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "notes": "Sources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 33,
     "id_status": 2,
@@ -3953,7 +3989,7 @@
     "command": "seasons.set_season {season}",
     "description": "Sélectionne la saison souhaitée pour le monde actif. La correspondance des valeurs et la disponibilité sans mod restent à confirmer.",
     "is_generated": true,
-    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 33,
     "id_status": 2,
@@ -3984,7 +4020,7 @@
     "command": "seasons.set_season_length {length}",
     "description": "Modifie la durée des saisons selon l’option choisie. La correspondance des codes de durée et la disponibilité native restent à vérifier.",
     "is_generated": true,
-    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.",
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nSources contradictoires sur nécessité d’un mod\nÀ ne pas publier avant vérification de la disponibilité native.\nRevue V0.4 : Hors catalogue natif qualifié : accès sans mod non établi, sources contradictoires ou famille de commandes signalée comme verrouillée. À isoler avant publication.",
     "verification_date": null,
     "id_theme": 33,
     "id_status": 2,
@@ -4014,7 +4050,7 @@
     "command": "famepoints {amount}",
     "description": "Commande recensée pour ajouter des points liés à la célébrité du Sim. La nature exacte des points et la syntaxe restent à confirmer.",
     "is_generated": true,
-    "notes": null,
+    "notes": "Revue V0.4 : Montant entier ; sélectionner le Sim concerné. Bornes non documentées dans la source consultée.",
     "verification_date": null,
     "id_theme": 20,
     "id_status": 2,
@@ -4043,7 +4079,7 @@
     "command": "eco_footprint.set_eco_footprint_state {state}",
     "description": "Modifie l’état de l’empreinte écologique du quartier, entre écologique, neutre et industrielle. Les valeurs de sélection restent à vérifier en jeu.",
     "is_generated": true,
-    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "notes": "Les valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRevue V0.4 : Activer testingcheats true ; 0 vert, 1 neutre, 2 industriel ; quartier courant.",
     "verification_date": null,
     "id_theme": 23,
     "id_status": 2,
@@ -4060,7 +4096,9 @@
         "overrides": []
       }
     ],
-    "prerequisites": [],
+    "prerequisites": [
+      91
+    ],
     "platforms": [],
     "sources": [
       11
@@ -4072,7 +4110,7 @@
     "command": "stats.set_skill_level {skill} {level} {horse_id}",
     "description": "Définit le niveau d’une compétence équine pour le cheval désigné par son identifiant interne. Sélectionne une compétence, puis le niveau souhaité.",
     "is_generated": true,
-    "notes": "ID du cheval nécessaire\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.",
+    "notes": "ID du cheval nécessaire\nLes valeurs relevées ne constituent pas une liste validée ni nécessairement exhaustive.\nRevue V0.4 : ID du cheval obtenu avec sims.get_sim_id_by_name si inconnu ; niveau entier 1 à 10 pour les quatre compétences. L’ID est une donnée requise, pas une commande à répéter si déjà connue.",
     "verification_date": null,
     "id_theme": 18,
     "id_status": 2,
@@ -4092,30 +4130,9 @@
         "id_parameter": 50,
         "position": 2,
         "is_required": true,
-        "minimum": null,
-        "maximum": null,
-        "overrides": [
-          {
-            "id_parameter_value": 937,
-            "minimum_override": null,
-            "maximum_override": 10
-          },
-          {
-            "id_parameter_value": 938,
-            "minimum_override": null,
-            "maximum_override": 10
-          },
-          {
-            "id_parameter_value": 939,
-            "minimum_override": null,
-            "maximum_override": 10
-          },
-          {
-            "id_parameter_value": 940,
-            "minimum_override": null,
-            "maximum_override": 10
-          }
-        ]
+        "minimum": 1,
+        "maximum": 10,
+        "overrides": []
       },
       {
         "id_parameter": 58,
@@ -4129,6 +4146,7 @@
     "prerequisites": [],
     "platforms": [],
     "sources": [
+      11,
       22
     ]
   },

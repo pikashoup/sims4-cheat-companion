@@ -1689,6 +1689,26 @@
       "id": 34,
       "url": "https://lifesim.com/fr/games/sims-4/skills",
       "title": "LifeSim — Compétences et niveaux (données de jeu)"
+    },
+    {
+      "id": 35,
+      "url": "https://help.ea.com/en/articles/the-sims/the-sims-4/photography-skill/",
+      "title": "EA — Photographie"
+    },
+    {
+      "id": 36,
+      "url": "https://help.ea.com/en/articles/the-sims/the-sims-4/horse-riding-skill/",
+      "title": "EA — Équitation"
+    },
+    {
+      "id": 37,
+      "url": "https://help.ea.com/en/articles/the-sims/the-sims-4/toddler-skills/",
+      "title": "EA — Compétences des bambins"
+    },
+    {
+      "id": 38,
+      "url": "https://www.carls-sims-4-guide.com/cheats.php",
+      "title": "Carl’s Sims 4 Guide — Codes généraux"
     }
   ]
 }
