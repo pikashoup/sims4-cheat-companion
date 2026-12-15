@@ -1,0 +1,49 @@
+name: Task
+type: Task
+description: Création d'une Task
+title: '[TASK] '
+body:
+  - type: textarea
+    id: technical-target
+    attributes:
+      label: Objectif technique
+      description: Quelle est la tâche à effectuer ?
+      placeholder: Configurer l'éditeur
+    validations: 
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Travaux à réaliser
+      description: Quels sont les travaux à réaliser pour cet objectif ?
+      placeholder: |
+        - [ ] Tâche 1
+        - [ ] Tâche 2
+        - [ ] Tâche 3
+    validations: 
+      required: true
+  - type: textarea
+    id: acceptance-criteria
+    attributes: 
+      label: Critères d'acceptation
+      description: Liste les conditions nécessaires à la validation de la tâche
+      placeholder: |
+        - [ ] Critère 1
+        - [ ] Critère 2
+        - [ ] Critère 3
+    validations:
+      required: true
+  - type: textarea
+    id: informations
+    attributes:
+      label: Informations complémentaires
+      description: Ajoute toute information utile à la compréhension de la tâche
+      placeholder: Contraintes, références, liens vers d'autres Issues
+  - type: upload
+    id: files
+    attributes:
+      label: Fichiers
+      description: Ajoute tout fichier utile à la compréhension de la tâche
+    validations:
+      accept: ".png,.jpg,.jpeg,.svg,.webp,.pdf" 
+  
