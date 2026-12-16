@@ -2,13 +2,13 @@
 
 Application web francophone permettant de retrouver, filtrer, générer et copier rapidement les codes de triche des Sims 4, sans avoir à interrompre sa partie pour effectuer des recherches sur Internet.
 
-![Statut](https://img.shields.io/badge/statut-en%20conception-orange)
+![Statut](https://img.shields.io/badge/statut-en%20développement-orange)
 ![Version cible](https://img.shields.io/badge/version%20cible-1.0-green)
 ![HTML](https://img.shields.io/badge/HTML-5-E34F26?logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-> **Statut du projet :** en conception fonctionnelle. Les fonctionnalités décrites ci-dessous constituent le périmètre prévu de la V1.0 et ne sont pas encore implémentées.
+> **Statut du projet :** initialisation du développement (lot 00). Les fonctionnalités décrites ci-dessous constituent le périmètre prévu de la V1.0 et ne sont pas encore implémentées. Voir la [conception technique](conception/architecture-technique.md) et l'[arborescence fonctionnelle](conception/arborescence-fonctionnelle.md).
 
 ## Sommaire
 
@@ -32,11 +32,20 @@ Les plateformes de jeu ciblées sont **PC, Mac, PlayStation et Xbox**. Le catalo
 
 ## Périmètre de la V1
 
+### Accueil et navigation
+
+- [ ] Présenter l'objectif du site sur une page d'accueil distincte du catalogue.
+- [ ] Proposer une recherche rapide et des raccourcis vers les quatre catégories (MVP).
+- [ ] Ajouter un aperçu des favoris et un raccourci vers les packs possédés après le MVP.
+- [ ] Enrichir l'accueil avec Bobby et une orientation vers le guide après le MVP.
+- [ ] Proposer une navigation principale Accueil, Catalogue, Favoris et Bien débuter, adaptée au mobile ; paramètres depuis le header et À propos depuis le footer.
+- [ ] Organiser les paramètres en sous-pages Mes packs, Apparence et Accessibilité ; séparer guide et FAQ.
+
 ### Catalogue et consultation
 
 - [ ] Répertorier les commandes natives de la console de triche, utilisables sans mod.
-- [ ] Afficher directement le catalogue sur la page d'accueil.
-- [ ] Classer les codes par catégorie, thème facultatif et pack.
+- [ ] Afficher le catalogue sur sa page dédiée, accessible depuis l'accueil.
+- [ ] Classer les codes par catégorie, thème obligatoire et packs concernés.
 - [ ] Présenter les codes dans des fiches dépliables.
 - [ ] Copier les codes fixes ou entièrement générés dans le presse-papiers.
 - [ ] Proposer des générateurs communs pour les commandes paramétrables.
@@ -49,6 +58,7 @@ Les plateformes de jeu ciblées sont **PC, Mac, PlayStation et Xbox**. Le catalo
 - [ ] Sélection multiple des packs, jeu de base compris.
 - [ ] Adaptation des thèmes aux catégories et des valeurs des générateurs aux packs sélectionnés.
 - [ ] Combinaison de la recherche et des filtres.
+- [ ] Transmission des critères depuis l'accueil et synchronisation de la recherche et des filtres du catalogue avec l'URL sans rechargement.
 - [ ] Tri alphabétique ou regroupement par catégorie et thème.
 
 ### Personnalisation
@@ -75,12 +85,11 @@ Les préférences sont enregistrées dans le navigateur, sans compte utilisateur
 
 ```text
 Catégorie
-├── Code sans thème
-└── Thème (facultatif)
+└── Thème (obligatoire, dont Général)
     └── Code fixe ou générateur
 ```
 
-Les catégories initialement envisagées sont **Argent**, **CAS (Créer un Sim)**, **Gameplay** et **Construction / Achat**. Elles pourront être complétées lors du recensement.
+Les quatre catégories retenues sont **Argent**, **CAS (Créer un Sim)**, **Gameplay** et **Mode Construction**.
 
 Le pack constitue un axe de classification indépendant. Le jeu de base est traité comme un pack dans le référentiel ; les packs sont regroupés par type.
 
@@ -92,8 +101,8 @@ Le pack constitue un axe de classification indépendant. Le jeu de base est trai
 | Commande | Code fixe ou structure de commande paramétrable |
 | Description | Effet du code dans le jeu |
 | Catégorie | Classification principale |
-| Thème | Classification secondaire, si pertinente |
-| Pack | Jeu de base ou contenu additionnel nécessaire, au niveau pertinent |
+| Thème | Classification secondaire obligatoire ; catégorie déduite |
+| Packs | Jeu de base ou contenus additionnels concernés ; un pack par valeur de générateur |
 | Prérequis | Conditions d'utilisation, par exemple `testingcheats true` |
 | Plateformes | Éventuelles restrictions ou différences d'utilisation |
 | Source | Référence permettant de vérifier le code |
@@ -124,13 +133,13 @@ Ces exemples illustrent le comportement fonctionnel ; les commandes seront véri
 | ID | Règle |
 | --- | --- |
 | RG-001 | Un code appartient à une et une seule catégorie. |
-| RG-002 | Un code appartient à zéro ou un thème. |
-| RG-003 | Un thème appartient à une seule catégorie. La catégorie et le thème d'un code doivent être cohérents. |
+| RG-002 | Un code appartient à un et un seul thème, dont un thème Général par catégorie. |
+| RG-003 | Un thème appartient à une seule catégorie. La catégorie d'un code est déduite de son thème. |
 | RG-004 | Le jeu de base est représenté comme un pack. |
 | RG-005 | Seules les commandes natives utilisables sans mods sont intégrées au catalogue actif. |
 | RG-006 | Un code peut être fixe ou paramétrable. |
 | RG-007 | Les codes partageant une structure commune peuvent être mutualisés dans un générateur. |
-| RG-008 | Chaque code fixe ou valeur de générateur est associé à un seul pack, jeu de base compris. |
+| RG-008 | Chaque code est associé à un ou plusieurs packs concernés ; chaque valeur de générateur appartient à un seul pack, jeu de base compris. |
 | RG-009 | Les valeurs des générateurs sont filtrées selon les packs sélectionnés. Un générateur sans valeur correspondante est masqué. |
 | RG-010 | Plusieurs packs peuvent être sélectionnés simultanément. |
 | RG-011 | Une valeur identifiée par la recherche est automatiquement renseignée. Seuls les paramètres restants doivent être saisis. |
@@ -151,16 +160,17 @@ L'exhaustivité absolue ne pouvant être garantie, le catalogue doit rester évo
 | Technologie | Rôle prévu en V1 |
 | --- | --- |
 | HTML | Structure de l'interface |
-| CSS | Mise en page responsive et thèmes visuels |
-| JavaScript | Recherche, filtres, tri, générateurs et interactions |
+| SCSS / CSS | Styles modulaires, compilation CSS, responsive et thèmes visuels |
+| JavaScript (modules ES) | Recherche, filtres, tri, générateurs, interactions et Web Components |
 | JSON | Stockage du référentiel de codes |
 | LocalStorage | Mémorisation des préférences et favoris |
+| Node.js LTS / npm | Exécution des tests natifs node:test, sans dépendance externe initiale |
 | Git / GitHub | Versionnement |
 | GitHub Pages | Hébergement de l'application statique |
 
 Aucun backend, serveur PHP, compte utilisateur ou système de base de données relationnelle n'est prévu en V1.
 
-L'architecture, la structure des fichiers et le format définitif des données seront définis lors de la conception technique. L'interface devra rester accessible au clavier, lisible, fluide et utilisable sur ordinateur, tablette et smartphone. Les données devront faciliter la maintenance et une migration ultérieure vers SQL.
+L'architecture MPA, la structure des fichiers et le format JSON sont décrits dans la [conception technique](conception/architecture-technique.md). L'interface devra rester accessible au clavier, lisible, fluide et utilisable sur ordinateur, tablette et smartphone. Les données devront faciliter la maintenance et une migration ultérieure vers SQL.
 
 ## Roadmap
 
@@ -168,12 +178,12 @@ L'architecture, la structure des fichiers et le format définitif des données s
 
 - [x] Cadrage fonctionnel
 - [x] Rédaction du cahier des charges (validation finale à effectuer)
-- [ ] Création du Product Backlog et des critères d'acceptation
+- [x] Création du Product Backlog et des critères d'acceptation (évolutifs)
 - [ ] Recensement des codes de triche
-- [ ] Modélisation des données
+- [x] Modélisation des données
 - [ ] Conception de l'interface
-- [ ] Conception technique
-- [ ] Développement
+- [x] Conception technique (évolutive)
+- [ ] Développement (lot 00 en cours)
 - [ ] Tests et recette fonctionnelle
 - [ ] Déploiement
 
